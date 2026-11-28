@@ -1,39 +1,5 @@
 {
  "stories": {
-  "s1795581132_28": {
-   "title": "New York Bans Car Subscriptions, Tesla FSD Likely Exempt",
-   "link": "https://www.notateslaapp.com/news/5077/new-yorks-car-subscription-ban-likely-leaves-tesla-fsd-untouched",
-   "sources": [
-    "Not a Tesla App"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-11-24T22:32:00+00:00",
-   "first_seen": "2026-11-25T04:32:12.960903+00:00",
-   "last_seen": "2026-11-27T18:24:58.271027+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1795581132_41": {
-   "title": "Tesla FSD Hits 18 Billion Miles: Fleet Learning Pace Accelerates - BASENOR",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLXZXcm9zYkpJZjQ4cGdkbWNrbDktbF83Y0FOYTNxa2NLOWVEd2VZNXYxaHNzU21ZN1RzSzQxcE9wZFNydnRXMmQ0SHdBcVV0WE42cjM4Z0lHVm9HLVdZWlMyS1paYnRTNEtHRjJGaE5STng0blVmSnBQUkw3Y0ZXUkF4SlhfSFBJY05JV1NGWXkzNWpZSnE4RFNqWU5uNGc?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-11-24T23:04:16+00:00",
-   "first_seen": "2026-11-25T04:32:12.960903+00:00",
-   "last_seen": "2026-11-25T14:52:04.310307+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1795618324_32": {
    "title": "Tesla has built some incredible machines. And Optimus could top them ALL. The ambition? The BEST product ever made. Of ANY kind. One powerful AI, 3 different platforms. FSD, Robotaxi, and Optimus, all learning from a huge amount of real-world videos. N",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oRW84cmgzTDd5M2E2U1A1RVowZThyc0FnaExIc3c1clJNMi11bDY4RG45MEc3bUNQTDVDSVQ5a0Q5S1ExQXo4UkNJN1RJQjVRSXhaVTlleURBNGpUM3A5VDVSN0JITUloNkpQbA?oc=5",
@@ -45,23 +11,6 @@
    "pub": "2026-11-25T10:40:00+00:00",
    "first_seen": "2026-11-25T14:52:04.310307+00:00",
    "last_seen": "2026-11-25T23:23:14.193452+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1795618324_43": {
-   "title": "Tesla FSD v15 Now Slows Down for Speed Cameras. Funny, NHTSA Is Still Investigating FSD for Breaking Traffic Laws",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOXdkaXR6UHVmcUlYV3ZIZHljaWhSYW9fMjA0STdPdmRZbEpfNFpCaHAyNzRkTExnbERqbmZNd0o4MUNjLWJzNnlsU0xsdkpwdGdzQ09aRzMwcURzYzRYcE82NGJfbU5lR05obEpTdHdiT29FTUx5NE0tWlEwcTFYU2FfUllHU1JmRGJReFg0ZlVGWDZ4?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-11-25T01:08:00+00:00",
-   "first_seen": "2026-11-25T14:52:04.310307+00:00",
-   "last_seen": "2026-11-25T14:52:04.310307+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -97,7 +46,7 @@
    "base": 80,
    "pub": "2026-11-25T19:59:00+00:00",
    "first_seen": "2026-11-25T23:23:14.193452+00:00",
-   "last_seen": "2026-11-28T01:37:24.237775+00:00",
+   "last_seen": "2026-11-28T17:45:50.704720+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -114,7 +63,7 @@
    "base": 80,
    "pub": "2026-11-25T18:54:00+00:00",
    "first_seen": "2026-11-25T23:23:14.193452+00:00",
-   "last_seen": "2026-11-28T01:37:24.237775+00:00",
+   "last_seen": "2026-11-28T17:45:50.704720+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -132,7 +81,7 @@
    "base": 80,
    "pub": "2026-11-25T17:46:00+00:00",
    "first_seen": "2026-11-25T23:23:14.193452+00:00",
-   "last_seen": "2026-11-28T01:37:24.237775+00:00",
+   "last_seen": "2026-11-28T17:45:50.704720+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -173,74 +122,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1795670583_12": {
-   "title": "Staffer sues after gym bag prompts Philadelphia City Hall evacuation",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQWJabEVuQS1MMFVkVnFwZlB3YUk3eWhTTTg3bTVNZ3BHUzh2dWFWMy1JeWhtNjZ6ZFRQM0UzZjhNQmdPb21kdzdIOEZFQzBxV0tZSHdXTFQ3aXZIeDRpbWRCaDRmb1dKemV3czhSTnhGaVVOc21hMlRUOG1EUzNOZjR4X1VUUGUybEVIaWJVZ29ObTdhYy0tUmg0R2FpWmRhVWhRLTVoLWFJZXk4ekJOWUdZQmpuZXdDcnRmM9IBxAFBVV95cUxOU3BaTmpjelVRZlpkeHI3RDI1X0pSd1plbi0xelBpSFZ2Z0NYcU9NUnRKZHlDdTd5WVlTdm1XcUZjazZ5NEliaS1FOW9TNFZpR3hrUkRCOFJaYkV5b3VxSjFOTVNEbDNqSmkxdXV6WnlrRG11bTlqbGxwSEFZeDFrb0lUWGJwN3pDM0w0M18tU1hoZTROMkRWeGRfaTRjNDMzaHRSMzZpNmw2NU1CbEZYQTNTbUcxRkNmUFJSN3lzUW9nTDFw?oc=5",
-   "sources": [
-    "Google News Philadelphia"
-   ],
-   "cat": "local",
-   "base": 80,
-   "pub": "2026-11-25T23:54:54+00:00",
-   "first_seen": "2026-11-26T05:23:03.322203+00:00",
-   "last_seen": "2026-11-27T18:24:58.271027+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1795670583_15": {
-   "title": "Rested Flyers have disappointing effort as win streak falls short of four again",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQk9FMV9pcTluSVpHa0NnOUtMZmRGY0hEaVdIQngzOVUxTHJJbFpoU2hmSTJWY3VMb2I2MGQyNURGVjIwVVV3c2FDendqQ2pIbkN5a3llYmlrMUR4aVZiSWhRTTFSQVRSeE1ld1dsb0VhcFZKcnh0MFNkTGhGa0lhaGNDdDNqVDVYY3hHRExZNHV5TjFyUERWaHprazY5WmFHaE4yYmVld3RVWVNnM2dtazlQVG95YXE2dkHSAcIBQVVfeXFMUGxZQi1FeHhOQVFhRm5mMDJ5TDg0RS1SVHF0YUxzLV9pLUR4czRRbnRjc0p3SHNHV2Y3TUxsSTNUXzRzbVlIZC1TQzE5bDJlQVlPYlZjclhPR3RrTjVoV2wyUS00UVcwRWlzZ01zdnllVFpUbGhwdGpaSVZ1TFdSWWtsSFVySkhuemsyUHh0UjdiREFkTzJmZmtJLXhza2hfRkp5LUlTZDk4S0tNMjhXZVA3Smp2RDdyM19YblFvVl9Cbnc?oc=5",
-   "sources": [
-    "Google News Philadelphia"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-11-26T03:28:14+00:00",
-   "first_seen": "2026-11-26T05:23:03.322203+00:00",
-   "last_seen": "2026-11-26T05:23:03.322203+00:00",
-   "team": "flyers",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1795670583_20": {
-   "title": "NBA Cup 2026: LeBron James nabs triple-double as 76ers snap Heat's 7-game win streak despite losing Jaylen Brown to hamstring injury",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQaHlaQi1JRW1adDhjSzRrUG5IaUVzQXF1ZHFjT1BaQkxfUzI5Vmg5TE94UmJfZ3NFNzhzUEliS3hhVlF0d2JIZW10STh2WkRzYjF6akVGekhraUcyOVoxSW5fa2RESXY1ZzhTaFg3WE1odGJNVlBVRlNWeG01ZWkwQ2x6OXNldjFyX1dJZi1PNVQ3Q1Z3cUV1YzJXeER4ZWhHVVdHWElGNEhqQmZGeV9lMU9qdTZUbFgyaE5GT2FSeHlQcVdCM09GZ1VwQllYQWpoRUZsaGlZRVBxMDlYWndmS05VQksxMWJWc0dZYUc1MmNTdUxfTzVNTlJhQWRENFV0enFYVm1aLTVVTHB1UUh5NWhFaFJsejdxdGpSZkFnaVdfUQ?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 110,
-   "pub": "2026-11-26T00:47:00+00:00",
-   "first_seen": "2026-11-26T05:23:03.322203+00:00",
-   "last_seen": "2026-11-26T15:41:06.810101+00:00",
-   "team": "sixers",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1795670583_23": {
-   "title": "Flyers Win Streak Comes to an End After 7-3 Loss vs. Capitals",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaEM5WUxseGw1RVVPc3BqOUtoM0lQc09UOU92MHVzMEE5NURNSkJoeEtVdGZZSXU2WjhkblI1bXF6NUoyV2UyYjF0LWY0V256S0F4ajFLOXRVb2xjTURmZFNlNTlSQkxDclN3UXBGVnRvRlUzeDdLMFROZ3ZMUGdkMXdUZzR6cjBPNFhxZmlhZGxJYkk?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-11-26T03:06:53+00:00",
-   "first_seen": "2026-11-26T05:23:03.322203+00:00",
-   "last_seen": "2026-11-27T00:08:13.834411+00:00",
-   "team": "flyers",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1795670583_41": {
    "title": "Tesla Sinks 5%, Sandisk Down 13% as AI Selloff Deepens and EU Stalls FSD Approval",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRWZLZTJBeFlPeVFFMHFhWXFrdzRjeUVISHlKNGJyWmZVOEpneXMxbVVQaGtPbVZRQTJJdExkMmIyNTlQTVRkS0FLdm1NZlY1LURsX0dteHJqdTEwaEVkcFcxNXNCcEd6REZpUXl3b2NCcEEydEVhUmxrUGZMNEJJamhEb2dkaG1JNFVvbUM2QjV2RUJ3Smc?oc=5",
@@ -272,76 +153,6 @@
    "team": null,
    "trust": 2,
    "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1795707666_0": {
-   "title": "North Korea's Kim vows to build more nuclear weapons after ignoring Trump's overture",
-   "link": "https://www.npr.org/2026/11/26/g-s1-155955/north-korea-kim-nuclear-weapons-trump",
-   "sources": [
-    "NPR News",
-    "PBS NewsHour"
-   ],
-   "cat": "breaking",
-   "base": 120,
-   "pub": "2026-11-26T13:31:28+00:00",
-   "first_seen": "2026-11-26T15:41:06.810101+00:00",
-   "last_seen": "2026-11-27T18:24:58.271027+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 120,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1795707666_3": {
-   "title": "Egypt: At least 31 people died after fuel truck overturns on Giza highway near Cairo",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTzQta0htOVBwQy01aUdEVTZ6N3N4dTRlQU1xUEFmYVgzeEdDbFJBNHFDX0RtVUgyTTBBNmY2RnNRS190dllaWHlIMmhCa0ZHV25UeHVSbFdkdUJrMjJBS2RNYzV5TkJBLVA1THk3ekJSOUdTVnJ5RURCQ1RFMHFyWWt0M0lyazVpYTdwczVYVnhjZkdnSTBRZNIBmAFBVV95cUxQOUVZU2p2RGxzblpMSENLTU5YSFY4cnF4NThDU1piUWtFeEo0NWxXUFFkMnJZaXkwWHBteWVKOG5FQTNXZlYwc0ZhbXhlVGhVVTdMU2REbUxQOWtHeE5EdEtUcVhxTzRpazNWNHAyWm53UnNtdno2RFJ6N3I4Wm5VVHd3Y0N0dG5WRERFV0xLQjA1SGFmOG13Qg?oc=5",
-   "sources": [
-    "Google News Top Stories"
-   ],
-   "cat": "breaking",
-   "base": 80,
-   "pub": "2026-11-26T10:02:06+00:00",
-   "first_seen": "2026-11-26T15:41:06.810101+00:00",
-   "last_seen": "2026-11-26T15:41:06.810101+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 31,
-   "changelog": false
-  },
-  "s1795707666_5": {
-   "title": "Egypt tanker explosion kills 31 people as driver crashes into fuel truck in fiery highway crash",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcTJtLVRTTmczWXpYalJuY0hOeVNBWTFsU2xGVVc3TnhDVUFldHhCRU1lNEl6dFp2V0ROTTluYjQ4aFBUU0Y4SWF3NnNqWTkzQlg0NEFxMzI2RW9ibF9DTGVvZGVzVjFSX0lmem1ZR0V3Qm5kaGFFZHJxem9JbXJ0QQ?oc=5",
-   "sources": [
-    "CBS News",
-    "Google News Top Stories"
-   ],
-   "cat": "breaking",
-   "base": 75,
-   "pub": "2026-11-26T11:27:25+00:00",
-   "first_seen": "2026-11-26T15:41:06.810101+00:00",
-   "last_seen": "2026-11-27T00:08:13.834411+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 60,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1795707666_6": {
-   "title": "Highway explosion in Giza: How deadly are Egypt\u2019s roads and railways?",
-   "link": "https://www.aljazeera.com/news/2026/11/26/highway-explosion-in-giza-how-deadly-are-egypts-roads-and-railways?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "cat": "breaking",
-   "base": 75,
-   "pub": "2026-11-26T11:22:59+00:00",
-   "first_seen": "2026-11-26T15:41:06.810101+00:00",
-   "last_seen": "2026-11-26T15:41:06.810101+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 60,
    "cas": 0,
    "changelog": false
   },
@@ -511,7 +322,7 @@
    "base": 60,
    "pub": "2026-11-26T22:51:55+00:00",
    "first_seen": "2026-11-27T00:08:13.834411+00:00",
-   "last_seen": "2026-11-28T09:24:30.932408+00:00",
+   "last_seen": "2026-11-28T17:45:50.704720+00:00",
    "team": null,
    "trust": 2,
    "gate": 60,
@@ -631,7 +442,7 @@
    "base": 110,
    "pub": "2026-11-26T19:47:00+00:00",
    "first_seen": "2026-11-27T00:08:13.834411+00:00",
-   "last_seen": "2026-11-28T01:37:24.237775+00:00",
+   "last_seen": "2026-11-28T17:45:50.704720+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -649,7 +460,7 @@
    "base": 110,
    "pub": "2026-11-26T10:06:00+00:00",
    "first_seen": "2026-11-27T00:08:13.834411+00:00",
-   "last_seen": "2026-11-28T01:37:24.237775+00:00",
+   "last_seen": "2026-11-28T17:45:50.704720+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -661,13 +472,14 @@
    "link": "https://electrek.co/2026/11/26/tesla-deploys-mobile-superchargers-thanksgiving-travel/",
    "sources": [
     "Electrek",
-    "Google News Tesla"
+    "Google News Tesla",
+    "Not a Tesla App"
    ],
    "cat": "tesla",
    "base": 80,
    "pub": "2026-11-26T17:33:21+00:00",
    "first_seen": "2026-11-27T00:08:13.834411+00:00",
-   "last_seen": "2026-11-28T01:37:24.237775+00:00",
+   "last_seen": "2026-11-28T17:45:50.704720+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -685,7 +497,7 @@
    "base": 110,
    "pub": "2026-11-26T17:46:00+00:00",
    "first_seen": "2026-11-27T00:08:13.834411+00:00",
-   "last_seen": "2026-11-28T09:24:30.932408+00:00",
+   "last_seen": "2026-11-28T17:45:50.704720+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -726,23 +538,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1795768436_3": {
-   "title": "Putin has 'shown restraint' by not using nuclear weapons in Ukraine, Kushner says",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOODR2ajBzRFlGcHF5aGRJcDFBcFIxaHhLZGJaQWFwdGgwakQzbHpfLXJrSnJyV09QZlpWellRRkpZUG1vaDB5M0NJZmFJdzAxbURUUkQ5MXcxUHhGbUQyMVNnakJXc0JvSnJDTWZ2VTRQWVNSUnRZdDVnV3ZaT0FEdEdkT1lEZ2R3dmdlaThDWDgyNWZFNGxzdWlLMVRVclJXS1RmOVIxR0IxcHBvODJzMllVXzRTaGctNmF4OXh5eDhkS2E3?oc=5",
-   "sources": [
-    "Google News Top Stories"
-   ],
-   "cat": "breaking",
-   "base": 120,
-   "pub": "2026-11-26T17:22:00+00:00",
-   "first_seen": "2026-11-27T08:33:56.425150+00:00",
-   "last_seen": "2026-11-27T08:33:56.425150+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 120,
-   "cas": 0,
-   "changelog": false
-  },
   "s1795768436_6": {
    "title": "At least 13 Niger soldiers killed in Sanam armed attack",
    "link": "https://www.aljazeera.com/news/2026/11/27/at-least-13-niger-soldiers-killed-in-sanam-armed-attack?traffic_source=rss",
@@ -770,7 +565,7 @@
    "base": 80,
    "pub": "2026-11-27T02:15:50+00:00",
    "first_seen": "2026-11-27T08:33:56.425150+00:00",
-   "last_seen": "2026-11-28T01:37:24.237775+00:00",
+   "last_seen": "2026-11-28T17:45:50.704720+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -788,7 +583,7 @@
    "base": 80,
    "pub": "2026-11-25T15:45:37+00:00",
    "first_seen": "2026-11-27T08:33:56.425150+00:00",
-   "last_seen": "2026-11-28T09:24:30.932408+00:00",
+   "last_seen": "2026-11-28T17:45:50.704720+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -875,7 +670,7 @@
    "base": 60,
    "pub": "2026-11-27T11:00:16+00:00",
    "first_seen": "2026-11-27T18:24:58.271027+00:00",
-   "last_seen": "2026-11-27T18:24:58.271027+00:00",
+   "last_seen": "2026-11-28T17:45:50.704720+00:00",
    "team": null,
    "trust": 2,
    "gate": 60,
@@ -909,7 +704,7 @@
    "base": 80,
    "pub": "2026-11-27T18:18:46+00:00",
    "first_seen": "2026-11-27T18:24:58.271027+00:00",
-   "last_seen": "2026-11-28T09:24:30.932408+00:00",
+   "last_seen": "2026-11-28T17:45:50.704720+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -926,7 +721,7 @@
    "base": 80,
    "pub": "2026-11-27T15:34:52+00:00",
    "first_seen": "2026-11-27T18:24:58.271027+00:00",
-   "last_seen": "2026-11-28T09:24:30.932408+00:00",
+   "last_seen": "2026-11-28T17:45:50.704720+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -943,42 +738,8 @@
    "base": 80,
    "pub": "2026-11-27T12:30:00+00:00",
    "first_seen": "2026-11-27T18:24:58.271027+00:00",
-   "last_seen": "2026-11-27T18:24:58.271027+00:00",
+   "last_seen": "2026-11-28T17:45:50.704720+00:00",
    "team": "flyers",
-   "trust": 3,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1795803898_23": {
-   "title": "Tesla FSD V15 Improvements Coming: Faster Reality View, Purple Tint Fix, Santa Mode & More",
-   "link": "https://www.notateslaapp.com/news/5078/improvements-coming-to-fsd-v15-lower-latency-for-reality-view-santa-mode-more",
-   "sources": [
-    "Not a Tesla App"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-11-24T23:34:00+00:00",
-   "first_seen": "2026-11-27T18:24:58.271027+00:00",
-   "last_seen": "2026-11-27T18:24:58.271027+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1795803898_25": {
-   "title": "Tesla FSD V15 Finally Lets You Hide FSD Visuals and Use Maps Full Screen",
-   "link": "https://www.notateslaapp.com/news/5076/tesla-fsd-v15-lets-you-hide-fsd-visuals-with-map-view-and-calm-mode",
-   "sources": [
-    "Not a Tesla App"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-11-24T21:25:00+00:00",
-   "first_seen": "2026-11-27T18:24:58.271027+00:00",
-   "last_seen": "2026-11-27T18:24:58.271027+00:00",
-   "team": null,
    "trust": 3,
    "gate": 0,
    "cas": 0,
@@ -995,7 +756,7 @@
    "base": 80,
    "pub": "2026-11-27T14:48:15+00:00",
    "first_seen": "2026-11-27T18:24:58.271027+00:00",
-   "last_seen": "2026-11-28T09:24:30.932408+00:00",
+   "last_seen": "2026-11-28T17:45:50.704720+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1012,7 +773,7 @@
    "base": 80,
    "pub": "2026-11-27T16:45:05+00:00",
    "first_seen": "2026-11-27T18:24:58.271027+00:00",
-   "last_seen": "2026-11-28T09:24:30.932408+00:00",
+   "last_seen": "2026-11-28T17:45:50.704720+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1029,7 +790,7 @@
    "base": 80,
    "pub": "2026-11-27T16:25:05+00:00",
    "first_seen": "2026-11-27T18:24:58.271027+00:00",
-   "last_seen": "2026-11-28T09:24:30.932408+00:00",
+   "last_seen": "2026-11-28T17:45:50.704720+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1097,7 +858,7 @@
    "base": 120,
    "pub": "2026-11-27T20:39:57+00:00",
    "first_seen": "2026-11-28T01:37:24.237775+00:00",
-   "last_seen": "2026-11-28T01:37:24.237775+00:00",
+   "last_seen": "2026-11-28T17:45:50.704720+00:00",
    "team": null,
    "trust": 2,
    "gate": 120,
@@ -1114,7 +875,7 @@
    "base": 80,
    "pub": "2026-11-27T14:30:00+00:00",
    "first_seen": "2026-11-28T01:37:24.237775+00:00",
-   "last_seen": "2026-11-28T09:24:30.932408+00:00",
+   "last_seen": "2026-11-28T17:45:50.704720+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1148,7 +909,7 @@
    "base": 110,
    "pub": "2026-11-27T20:46:00+00:00",
    "first_seen": "2026-11-28T01:37:24.237775+00:00",
-   "last_seen": "2026-11-28T01:37:24.237775+00:00",
+   "last_seen": "2026-11-28T17:45:50.704720+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1165,7 +926,7 @@
    "base": 80,
    "pub": "2026-11-28T00:25:07+00:00",
    "first_seen": "2026-11-28T01:37:24.237775+00:00",
-   "last_seen": "2026-11-28T09:24:30.932408+00:00",
+   "last_seen": "2026-11-28T17:45:50.704720+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1182,7 +943,7 @@
    "base": 80,
    "pub": "2026-11-27T19:48:19+00:00",
    "first_seen": "2026-11-28T01:37:24.237775+00:00",
-   "last_seen": "2026-11-28T09:24:30.932408+00:00",
+   "last_seen": "2026-11-28T17:45:50.704720+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1199,7 +960,7 @@
    "base": 80,
    "pub": "2026-11-27T14:04:09+00:00",
    "first_seen": "2026-11-28T01:37:24.237775+00:00",
-   "last_seen": "2026-11-28T09:24:30.932408+00:00",
+   "last_seen": "2026-11-28T17:45:50.704720+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1234,7 +995,7 @@
    "base": 35,
    "pub": "2026-11-28T03:37:21+00:00",
    "first_seen": "2026-11-28T09:24:30.932408+00:00",
-   "last_seen": "2026-11-28T09:24:30.932408+00:00",
+   "last_seen": "2026-11-28T17:45:50.704720+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1251,7 +1012,7 @@
    "base": 80,
    "pub": "2026-11-28T03:12:00+00:00",
    "first_seen": "2026-11-28T09:24:30.932408+00:00",
-   "last_seen": "2026-11-28T09:24:30.932408+00:00",
+   "last_seen": "2026-11-28T17:45:50.704720+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -1268,7 +1029,7 @@
    "base": 80,
    "pub": "2026-11-28T00:41:00+00:00",
    "first_seen": "2026-11-28T09:24:30.932408+00:00",
-   "last_seen": "2026-11-28T09:24:30.932408+00:00",
+   "last_seen": "2026-11-28T17:45:50.704720+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -1302,7 +1063,7 @@
    "base": 80,
    "pub": "2026-11-28T03:03:55+00:00",
    "first_seen": "2026-11-28T09:24:30.932408+00:00",
-   "last_seen": "2026-11-28T09:24:30.932408+00:00",
+   "last_seen": "2026-11-28T17:45:50.704720+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1325,6 +1086,127 @@
    "gate": 0,
    "cas": 0,
    "changelog": false
+  },
+  "s1795887950_0": {
+   "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+   "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+   "sources": [
+    "ABC News",
+    "NPR News"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2026-11-28T11:32:37+00:00",
+   "first_seen": "2026-11-28T17:45:50.704720+00:00",
+   "last_seen": "2026-11-28T17:45:50.704720+00:00",
+   "team": null,
+   "trust": 3,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1795887950_2": {
+   "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XMk50RGlkOXd3WG1YOW56UHBybHV5TkpQVkN0RjdUR1k1bEdfMUZUeDRPLXBQcVVrTkN6ZUxVQUlkYkJSV1RRVjh3Y01UbkdLVTc0RXJ3aThxV2M?oc=5",
+   "sources": [
+    "Google News Top Stories"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2026-11-28T14:10:01+00:00",
+   "first_seen": "2026-11-28T17:45:50.704720+00:00",
+   "last_seen": "2026-11-28T17:45:50.704720+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1795887950_4": {
+   "title": "At least 10 killed across Ukraine; Russia downs over 1,200 drones overnight",
+   "link": "https://www.cbsnews.com/news/russia-ukraine-war-deaths-drones-near-record/",
+   "sources": [
+    "CBS News"
+   ],
+   "cat": "breaking",
+   "base": 95,
+   "pub": "2026-11-28T17:27:25+00:00",
+   "first_seen": "2026-11-28T17:45:50.704720+00:00",
+   "last_seen": "2026-11-28T17:45:50.704720+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 10,
+   "changelog": false
+  },
+  "s1795887950_13": {
+   "title": "A Matvei Michkov trade feels inevitable for the Flyers now",
+   "link": "https://www.broadstreethockey.com/post/a-matvei-michkov-trade-feels-inevitable-for-the-flyers-now/",
+   "sources": [
+    "Broad Street Hockey",
+    "Google News Philly Sports"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-11-28T12:00:00+00:00",
+   "first_seen": "2026-11-28T17:45:50.704720+00:00",
+   "last_seen": "2026-11-28T17:45:50.704720+00:00",
+   "team": "flyers",
+   "trust": 3,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1795887950_17": {
+   "title": "Projected 2027 Opening Day Lineup for Phillies Features Free Agent Signing",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLWhJeDdRVDdPZ3kxMXVqY3J5Wm1hUGxIMW4yVWF0NzI2ei1RZUNVWWlxdVAwdzZMamp5N0c0Uks5YTJCTkpMeFk0cnZOdVlZZGEydmZyTlM4X3pXbnYteFVrTHF1b2xNX3Y3MUNqaXJqWU9kc1RTM2lTZ2xqbzBlSC1YbUhiTHlNa0E2YXVkQ3I0eTdfZ2FVNUxsTTNrQUlHdWxUVGZHMzAwbkxVTmYzSg?oc=5",
+   "sources": [
+    "Google News Philly Sports"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-11-28T15:02:56+00:00",
+   "first_seen": "2026-11-28T17:45:50.704720+00:00",
+   "last_seen": "2026-11-28T17:45:50.704720+00:00",
+   "team": "phillies",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1795887950_20": {
+   "title": "Tap to Drive, Tap to Park: Tesla FSD V15 Update Coming Soon",
+   "link": "https://www.notateslaapp.com/news/5102/tesla-fsd-v15-to-get-point-to-drive-in-upcoming-update",
+   "sources": [
+    "Not a Tesla App"
+   ],
+   "cat": "tesla",
+   "base": 110,
+   "pub": "2026-11-28T13:00:00+00:00",
+   "first_seen": "2026-11-28T17:45:50.704720+00:00",
+   "last_seen": "2026-11-28T17:45:50.704720+00:00",
+   "team": null,
+   "trust": 3,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1795887950_31": {
+   "title": "RDW: Zero Incidents in 24M km of Tesla FSD Data",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU3g5UGVDZGFYaVc5dC00VmtZbEltaElnN290bkROYlZXYWNNdGdQeEk1SmxvV3hzV2otaDMtY1AtaWZuekoxcVA0NzZJS1hfT1VVanB1NC1QZTB5aXdHZ1pNbHFaVEwxM2t1d2RjYXE2SGxqUHFYZmNrVmE5UlVJUEh0NmZJYmpIUU9jbXBSRzkwVGJydDNfTDlRSHRxYkRfWldpUQ?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-11-28T14:30:08+00:00",
+   "first_seen": "2026-11-28T17:45:50.704720+00:00",
+   "last_seen": "2026-11-28T17:45:50.704720+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
   }
  },
  "feeds": {
@@ -1337,8 +1219,8 @@
    "modified": ""
   },
   "https://www.pbs.org/newshour/feeds/rss/headlines": {
-   "etag": "W/\"b3b8c1dfcd5bea5a9da972bfc79f1d8f\"",
-   "modified": "Sat, 28 Nov 2026 09:14:54 GMT"
+   "etag": "W/\"0d28207deef58a3d0edd815053ae9f2d\"",
+   "modified": "Sat, 28 Nov 2026 17:44:09 GMT"
   },
   "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1350,15 +1232,15 @@
   },
   "https://www.cbsnews.com/latest/rss/main": {
    "etag": "",
-   "modified": "Sat, 28 Nov 2026 09:19:43 GMT"
+   "modified": "Sat, 28 Nov 2026 17:43:40 GMT"
   },
   "https://abcnews.go.com/abcnews/topstories": {
    "etag": "",
    "modified": ""
   },
   "https://www.aljazeera.com/xml/rss/all.xml": {
-   "etag": "W/\"1d529e6b601d82935a4073b505bae746\"",
-   "modified": "Sat, 28 Nov 2026 09:18:37 GMT"
+   "etag": "W/\"8e668527c88a914b369c4852960ccb30\"",
+   "modified": "Sat, 28 Nov 2026 17:30:05 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1366,35 +1248,35 @@
   },
   "https://6abc.com/feed/": {
    "etag": "",
-   "modified": "Sat, 28 Nov 2026 09:25:20 GMT"
+   "modified": "Sat, 28 Nov 2026 17:46:20 GMT"
   },
   "https://whyy.org/feed/": {
-   "etag": "\"717efac5459ebb4eedc47ff5c7b50763\"",
-   "modified": "Sat, 28 Nov 2026 00:10:50 GMT"
+   "etag": "\"2572647a23dbb2ff68dd3509723a2985\"",
+   "modified": "Sat, 28 Nov 2026 16:27:19 GMT"
   },
   "https://www.phillyvoice.com/feed/": {
    "etag": "",
-   "modified": "Sat, 28 Nov 2026 03:26:54 GMT"
+   "modified": "Sat, 28 Nov 2026 13:27:55 GMT"
   },
   "https://www.bleedinggreennation.com/rss/index.xml": {
    "etag": "W/\"c1eef29d3a1ea7f6387b7e19a613f97e\"",
    "modified": ""
   },
   "https://www.broadstreethockey.com/rss/index.xml": {
-   "etag": "",
-   "modified": ""
+   "etag": "\"c0b2646332461402bfa985b9b09e3e1d\"",
+   "modified": "Sat, 28 Nov 2026 12:30:15 GMT"
   },
   "https://www.thegoodphight.com/rss/index.xml": {
-   "etag": "W/\"d7f09fc2a58e9970b338d93c62343cb2\"",
+   "etag": "W/\"ff59eb703b95eb0662c61190547440ce\"",
    "modified": ""
   },
   "https://www.libertyballers.com/rss/index.xml": {
-   "etag": "W/\"8b293105b5ef4eb08056d51569266e5f\"",
+   "etag": "W/\"433f9d0f846e00a92f0f54dbe29ba1e7\"",
    "modified": ""
   },
   "https://www.crossingbroad.com/feed/": {
-   "etag": "\"cb4d6a0f4d3f0028191fa099ddd8e4d4\"",
-   "modified": "Sat, 28 Nov 2026 01:00:00 GMT"
+   "etag": "\"5712421f61b255f8db4fbbed0e537d13\"",
+   "modified": "Sat, 28 Nov 2026 14:55:41 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia%20Eagles%20OR%20Flyers%20OR%20Phillies%20OR%2076ers&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1406,11 +1288,11 @@
   },
   "https://www.notateslaapp.com/rss": {
    "etag": "",
-   "modified": "Fri, 27 Nov 2026 20:47:28 GMT"
+   "modified": "Sat, 28 Nov 2026 16:26:16 GMT"
   },
   "https://electrek.co/feed/": {
-   "etag": "W/\"1501a8e4aa34af45d18b2c89e2732a2f\"",
-   "modified": "Sat, 28 Nov 2026 00:21:10 GMT"
+   "etag": "W/\"b6b1c7032b55fa358d50ae561b63837c\"",
+   "modified": "Sat, 28 Nov 2026 16:11:04 GMT"
   },
   "https://insideevs.com/feed/": {
    "etag": "",
@@ -1421,8 +1303,8 @@
    "modified": ""
   },
   "https://techcrunch.com/category/artificial-intelligence/feed/": {
-   "etag": "W/\"295f33c386134188603235972bd1fc1e\"",
-   "modified": "Fri, 27 Nov 2026 17:09:46 GMT"
+   "etag": "W/\"d55695b264d7884f644eaa425953dba8\"",
+   "modified": "Sat, 28 Nov 2026 16:43:45 GMT"
   },
   "https://news.google.com/rss/search?q=artificial%20intelligence%20OR%20ChatGPT%20OR%20Claude&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
