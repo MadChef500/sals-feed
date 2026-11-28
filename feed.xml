@@ -4,7 +4,7 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 17:45:50 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 23:00:20 +0000</lastBuildDate>
     <ttl>20</ttl>
     <item>
       <title>⚡ Tap to Drive, Tap to Park: Tesla FSD V15 Update Coming Soon</title>
@@ -12,7 +12,15 @@
       <guid isPermaLink="true">https://www.notateslaapp.com/news/5102/tesla-fsd-v15-to-get-point-to-drive-in-upcoming-update</guid>
       <pubDate>Sat, 28 Nov 2026 13:00:00 +0000</pubDate>
       <category>tesla</category>
-      <description>Not a Tesla App - Nov 28, 08:00 AM ET</description>
+      <description>Google News Tesla, Not a Tesla App - Nov 28, 08:00 AM ET</description>
+    </item>
+    <item>
+      <title>🤖 Anthropic denies that Claude is ‘trained to sabotage work’</title>
+      <link>https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</guid>
+      <pubDate>Sat, 28 Nov 2026 20:45:00 +0000</pubDate>
+      <category>ai</category>
+      <description>TechCrunch AI - Nov 28, 03:45 PM ET</description>
     </item>
     <item>
       <title>🌍 At least 10 killed across Ukraine; Russia downs over 1,200 drones overnight</title>

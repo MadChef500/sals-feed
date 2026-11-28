@@ -1,22 +1,5 @@
 {
  "stories": {
-  "s1795618324_32": {
-   "title": "Tesla has built some incredible machines. And Optimus could top them ALL. The ambition? The BEST product ever made. Of ANY kind. One powerful AI, 3 different platforms. FSD, Robotaxi, and Optimus, all learning from a huge amount of real-world videos. N",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oRW84cmgzTDd5M2E2U1A1RVowZThyc0FnaExIc3c1clJNMi11bDY4RG45MEc3bUNQTDVDSVQ5a0Q5S1ExQXo4UkNJN1RJQjVRSXhaVTlleURBNGpUM3A5VDVSN0JITUloNkpQbA?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-11-25T10:40:00+00:00",
-   "first_seen": "2026-11-25T14:52:04.310307+00:00",
-   "last_seen": "2026-11-25T23:23:14.193452+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1795648994_18": {
    "title": "Tesla Removes One of Full Self-Driving\u2019s Most Annoying Features: What the v15 Update Brings - Root-Nation.com",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMjdKT085LWh5N0hycmg1cDlaTjh2Zkh3bjBYRjVoWXUxS0E4NnNvSDh2aTV4Q2lWdEVWbzNXUFliTEpTNWVpd2NDSTN5a2xfM1hZd1NmOVpkWGNRRlhQMnJ3RDM0WEZtemRlbFpjZHhUTGpkcmZjY2FRY1BXZG9Ccg?oc=5",
@@ -292,43 +275,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1795738093_5": {
-   "title": "Judge strikes down Trump\u2019s latest restrictions on US birthright citizenship",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZVBLNFl2ckdFOE9EeGRZVm80YlNKRFpfTm5uR2pWaXF1UGl2YWpnSlpGOFZxY1JGUmFudWtpZ3lFNmhfYVJsSl85MXlaT3YySXJfaGhtVjgtNnY1bGRYT3NYdS1KNzc4a0pRUzNPaTRlXzN4QzRZTFo2djF6YXlpZ3J4dURfVXF2NHMyaEp1bDhrYl9jNHdxc0FGMlpLb0lSc3htcjlrcHhNdGVDV0cxbHEzckdlMUnSAbwBQVVfeXFMTkhXejgxZlZPek1FR0JiSjQya3dwY0tkcnlDTzJwY1FLc2lpazJnS0JTNGduZWNDUThQS2dTd0c0UWp1V3BmZm9WbW9qUENsYlNqWk5JdUcyeGEtVFhGSGtBbk9oNlRYZzF6ei16N3BJT3pNamtHbXFNOHU3cGRYVmZhYlNVcko0YUFsaEEyaDl3SHBRVi1vVUtoYXFiSnhzNE9DcFhuMnR3SGk2cUhCUnNSeS1LT2thT2psV1I?oc=5",
-   "sources": [
-    "Al Jazeera",
-    "Google News Breaking"
-   ],
-   "cat": "breaking",
-   "base": 60,
-   "pub": "2026-11-26T19:16:29+00:00",
-   "first_seen": "2026-11-27T00:08:13.834411+00:00",
-   "last_seen": "2026-11-28T01:37:24.237775+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 60,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1795738093_6": {
-   "title": "In Canada, Quebec\u2019s religious symbols ban faces a Supreme Court test",
-   "link": "https://www.aljazeera.com/features/2026/11/26/in-canada-quebecs-religious-symbols-ban-faces-a-supreme-court-test?traffic_source=rss",
-   "sources": [
-    "Al Jazeera",
-    "Google News Top Stories",
-    "PBS NewsHour"
-   ],
-   "cat": "breaking",
-   "base": 60,
-   "pub": "2026-11-26T22:51:55+00:00",
-   "first_seen": "2026-11-27T00:08:13.834411+00:00",
-   "last_seen": "2026-11-28T17:45:50.704720+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 60,
-   "cas": 0,
-   "changelog": false
-  },
   "s1795738093_9": {
    "title": "Wind knocks down trees in Philadelphia area, blocking roads and causing power outages",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYng1Z3hTTENZYTVnUjV6TEJ4WGpULU1hQWlEQWl1TWVaY3k5cEhqaHZ4dTRCdjMtYzZ1VzB0SDVwRnhTZVVvV2NrcUtKRzhDQWcyNy1hQWlvaHd3d2s5MC02R2FYV3FLQ29ERkZpdHNEZEV0VF82QktYRjZPb19FU2NQYTJtU1B2Uk1IanM1cVRIZkp6bnFudFJMYUJNTVpGNnlaUGhfdFZPMVpjT2V1dlNzOUdtZElQVjlfXzFkTXNObm9Gb0Nn?oc=5",
@@ -343,23 +289,6 @@
    "team": null,
    "trust": 2,
    "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1795738093_12": {
-   "title": "Teaneck High School shooting: 19-year-old shot, killed during Turkey Bowl football game in New Jersey",
-   "link": "https://6abc.com/story/teaneck-high-school-shooting-19-year-old-shot-killed-during-turkey-bowl-football-game-new-jersey/20086669/",
-   "sources": [
-    "6abc Action News"
-   ],
-   "cat": "breaking",
-   "base": 75,
-   "pub": "2026-11-26T20:53:55+00:00",
-   "first_seen": "2026-11-27T00:08:13.834411+00:00",
-   "last_seen": "2026-11-27T08:33:56.425150+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 60,
    "cas": 0,
    "changelog": false
   },
@@ -442,7 +371,7 @@
    "base": 110,
    "pub": "2026-11-26T19:47:00+00:00",
    "first_seen": "2026-11-27T00:08:13.834411+00:00",
-   "last_seen": "2026-11-28T17:45:50.704720+00:00",
+   "last_seen": "2026-11-28T23:00:20.059000+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -460,7 +389,7 @@
    "base": 110,
    "pub": "2026-11-26T10:06:00+00:00",
    "first_seen": "2026-11-27T00:08:13.834411+00:00",
-   "last_seen": "2026-11-28T17:45:50.704720+00:00",
+   "last_seen": "2026-11-28T23:00:20.059000+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -479,7 +408,7 @@
    "base": 80,
    "pub": "2026-11-26T17:33:21+00:00",
    "first_seen": "2026-11-27T00:08:13.834411+00:00",
-   "last_seen": "2026-11-28T17:45:50.704720+00:00",
+   "last_seen": "2026-11-28T23:00:20.059000+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -497,7 +426,7 @@
    "base": 110,
    "pub": "2026-11-26T17:46:00+00:00",
    "first_seen": "2026-11-27T00:08:13.834411+00:00",
-   "last_seen": "2026-11-28T17:45:50.704720+00:00",
+   "last_seen": "2026-11-28T23:00:20.059000+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -565,7 +494,7 @@
    "base": 80,
    "pub": "2026-11-27T02:15:50+00:00",
    "first_seen": "2026-11-27T08:33:56.425150+00:00",
-   "last_seen": "2026-11-28T17:45:50.704720+00:00",
+   "last_seen": "2026-11-28T23:00:20.059000+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -670,7 +599,7 @@
    "base": 60,
    "pub": "2026-11-27T11:00:16+00:00",
    "first_seen": "2026-11-27T18:24:58.271027+00:00",
-   "last_seen": "2026-11-28T17:45:50.704720+00:00",
+   "last_seen": "2026-11-28T23:00:20.059000+00:00",
    "team": null,
    "trust": 2,
    "gate": 60,
@@ -698,13 +627,14 @@
    "title": "Thousands of PECO customers remain without power after Thanksgiving nor\u2019easter",
    "link": "https://whyy.org/articles/peco-power-outage-thanksgiving-noreaster-2026/",
    "sources": [
+    "Google News Philadelphia",
     "WHYY"
    ],
    "cat": "local",
    "base": 80,
    "pub": "2026-11-27T18:18:46+00:00",
    "first_seen": "2026-11-27T18:24:58.271027+00:00",
-   "last_seen": "2026-11-28T17:45:50.704720+00:00",
+   "last_seen": "2026-11-28T23:00:20.059000+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -721,7 +651,7 @@
    "base": 80,
    "pub": "2026-11-27T15:34:52+00:00",
    "first_seen": "2026-11-27T18:24:58.271027+00:00",
-   "last_seen": "2026-11-28T17:45:50.704720+00:00",
+   "last_seen": "2026-11-28T23:00:20.059000+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -756,7 +686,7 @@
    "base": 80,
    "pub": "2026-11-27T14:48:15+00:00",
    "first_seen": "2026-11-27T18:24:58.271027+00:00",
-   "last_seen": "2026-11-28T17:45:50.704720+00:00",
+   "last_seen": "2026-11-28T23:00:20.059000+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -858,7 +788,7 @@
    "base": 120,
    "pub": "2026-11-27T20:39:57+00:00",
    "first_seen": "2026-11-28T01:37:24.237775+00:00",
-   "last_seen": "2026-11-28T17:45:50.704720+00:00",
+   "last_seen": "2026-11-28T23:00:20.059000+00:00",
    "team": null,
    "trust": 2,
    "gate": 120,
@@ -875,7 +805,7 @@
    "base": 80,
    "pub": "2026-11-27T14:30:00+00:00",
    "first_seen": "2026-11-28T01:37:24.237775+00:00",
-   "last_seen": "2026-11-28T17:45:50.704720+00:00",
+   "last_seen": "2026-11-28T23:00:20.059000+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -909,7 +839,7 @@
    "base": 110,
    "pub": "2026-11-27T20:46:00+00:00",
    "first_seen": "2026-11-28T01:37:24.237775+00:00",
-   "last_seen": "2026-11-28T17:45:50.704720+00:00",
+   "last_seen": "2026-11-28T23:00:20.059000+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -943,7 +873,7 @@
    "base": 80,
    "pub": "2026-11-27T19:48:19+00:00",
    "first_seen": "2026-11-28T01:37:24.237775+00:00",
-   "last_seen": "2026-11-28T17:45:50.704720+00:00",
+   "last_seen": "2026-11-28T23:00:20.059000+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -960,7 +890,7 @@
    "base": 80,
    "pub": "2026-11-27T14:04:09+00:00",
    "first_seen": "2026-11-28T01:37:24.237775+00:00",
-   "last_seen": "2026-11-28T17:45:50.704720+00:00",
+   "last_seen": "2026-11-28T23:00:20.059000+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -995,7 +925,7 @@
    "base": 35,
    "pub": "2026-11-28T03:37:21+00:00",
    "first_seen": "2026-11-28T09:24:30.932408+00:00",
-   "last_seen": "2026-11-28T17:45:50.704720+00:00",
+   "last_seen": "2026-11-28T23:00:20.059000+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1012,7 +942,7 @@
    "base": 80,
    "pub": "2026-11-28T03:12:00+00:00",
    "first_seen": "2026-11-28T09:24:30.932408+00:00",
-   "last_seen": "2026-11-28T17:45:50.704720+00:00",
+   "last_seen": "2026-11-28T23:00:20.059000+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -1029,7 +959,7 @@
    "base": 80,
    "pub": "2026-11-28T00:41:00+00:00",
    "first_seen": "2026-11-28T09:24:30.932408+00:00",
-   "last_seen": "2026-11-28T17:45:50.704720+00:00",
+   "last_seen": "2026-11-28T23:00:20.059000+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -1063,7 +993,7 @@
    "base": 80,
    "pub": "2026-11-28T03:03:55+00:00",
    "first_seen": "2026-11-28T09:24:30.932408+00:00",
-   "last_seen": "2026-11-28T17:45:50.704720+00:00",
+   "last_seen": "2026-11-28T23:00:20.059000+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1092,13 +1022,14 @@
    "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
    "sources": [
     "ABC News",
+    "Google News Top Stories",
     "NPR News"
    ],
    "cat": "breaking",
    "base": 60,
    "pub": "2026-11-28T11:32:37+00:00",
    "first_seen": "2026-11-28T17:45:50.704720+00:00",
-   "last_seen": "2026-11-28T17:45:50.704720+00:00",
+   "last_seen": "2026-11-28T23:00:20.059000+00:00",
    "team": null,
    "trust": 3,
    "gate": 60,
@@ -1132,7 +1063,7 @@
    "base": 95,
    "pub": "2026-11-28T17:27:25+00:00",
    "first_seen": "2026-11-28T17:45:50.704720+00:00",
-   "last_seen": "2026-11-28T17:45:50.704720+00:00",
+   "last_seen": "2026-11-28T23:00:20.059000+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1150,7 +1081,7 @@
    "base": 80,
    "pub": "2026-11-28T12:00:00+00:00",
    "first_seen": "2026-11-28T17:45:50.704720+00:00",
-   "last_seen": "2026-11-28T17:45:50.704720+00:00",
+   "last_seen": "2026-11-28T23:00:20.059000+00:00",
    "team": "flyers",
    "trust": 3,
    "gate": 0,
@@ -1167,7 +1098,7 @@
    "base": 80,
    "pub": "2026-11-28T15:02:56+00:00",
    "first_seen": "2026-11-28T17:45:50.704720+00:00",
-   "last_seen": "2026-11-28T17:45:50.704720+00:00",
+   "last_seen": "2026-11-28T23:00:20.059000+00:00",
    "team": "phillies",
    "trust": 2,
    "gate": 0,
@@ -1178,13 +1109,14 @@
    "title": "Tap to Drive, Tap to Park: Tesla FSD V15 Update Coming Soon",
    "link": "https://www.notateslaapp.com/news/5102/tesla-fsd-v15-to-get-point-to-drive-in-upcoming-update",
    "sources": [
+    "Google News Tesla",
     "Not a Tesla App"
    ],
    "cat": "tesla",
    "base": 110,
    "pub": "2026-11-28T13:00:00+00:00",
    "first_seen": "2026-11-28T17:45:50.704720+00:00",
-   "last_seen": "2026-11-28T17:45:50.704720+00:00",
+   "last_seen": "2026-11-28T23:00:20.059000+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1201,9 +1133,129 @@
    "base": 80,
    "pub": "2026-11-28T14:30:08+00:00",
    "first_seen": "2026-11-28T17:45:50.704720+00:00",
-   "last_seen": "2026-11-28T17:45:50.704720+00:00",
+   "last_seen": "2026-11-28T23:00:20.059000+00:00",
    "team": null,
    "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1795906820_1": {
+   "title": "Canada's Supreme Court largely upholds a Quebec ban on religious symbols for public servants",
+   "link": "https://www.pbs.org/newshour/world/canadas-supreme-court-largely-upholds-a-quebec-ban-on-religious-symbols-for-public-servants",
+   "sources": [
+    "PBS NewsHour"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2026-11-27T20:48:47+00:00",
+   "first_seen": "2026-11-28T23:00:20.059000+00:00",
+   "last_seen": "2026-11-28T23:00:20.059000+00:00",
+   "team": null,
+   "trust": 3,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1795906820_2": {
+   "title": "Magnitude 5 earthquake hits Los Angeles area",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EV0JXYWlvTFRyT05wbV9pYWVjZzI5Q0s5VzNVdGo0bEdQbzV0cDFiZFhhU0tOTklMRUhVVWZZWmNPaVFpSjlQdjkyaFMwRFY2VEpqbXJuNmlQbVAtQ1ZVWkl2UkJ2Z0hLNF82aHVZdTRwWXJGdGdYT09n?oc=5",
+   "sources": [
+    "CBS News",
+    "Google News Top Stories"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2026-11-28T19:50:00+00:00",
+   "first_seen": "2026-11-28T23:00:20.059000+00:00",
+   "last_seen": "2026-11-28T23:00:20.059000+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1795906820_7": {
+   "title": "2 earthquakes, aftershocks shake Los Angeles",
+   "link": "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975",
+   "sources": [
+    "ABC News"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2026-11-28T21:47:52+00:00",
+   "first_seen": "2026-11-28T23:00:20.059000+00:00",
+   "last_seen": "2026-11-28T23:00:20.059000+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1795906820_19": {
+   "title": "Eagles looking like geniuses as A.J. Brown trade turns into Patriots nightmare",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNT3ZkOThhaTFGaTFsUEwzc0ktVEpDc2xIcl9rUC1xS2VKTDRId1hWLUJOSjY5MzJGek9aT0FNdm1VYjZSVzlXZXBWSm1nSnVyY0JuTlRFbUVnaUFxWW1fbTlwRFk3QkxFYjhRMV9EQXI5bTB4VUV3ZzdROUk2OTNmTWxyRFRJUzcwamd5SU12bjlCMG9jZ3AwbmhIOWV0SXkyMXpKU2lPcGZfS3ZBMnJlZ1RsSHV5ak1XMllnUnZmNU5mdlFCaGtocVA0OWp6UQ?oc=5",
+   "sources": [
+    "Google News Philly Sports"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-11-28T21:55:00+00:00",
+   "first_seen": "2026-11-28T23:00:20.059000+00:00",
+   "last_seen": "2026-11-28T23:00:20.059000+00:00",
+   "team": "eagles",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1795906820_32": {
+   "title": "Tesla Reality View That Comes With FSD V15 Is Just the Latest Gimmick Nobody Will Remember Next Year",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUTk0ZDlFTDUtZWhyX2ZtTFc1ajg2Nlp5WURud0dNRE5PNXdfaHdaVlNTbTduSmljMzBGM0d0UHNNbExSOHUzMjN0X1hhNmpVRUdvY19LQWlpZDdZNS1RaUhPaGhfTWk3QXdsaXMtN0s0bk05dHlCODR5cy1pSlE0clVWNlVpc254MDdCZTMtNGpySHpKLVNSdndBaHVaZmdPWk1yY09iRERVMERXUGVYUUVTY3hhNHh3amp2SngtSFNrSUd0WWU4Q1FzYmp2LTBnaHYzdnpsYmdOd0pPLWxJSw?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-11-28T19:57:58+00:00",
+   "first_seen": "2026-11-28T23:00:20.059000+00:00",
+   "last_seen": "2026-11-28T23:00:20.059000+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1795906820_35": {
+   "title": "Tesla threatens to call police over unauthorized FSD test; outlet refuses to pull footage",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbmphYmtyaFcxSFR5dTU2YWFURWRlRUhsWkFTeE9MTU5haUZzM2pjbXBuUGE1a19NcG1STnhWVnJ1a3ZNbHMzSU1Rc2UtOGJON0lWTmN5YmZGX2h1YkVDU3dtb3p6bjl5c3NzNEtyc19Ma1lQdk9QN2J5VGlYcjMzSTFOZFBhaGFjM0R3?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-11-28T18:39:00+00:00",
+   "first_seen": "2026-11-28T23:00:20.059000+00:00",
+   "last_seen": "2026-11-28T23:00:20.059000+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1795906820_40": {
+   "title": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
+   "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "sources": [
+    "TechCrunch AI"
+   ],
+   "cat": "ai",
+   "base": 80,
+   "pub": "2026-11-28T20:45:00+00:00",
+   "first_seen": "2026-11-28T23:00:20.059000+00:00",
+   "last_seen": "2026-11-28T23:00:20.059000+00:00",
+   "team": null,
+   "trust": 3,
    "gate": 0,
    "cas": 0,
    "changelog": false
@@ -1219,8 +1271,8 @@
    "modified": ""
   },
   "https://www.pbs.org/newshour/feeds/rss/headlines": {
-   "etag": "W/\"0d28207deef58a3d0edd815053ae9f2d\"",
-   "modified": "Sat, 28 Nov 2026 17:44:09 GMT"
+   "etag": "W/\"445ef385427263068fdbcd2c2ad17eed\"",
+   "modified": "Sat, 28 Nov 2026 22:50:25 GMT"
   },
   "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1232,15 +1284,15 @@
   },
   "https://www.cbsnews.com/latest/rss/main": {
    "etag": "",
-   "modified": "Sat, 28 Nov 2026 17:43:40 GMT"
+   "modified": "Sat, 28 Nov 2026 22:58:29 GMT"
   },
   "https://abcnews.go.com/abcnews/topstories": {
    "etag": "",
    "modified": ""
   },
   "https://www.aljazeera.com/xml/rss/all.xml": {
-   "etag": "W/\"8e668527c88a914b369c4852960ccb30\"",
-   "modified": "Sat, 28 Nov 2026 17:30:05 GMT"
+   "etag": "W/\"56c0def03d9cc85be6287df4da112809\"",
+   "modified": "Sat, 28 Nov 2026 22:43:26 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1248,7 +1300,7 @@
   },
   "https://6abc.com/feed/": {
    "etag": "",
-   "modified": "Sat, 28 Nov 2026 17:46:20 GMT"
+   "modified": "Sat, 28 Nov 2026 23:00:38 GMT"
   },
   "https://whyy.org/feed/": {
    "etag": "\"2572647a23dbb2ff68dd3509723a2985\"",
@@ -1256,39 +1308,39 @@
   },
   "https://www.phillyvoice.com/feed/": {
    "etag": "",
-   "modified": "Sat, 28 Nov 2026 13:27:55 GMT"
+   "modified": "Sat, 28 Nov 2026 21:06:20 GMT"
   },
   "https://www.bleedinggreennation.com/rss/index.xml": {
-   "etag": "W/\"c1eef29d3a1ea7f6387b7e19a613f97e\"",
+   "etag": "W/\"5fa5825fc34674568e1d62f55700cf13\"",
    "modified": ""
   },
   "https://www.broadstreethockey.com/rss/index.xml": {
-   "etag": "\"c0b2646332461402bfa985b9b09e3e1d\"",
-   "modified": "Sat, 28 Nov 2026 12:30:15 GMT"
+   "etag": "\"2023f7f2227e14b397216289741daf0e\"",
+   "modified": "Sat, 28 Nov 2026 21:00:00 GMT"
   },
   "https://www.thegoodphight.com/rss/index.xml": {
    "etag": "W/\"ff59eb703b95eb0662c61190547440ce\"",
    "modified": ""
   },
   "https://www.libertyballers.com/rss/index.xml": {
-   "etag": "W/\"433f9d0f846e00a92f0f54dbe29ba1e7\"",
+   "etag": "W/\"5c1ce7d8e6173a26985fb8258fbd8a3c\"",
    "modified": ""
   },
   "https://www.crossingbroad.com/feed/": {
-   "etag": "\"5712421f61b255f8db4fbbed0e537d13\"",
-   "modified": "Sat, 28 Nov 2026 14:55:41 GMT"
+   "etag": "\"2b63c625da78acad205e18dcf5f76557\"",
+   "modified": "Sat, 28 Nov 2026 21:45:00 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia%20Eagles%20OR%20Flyers%20OR%20Phillies%20OR%2076ers&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
    "modified": ""
   },
   "https://www.teslarati.com/feed/": {
-   "etag": "\"214d9c1d56371a18bb547435d2f62717\"",
-   "modified": "Fri, 27 Nov 2026 16:37:01 GMT"
+   "etag": "\"aee9fb12298e418a9c6a9fe308367073\"",
+   "modified": "Sat, 28 Nov 2026 18:52:34 GMT"
   },
   "https://www.notateslaapp.com/rss": {
    "etag": "",
-   "modified": "Sat, 28 Nov 2026 16:26:16 GMT"
+   "modified": "Sat, 28 Nov 2026 21:47:59 GMT"
   },
   "https://electrek.co/feed/": {
    "etag": "W/\"b6b1c7032b55fa358d50ae561b63837c\"",
@@ -1303,8 +1355,8 @@
    "modified": ""
   },
   "https://techcrunch.com/category/artificial-intelligence/feed/": {
-   "etag": "W/\"d55695b264d7884f644eaa425953dba8\"",
-   "modified": "Sat, 28 Nov 2026 16:43:45 GMT"
+   "etag": "W/\"f32ef1889de84d236a675f3fb582ff1e\"",
+   "modified": "Sat, 28 Nov 2026 22:28:10 GMT"
   },
   "https://news.google.com/rss/search?q=artificial%20intelligence%20OR%20ChatGPT%20OR%20Claude&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
