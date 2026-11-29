@@ -1,92 +1,5 @@
 {
  "stories": {
-  "s1795648994_22": {
-   "title": "Tesla's FSD Update Looks Like Something Out Of A Video Game",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iY3VmNFVVbUNWLUVhTlUxSjJyWFZVUlVvSnNoT3c1aEduOUVMVUhMaXdnMWFIeklLZUpVSktjbTBBLThsT1RENHJQeTFwTVdzRHVwdDNSZE5fMDVhcWVxV2Rub09RZw?oc=5",
-   "sources": [
-    "Google News Tesla",
-    "Not a Tesla App"
-   ],
-   "cat": "tesla",
-   "base": 110,
-   "pub": "2026-11-25T19:59:00+00:00",
-   "first_seen": "2026-11-25T23:23:14.193452+00:00",
-   "last_seen": "2026-11-29T03:44:43.587578+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1795648994_23": {
-   "title": "Tesla Nearly Doubles Dallas Robotaxi Service Area",
-   "link": "https://www.notateslaapp.com/news/5081/tesla-nearly-doubles-dallas-robotaxi-service-area",
-   "sources": [
-    "Not a Tesla App"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-11-25T18:54:00+00:00",
-   "first_seen": "2026-11-25T23:23:14.193452+00:00",
-   "last_seen": "2026-11-28T17:45:50.704720+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1795648994_24": {
-   "title": "Europe Delays Tesla FSD Approval Vote, Again",
-   "link": "https://www.notateslaapp.com/news/5080/europe-delays-tesla-fsd-approval-vote-again",
-   "sources": [
-    "Google News Tesla",
-    "Not a Tesla App"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-11-25T17:46:00+00:00",
-   "first_seen": "2026-11-25T23:23:14.193452+00:00",
-   "last_seen": "2026-11-28T17:45:50.704720+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1795648994_40": {
-   "title": "Italy becomes the 12th European country to approve FSD (Tesla Assisted Driving), watch the first impressions",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNT0FFMzByenhTY2Z5VExSajhaWWo4RlQ3Ri1FU09KZzI0cWlhbHNHbi1FUHVtWEtBS0ZMN3lOcG9HYzY2eG95QTJyNmJTZG9oVmhMTDhHTTRWa3lienhoSmI2OUxSeWhyQWsyd2NWQU93d19uNVFlTFA0SC1HRmVPN3pScTd3UUxKRUp6TUtzMHlEOUdkN0FDY2JKWm9HNXZYMloxa1pDZ1dKa0dmSFNHdWNHWVVuWTdUNEFPMWRybFNHdWltM0VES2FFcVQ1bkc2TXE2dFdNX09rbFViNEE?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-11-25T20:08:06+00:00",
-   "first_seen": "2026-11-25T23:23:14.193452+00:00",
-   "last_seen": "2026-11-27T08:33:56.425150+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1795670583_41": {
-   "title": "Tesla Sinks 5%, Sandisk Down 13% as AI Selloff Deepens and EU Stalls FSD Approval",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRWZLZTJBeFlPeVFFMHFhWXFrdzRjeUVISHlKNGJyWmZVOEpneXMxbVVQaGtPbVZRQTJJdExkMmIyNTlQTVRkS0FLdm1NZlY1LURsX0dteHJqdTEwaEVkcFcxNXNCcEd6REZpUXl3b2NCcEEydEVhUmxrUGZMNEJJamhEb2dkaG1JNFVvbUM2QjV2RUJ3Smc?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-11-25T16:31:41+00:00",
-   "first_seen": "2026-11-26T05:23:03.322203+00:00",
-   "last_seen": "2026-11-26T15:41:06.810101+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1795670583_42": {
    "title": "Her Tesla Model Y Saw the State Trooper Before She Did, and the Owner Says That One Moment Made Her $99 FSD Subscription Worth It",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUE5HM1lmMlkyblE2dnpuaU1tbmRWSTFQdlpWS2pMcWdBQ3VzRnlWQ1EwUXpUVURmcm91THVUOVRBbm5ZdmxKLVZBSklmSGE1MElEcTg1TklMUGJpOGFOajJUUEZucl9pTWdYVVlUMXpUYkZ5bjljazRpWkdYM0RaQUhTaFZ1WTRNRUhHNHcxdWdRd0hKMjd1QTBXeVFsQ3ZIb1UtUzAxX09qb24tcGVPclAxcEZwRkFqMFE?oc=5",
@@ -155,91 +68,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1795738093_9": {
-   "title": "Wind knocks down trees in Philadelphia area, blocking roads and causing power outages",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYng1Z3hTTENZYTVnUjV6TEJ4WGpULU1hQWlEQWl1TWVaY3k5cEhqaHZ4dTRCdjMtYzZ1VzB0SDVwRnhTZVVvV2NrcUtKRzhDQWcyNy1hQWlvaHd3d2s5MC02R2FYV3FLQ29ERkZpdHNEZEV0VF82QktYRjZPb19FU2NQYTJtU1B2Uk1IanM1cVRIZkp6bnFudFJMYUJNTVpGNnlaUGhfdFZPMVpjT2V1dlNzOUdtZElQVjlfXzFkTXNObm9Gb0Nn?oc=5",
-   "sources": [
-    "Google News Philadelphia"
-   ],
-   "cat": "local",
-   "base": 80,
-   "pub": "2026-11-26T22:32:00+00:00",
-   "first_seen": "2026-11-27T00:08:13.834411+00:00",
-   "last_seen": "2026-11-28T09:24:30.932408+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1795738093_14": {
-   "title": "Thanksgiving nor\u2019easter brings record coastal flooding, damaging winds and power outages to Philly region",
-   "link": "https://whyy.org/articles/thanksgiving-philly-region-noreaster-coastal-flooding-damaging-winds-power-outages/",
-   "sources": [
-    "WHYY"
-   ],
-   "cat": "local",
-   "base": 80,
-   "pub": "2026-11-26T19:45:39+00:00",
-   "first_seen": "2026-11-27T00:08:13.834411+00:00",
-   "last_seen": "2026-11-27T18:24:58.271027+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1795738093_16": {
-   "title": "Catcher Market Shrinking on Phillies With Marlins Signing Slugger",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSkRydlpwWC1TUF9sbUltSklnVndOWHp1R2dPcVhEWXAxQzRGY3g1eWxsMEhuSjBpT3VFczhlWFU0a1VHTHNoLUNLMlJ4VWpKLThUWlhkbFhwRWo3dzhWaFd2TjFtcUNhTTdfaFpRdFVIZEl2bWJOQmVTUnpnVnNRTkk0c0JqaTJRZWFFU1pvQUVaVkZ6Wl80c2c0YzVKMFA1UVloZQ?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-11-26T18:00:00+00:00",
-   "first_seen": "2026-11-27T00:08:13.834411+00:00",
-   "last_seen": "2026-11-27T00:08:13.834411+00:00",
-   "team": "phillies",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1795738093_17": {
-   "title": "Charles Barkley\u2019s wild trade take on 76ers\u2019 VJ Edgecombe met with intense ridicule",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd094TWFPNzBGYVdLWlp1ZWN0QXJKWHhxeDVvcEszNDhScExDaVk2WFhncV9XNmo2MzFKakRxeWZwcTBoZGxMUzgyQUNOTVVNbm1VSjFVb0lBVkZvSlhReWpQeEUwbUZWY1J6SzJPNkxJM25Kb1F1clhiTG1rbUl5dVpqWjB6Y1l6REt3ZDZn?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-11-26T18:46:46+00:00",
-   "first_seen": "2026-11-27T00:08:13.834411+00:00",
-   "last_seen": "2026-11-27T00:08:13.834411+00:00",
-   "team": "sixers",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1795738093_18": {
-   "title": "Jalen Hurts Injury Update: Eagles QB Out vs. Cowboys on Thanksgiving, Expected to Miss Rest of Season With Blood Clots in His Lungs",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRFJ4dXFLaGdIOXR6Q1pJYnBOSjlzQVpWWFdsa3Bubm1wbk5FS1g5djBTREhJOW5MbDMzTkZhUTNQN0VRYVUwbkQ5b2JLSFdvbi0xNVNBQXRFMENSUXJPNk8tM3J1X09LM3BUXzdJY1ZMN1pCUnZMTDEyQk5zSmdnbEdVXzhYQ2x1?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 110,
-   "pub": "2026-11-26T20:30:44+00:00",
-   "first_seen": "2026-11-27T00:08:13.834411+00:00",
-   "last_seen": "2026-11-27T00:08:13.834411+00:00",
-   "team": "eagles",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1795738093_20": {
    "title": "Tesla FSD V15 Rolls Out to Model Ys Without Front Bumper Cameras",
    "link": "https://www.notateslaapp.com/news/5092/tesla-fsd-v15-rolls-out-to-model-ys-without-front-bumper-cameras",
@@ -251,7 +79,7 @@
    "base": 110,
    "pub": "2026-11-26T19:47:00+00:00",
    "first_seen": "2026-11-27T00:08:13.834411+00:00",
-   "last_seen": "2026-11-28T23:00:20.059000+00:00",
+   "last_seen": "2026-11-29T12:43:17.139585+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -288,7 +116,7 @@
    "base": 80,
    "pub": "2026-11-26T17:33:21+00:00",
    "first_seen": "2026-11-27T00:08:13.834411+00:00",
-   "last_seen": "2026-11-29T03:44:43.587578+00:00",
+   "last_seen": "2026-11-29T12:43:17.139585+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -306,7 +134,7 @@
    "base": 110,
    "pub": "2026-11-26T17:46:00+00:00",
    "first_seen": "2026-11-27T00:08:13.834411+00:00",
-   "last_seen": "2026-11-29T03:44:43.587578+00:00",
+   "last_seen": "2026-11-29T12:43:17.139585+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -330,23 +158,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1795768436_6": {
-   "title": "At least 13 Niger soldiers killed in Sanam armed attack",
-   "link": "https://www.aljazeera.com/news/2026/11/27/at-least-13-niger-soldiers-killed-in-sanam-armed-attack?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "cat": "breaking",
-   "base": 95,
-   "pub": "2026-11-27T04:06:52+00:00",
-   "first_seen": "2026-11-27T08:33:56.425150+00:00",
-   "last_seen": "2026-11-27T08:33:56.425150+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 13,
-   "changelog": false
-  },
   "s1795768436_12": {
    "title": "Here\u2019s Jerry Jones Doing the Walk of Shame After Cowboys Blow a 21-Point Lead in Home Loss to Three-Win Eagles Team Led by Quarterback Signed Off Dallas Practice Squad",
    "link": "https://www.crossingbroad.com/news/eagles/heres-jerry-jones-doing-the-walk-of-shame-after-cowboys-blow-a-21-point-lead-in-home-loss-to-three-win-eagles-team-led-by-quarterback-signed-off-dallas-practice-squad/",
@@ -359,24 +170,6 @@
    "first_seen": "2026-11-27T08:33:56.425150+00:00",
    "last_seen": "2026-11-28T23:00:20.059000+00:00",
    "team": "eagles",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1795768436_14": {
-   "title": "EU pushes back Tesla \u2018Full Self-Driving\u2019 vote meeting again, now set for December 15",
-   "link": "https://electrek.co/2026/11/25/eu-delays-tesla-fsd-vote-december-15-tcmv/",
-   "sources": [
-    "Electrek",
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-11-25T15:45:37+00:00",
-   "first_seen": "2026-11-27T08:33:56.425150+00:00",
-   "last_seen": "2026-11-28T17:45:50.704720+00:00",
-   "team": null,
    "trust": 2,
    "gate": 0,
    "cas": 0,
@@ -434,42 +227,6 @@
    "cas": 123,
    "changelog": false
   },
-  "s1795803898_1": {
-   "title": "Trump effectively ended asylum. Advocates look to the Supreme Court to restore it",
-   "link": "https://www.npr.org/2026/11/27/nx-s1-6037854/trump-effectively-ended-asylum-supreme-court",
-   "sources": [
-    "Google News Top Stories",
-    "NPR News"
-   ],
-   "cat": "breaking",
-   "base": 60,
-   "pub": "2026-11-27T10:00:00+00:00",
-   "first_seen": "2026-11-27T18:24:58.271027+00:00",
-   "last_seen": "2026-11-28T09:24:30.932408+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 60,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1795803898_4": {
-   "title": "Supreme Court to tackle AR-15 bans in blockbuster Second Amendment case",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVlJaa1Q2M2p2YXZ2dVVhbXlxVU4ySVJpcTZwSzBmRlh4LS04VTRkU041TzNweDFGQ05QUGEyWll3cUROQlRPcEQ3dTFXQzFUX2dxNURUMjFUd2pHamxfZTZOYUhVanBRcGFTVm9rNEIzSTNWVkNPNVBMQ0libHd3WVRKd3p3bkE?oc=5",
-   "sources": [
-    "Google News Top Stories",
-    "PBS NewsHour"
-   ],
-   "cat": "breaking",
-   "base": 60,
-   "pub": "2026-11-27T11:00:16+00:00",
-   "first_seen": "2026-11-27T18:24:58.271027+00:00",
-   "last_seen": "2026-11-29T03:44:43.587578+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 60,
-   "cas": 0,
-   "changelog": false
-  },
   "s1795803898_8": {
    "title": "Missing 82-year-old Schuylkill County woman last seen in Philadelphia",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWVF2WFhDak84THBPQm9KbjBrYzBVRl92czRBZ0JZTEluRmk4ZDBMa2VRVmc1TnU5XzdyMl9hNS1VRUVXUXhvSjdxdXViQlRESzdVMnRtcUV2UEJYWlJLb0JHQXBscFcxTDFlamExU09BQVhXRkxZYktXaWhrUkNNaWJDMU1Tc3AzZXhrdEFyVHlxb2k2TVJxWmJLYXRTUlE?oc=5",
@@ -498,7 +255,7 @@
    "base": 80,
    "pub": "2026-11-27T18:18:46+00:00",
    "first_seen": "2026-11-27T18:24:58.271027+00:00",
-   "last_seen": "2026-11-29T03:44:43.587578+00:00",
+   "last_seen": "2026-11-29T12:43:17.139585+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -515,7 +272,7 @@
    "base": 80,
    "pub": "2026-11-27T15:34:52+00:00",
    "first_seen": "2026-11-27T18:24:58.271027+00:00",
-   "last_seen": "2026-11-28T23:00:20.059000+00:00",
+   "last_seen": "2026-11-29T12:43:17.139585+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -550,7 +307,7 @@
    "base": 80,
    "pub": "2026-11-27T14:48:15+00:00",
    "first_seen": "2026-11-27T18:24:58.271027+00:00",
-   "last_seen": "2026-11-29T03:44:43.587578+00:00",
+   "last_seen": "2026-11-29T12:43:17.139585+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -567,7 +324,7 @@
    "base": 80,
    "pub": "2026-11-27T16:45:05+00:00",
    "first_seen": "2026-11-27T18:24:58.271027+00:00",
-   "last_seen": "2026-11-28T17:45:50.704720+00:00",
+   "last_seen": "2026-11-29T12:43:17.139585+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -584,7 +341,7 @@
    "base": 80,
    "pub": "2026-11-27T16:25:05+00:00",
    "first_seen": "2026-11-27T18:24:58.271027+00:00",
-   "last_seen": "2026-11-28T17:45:50.704720+00:00",
+   "last_seen": "2026-11-29T12:43:17.139585+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -703,7 +460,7 @@
    "base": 110,
    "pub": "2026-11-27T20:46:00+00:00",
    "first_seen": "2026-11-28T01:37:24.237775+00:00",
-   "last_seen": "2026-11-28T23:00:20.059000+00:00",
+   "last_seen": "2026-11-29T12:43:17.139585+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -737,7 +494,7 @@
    "base": 80,
    "pub": "2026-11-27T19:48:19+00:00",
    "first_seen": "2026-11-28T01:37:24.237775+00:00",
-   "last_seen": "2026-11-29T03:44:43.587578+00:00",
+   "last_seen": "2026-11-29T12:43:17.139585+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -754,7 +511,7 @@
    "base": 80,
    "pub": "2026-11-27T14:04:09+00:00",
    "first_seen": "2026-11-28T01:37:24.237775+00:00",
-   "last_seen": "2026-11-29T03:44:43.587578+00:00",
+   "last_seen": "2026-11-29T12:43:17.139585+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -857,7 +614,7 @@
    "base": 80,
    "pub": "2026-11-28T03:03:55+00:00",
    "first_seen": "2026-11-28T09:24:30.932408+00:00",
-   "last_seen": "2026-11-29T03:44:43.587578+00:00",
+   "last_seen": "2026-11-29T12:43:17.139585+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -893,7 +650,7 @@
    "base": 60,
    "pub": "2026-11-28T11:32:37+00:00",
    "first_seen": "2026-11-28T17:45:50.704720+00:00",
-   "last_seen": "2026-11-29T03:44:43.587578+00:00",
+   "last_seen": "2026-11-29T12:43:17.139585+00:00",
    "team": null,
    "trust": 3,
    "gate": 60,
@@ -928,7 +685,7 @@
    "base": 95,
    "pub": "2026-11-28T17:27:25+00:00",
    "first_seen": "2026-11-28T17:45:50.704720+00:00",
-   "last_seen": "2026-11-29T03:44:43.587578+00:00",
+   "last_seen": "2026-11-29T12:43:17.139585+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -946,7 +703,7 @@
    "base": 80,
    "pub": "2026-11-28T12:00:00+00:00",
    "first_seen": "2026-11-28T17:45:50.704720+00:00",
-   "last_seen": "2026-11-29T03:44:43.587578+00:00",
+   "last_seen": "2026-11-29T12:43:17.139585+00:00",
    "team": "flyers",
    "trust": 3,
    "gate": 0,
@@ -981,7 +738,7 @@
    "base": 110,
    "pub": "2026-11-28T13:00:00+00:00",
    "first_seen": "2026-11-28T17:45:50.704720+00:00",
-   "last_seen": "2026-11-29T03:44:43.587578+00:00",
+   "last_seen": "2026-11-29T12:43:17.139585+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -998,7 +755,7 @@
    "base": 80,
    "pub": "2026-11-28T14:30:08+00:00",
    "first_seen": "2026-11-28T17:45:50.704720+00:00",
-   "last_seen": "2026-11-29T03:44:43.587578+00:00",
+   "last_seen": "2026-11-29T12:43:17.139585+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1026,6 +783,7 @@
    "title": "Magnitude 5 earthquake hits Los Angeles area",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EV0JXYWlvTFRyT05wbV9pYWVjZzI5Q0s5VzNVdGo0bEdQbzV0cDFiZFhhU0tOTklMRUhVVWZZWmNPaVFpSjlQdjkyaFMwRFY2VEpqbXJuNmlQbVAtQ1ZVWkl2UkJ2Z0hLNF82aHVZdTRwWXJGdGdYT09n?oc=5",
    "sources": [
+    "6abc Action News",
     "CBS News",
     "Google News Breaking",
     "Google News Top Stories"
@@ -1034,7 +792,7 @@
    "base": 60,
    "pub": "2026-11-28T19:50:00+00:00",
    "first_seen": "2026-11-28T23:00:20.059000+00:00",
-   "last_seen": "2026-11-29T03:44:43.587578+00:00",
+   "last_seen": "2026-11-29T12:43:17.139585+00:00",
    "team": null,
    "trust": 2,
    "gate": 60,
@@ -1052,7 +810,7 @@
    "base": 60,
    "pub": "2026-11-28T21:47:52+00:00",
    "first_seen": "2026-11-28T23:00:20.059000+00:00",
-   "last_seen": "2026-11-29T03:44:43.587578+00:00",
+   "last_seen": "2026-11-29T12:43:17.139585+00:00",
    "team": null,
    "trust": 2,
    "gate": 60,
@@ -1069,7 +827,7 @@
    "base": 80,
    "pub": "2026-11-28T21:55:00+00:00",
    "first_seen": "2026-11-28T23:00:20.059000+00:00",
-   "last_seen": "2026-11-29T03:44:43.587578+00:00",
+   "last_seen": "2026-11-29T12:43:17.139585+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -1086,7 +844,7 @@
    "base": 80,
    "pub": "2026-11-28T19:57:58+00:00",
    "first_seen": "2026-11-28T23:00:20.059000+00:00",
-   "last_seen": "2026-11-29T03:44:43.587578+00:00",
+   "last_seen": "2026-11-29T12:43:17.139585+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1103,7 +861,7 @@
    "base": 80,
    "pub": "2026-11-28T18:39:00+00:00",
    "first_seen": "2026-11-28T23:00:20.059000+00:00",
-   "last_seen": "2026-11-29T03:44:43.587578+00:00",
+   "last_seen": "2026-11-29T12:43:17.139585+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1114,13 +872,14 @@
    "title": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
    "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
    "sources": [
+    "Google News AI",
     "TechCrunch AI"
    ],
    "cat": "ai",
    "base": 80,
    "pub": "2026-11-28T20:45:00+00:00",
    "first_seen": "2026-11-28T23:00:20.059000+00:00",
-   "last_seen": "2026-11-28T23:00:20.059000+00:00",
+   "last_seen": "2026-11-29T12:43:17.139585+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1137,7 +896,7 @@
    "base": 60,
    "pub": "2026-11-29T01:57:35+00:00",
    "first_seen": "2026-11-29T03:44:43.587578+00:00",
-   "last_seen": "2026-11-29T03:44:43.587578+00:00",
+   "last_seen": "2026-11-29T12:43:17.139585+00:00",
    "team": null,
    "trust": 2,
    "gate": 60,
@@ -1154,7 +913,7 @@
    "base": 60,
    "pub": "2026-11-29T01:51:00+00:00",
    "first_seen": "2026-11-29T03:44:43.587578+00:00",
-   "last_seen": "2026-11-29T03:44:43.587578+00:00",
+   "last_seen": "2026-11-29T12:43:17.139585+00:00",
    "team": null,
    "trust": 2,
    "gate": 60,
@@ -1189,8 +948,110 @@
    "base": 80,
    "pub": "2026-11-28T22:45:13+00:00",
    "first_seen": "2026-11-29T03:44:43.587578+00:00",
-   "last_seen": "2026-11-29T03:44:43.587578+00:00",
+   "last_seen": "2026-11-29T12:43:17.139585+00:00",
    "team": "phillies",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1795956197_0": {
+   "title": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment",
+   "link": "https://www.pbs.org/newshour/politics/the-supreme-court-will-decide-whether-assault-weapons-bans-violate-the-second-amendment",
+   "sources": [
+    "PBS NewsHour"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2026-11-28T22:57:54+00:00",
+   "first_seen": "2026-11-29T12:43:17.139585+00:00",
+   "last_seen": "2026-11-29T12:43:17.139585+00:00",
+   "team": null,
+   "trust": 3,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1795956197_2": {
+   "title": "Live Earthquake Map SoCal",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XakpXam51c1dzQTFqN2dpVE1MSmJ1RmtaQlk5bVFnb0JfQTZ2Vm9OQmJoR3ZVVnNvSkZtRzQ1VjVHZ241THpUQjZFSXk5NThPQlY0STJOM3FSUi1PM2x5SGVjdw?oc=5",
+   "sources": [
+    "Google News Breaking"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2026-11-29T06:29:14+00:00",
+   "first_seen": "2026-11-29T12:43:17.139585+00:00",
+   "last_seen": "2026-11-29T12:43:17.139585+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1795956197_22": {
+   "title": "Tesla Robotaxi Dallas Grows 83% to 150 Square Miles",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdTA2S0E3LWxmS2F4b1F2ejFxZTFXZ2doSy1jcW9vVVNYLTR5Wkl2VWhsYXJqc1U5aVVtbXhpdzR6dkhpMjY0VUVoRUt4bEFDQU5HMENwM1ZKeDkxTWxkTTBiT25US1B5akFwMGpobmRqeEdWVmM0NjBidnZ5dXUxZVNRSXk?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-11-29T10:34:47+00:00",
+   "first_seen": "2026-11-29T12:43:17.139585+00:00",
+   "last_seen": "2026-11-29T12:43:17.139585+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1795956197_23": {
+   "title": "Tesla's FSD Update Looks Like Something Out Of A Video Game",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iY3VmNFVVbUNWLUVhTlUxSjJyWFZVUlVvSnNoT3c1aEduOUVMVUhMaXdnMWFIeklLZUpVSktjbTBBLThsT1RENHJQeTFwTVdzRHVwdDNSZE5fMDVhcWVxV2Rub09RZw?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 110,
+   "pub": "2026-11-28T23:00:00+00:00",
+   "first_seen": "2026-11-29T12:43:17.139585+00:00",
+   "last_seen": "2026-11-29T12:43:17.139585+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1795956197_27": {
+   "title": "Tesla Robotaxi Bollard Clip: 1 Video, 0 Tesla Replies",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVG9WSmUxRE5aVjJZQUxFdXVTR00tTUxqazY3N0cwS1FZWjhndUhENGhuWUIwaVRXbkJiVU1RdkZLdkNuYkF3ZEJGWnkyY3BELW1pc0lyN3FkZ1B0Z3E0Y3JDd2dzR3UtaS1pTlU5elFURUh1RWJBSWdfSmlpYVN0TTFrUUw1dFFDOE11TzlfQ3pra0VkSWM1YW1QVGlxQk5oamc?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-11-29T05:35:09+00:00",
+   "first_seen": "2026-11-29T12:43:17.139585+00:00",
+   "last_seen": "2026-11-29T12:43:17.139585+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1795956197_30": {
+   "title": "Tesla FSD v15's SUPERHUMAN VISION gives a pretty wild look at how AI sees the road. Heavy rain, terrible visibility, and even a camera visibility warning. Yet the cars and driving path are still clearly mapped out on the screen. Reality View builds that live pict",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nTThaLUg4eTZzNHpBMmFwX1l4Y3dudDVsbDQ1VVFGS29yXzFOM0pQTVRtVXgtSmhTSjMycDZOd09xLUVvejNSdzIwS1NmZnJZSXRkeDlnOGx0VUZCVjgzaFlPcU9hVDBUazlWTA?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-11-29T07:00:01+00:00",
+   "first_seen": "2026-11-29T12:43:17.139585+00:00",
+   "last_seen": "2026-11-29T12:43:17.139585+00:00",
+   "team": null,
    "trust": 2,
    "gate": 0,
    "cas": 0,
@@ -1207,8 +1068,8 @@
    "modified": ""
   },
   "https://www.pbs.org/newshour/feeds/rss/headlines": {
-   "etag": "W/\"6b19ffaebae7fcf3142ff1469d738319\"",
-   "modified": "Sun, 29 Nov 2026 03:41:27 GMT"
+   "etag": "W/\"9c663e4d397c282afe678423fdf424da\"",
+   "modified": "Sun, 29 Nov 2026 12:38:20 GMT"
   },
   "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1220,15 +1081,15 @@
   },
   "https://www.cbsnews.com/latest/rss/main": {
    "etag": "",
-   "modified": "Sun, 29 Nov 2026 03:40:32 GMT"
+   "modified": "Sun, 29 Nov 2026 12:42:55 GMT"
   },
   "https://abcnews.go.com/abcnews/topstories": {
    "etag": "",
    "modified": ""
   },
   "https://www.aljazeera.com/xml/rss/all.xml": {
-   "etag": "W/\"f0cdb117be595a7445e0395599562549\"",
-   "modified": "Sun, 29 Nov 2026 03:29:43 GMT"
+   "etag": "W/\"7124caf65184c32388ee735c71514a10\"",
+   "modified": "Sun, 29 Nov 2026 12:15:21 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1236,30 +1097,30 @@
   },
   "https://6abc.com/feed/": {
    "etag": "",
-   "modified": "Sun, 29 Nov 2026 03:45:14 GMT"
+   "modified": "Sun, 29 Nov 2026 12:43:35 GMT"
   },
   "https://whyy.org/feed/": {
-   "etag": "\"2572647a23dbb2ff68dd3509723a2985\"",
-   "modified": "Sat, 28 Nov 2026 16:27:19 GMT"
+   "etag": "\"13f27892ad2cfaab80a6a34c5b6be207\"",
+   "modified": "Sun, 29 Nov 2026 11:00:22 GMT"
   },
   "https://www.phillyvoice.com/feed/": {
    "etag": "",
-   "modified": "Sat, 28 Nov 2026 21:06:20 GMT"
+   "modified": "Sun, 29 Nov 2026 10:00:00 GMT"
   },
   "https://www.bleedinggreennation.com/rss/index.xml": {
    "etag": "W/\"022c4eda970dac12e08d47c9676cfd2b\"",
    "modified": ""
   },
   "https://www.broadstreethockey.com/rss/index.xml": {
-   "etag": "\"78a1e57d2311526e79c2fe8b65c6ab7c\"",
-   "modified": "Sun, 29 Nov 2026 03:28:05 GMT"
+   "etag": "\"96125ad365bbd014e77b73fe77718c06\"",
+   "modified": "Sun, 29 Nov 2026 03:59:17 GMT"
   },
   "https://www.thegoodphight.com/rss/index.xml": {
-   "etag": "W/\"ff59eb703b95eb0662c61190547440ce\"",
+   "etag": "W/\"e6d9004cc7567cdf53085732bf201117\"",
    "modified": ""
   },
   "https://www.libertyballers.com/rss/index.xml": {
-   "etag": "W/\"f8f7c5ee1fcaa56b4401e65ea8b0814c\"",
+   "etag": "W/\"15a25b7b79e32d72acb8634dd723ada9\"",
    "modified": ""
   },
   "https://www.crossingbroad.com/feed/": {
@@ -1276,11 +1137,11 @@
   },
   "https://www.notateslaapp.com/rss": {
    "etag": "",
-   "modified": "Sat, 28 Nov 2026 21:47:59 GMT"
+   "modified": "Sat, 28 Nov 2026 21:48:11 GMT"
   },
   "https://electrek.co/feed/": {
-   "etag": "W/\"b6b1c7032b55fa358d50ae561b63837c\"",
-   "modified": "Sat, 28 Nov 2026 16:11:04 GMT"
+   "etag": "W/\"55ccd0cc3a8df962c0c6a9db3b562edd\"",
+   "modified": "Sun, 29 Nov 2026 07:00:18 GMT"
   },
   "https://insideevs.com/feed/": {
    "etag": "",

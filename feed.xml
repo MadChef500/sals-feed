@@ -4,7 +4,7 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 03:44:43 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:43:17 +0000</lastBuildDate>
     <ttl>20</ttl>
     <item>
       <title>⚡ Tap to Drive, Tap to Park: Tesla FSD V15 Update Coming Soon</title>
@@ -20,7 +20,7 @@
       <guid isPermaLink="true">https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</guid>
       <pubDate>Sat, 28 Nov 2026 20:45:00 +0000</pubDate>
       <category>ai</category>
-      <description>TechCrunch AI - Nov 28, 03:45 PM ET</description>
+      <description>Google News AI, TechCrunch AI - Nov 28, 03:45 PM ET</description>
     </item>
     <item>
       <title>⚡ Tesla Files Plans for New Robotaxi Charging Station in Texas</title>
@@ -29,14 +29,6 @@
       <pubDate>Fri, 27 Nov 2026 20:46:00 +0000</pubDate>
       <category>tesla</category>
       <description>Not a Tesla App - Nov 27, 03:46 PM ET</description>
-    </item>
-    <item>
-      <title>🏒 A Matvei Michkov trade feels inevitable for the Flyers now</title>
-      <link>https://www.broadstreethockey.com/post/a-matvei-michkov-trade-feels-inevitable-for-the-flyers-now/</link>
-      <guid isPermaLink="true">https://www.broadstreethockey.com/post/a-matvei-michkov-trade-feels-inevitable-for-the-flyers-now/</guid>
-      <pubDate>Sat, 28 Nov 2026 12:00:00 +0000</pubDate>
-      <category>sports</category>
-      <description>Broad Street Hockey, Google News Philly Sports - Nov 28, 07:00 AM ET</description>
     </item>
   </channel>
 </rss>
