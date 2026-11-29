@@ -1,35 +1,17 @@
 {
  "stories": {
-  "s1795648994_18": {
-   "title": "Tesla Removes One of Full Self-Driving\u2019s Most Annoying Features: What the v15 Update Brings - Root-Nation.com",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMjdKT085LWh5N0hycmg1cDlaTjh2Zkh3bjBYRjVoWXUxS0E4NnNvSDh2aTV4Q2lWdEVWbzNXUFliTEpTNWVpd2NDSTN5a2xfM1hZd1NmOVpkWGNRRlhQMnJ3RDM0WEZtemRlbFpjZHhUTGpkcmZjY2FRY1BXZG9Ccg?oc=5",
-   "sources": [
-    "Electrek",
-    "Google News Tesla",
-    "Teslarati"
-   ],
-   "cat": "tesla",
-   "base": 110,
-   "pub": "2026-11-25T15:06:13+00:00",
-   "first_seen": "2026-11-25T23:23:14.193452+00:00",
-   "last_seen": "2026-11-28T09:24:30.932408+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1795648994_22": {
-   "title": "Tesla FSD V15's New Parking Features [VIDEOS]",
-   "link": "https://www.notateslaapp.com/news/5084/tesla-fsd-v15s-new-parking-features-explained-videos",
+   "title": "Tesla's FSD Update Looks Like Something Out Of A Video Game",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iY3VmNFVVbUNWLUVhTlUxSjJyWFZVUlVvSnNoT3c1aEduOUVMVUhMaXdnMWFIeklLZUpVSktjbTBBLThsT1RENHJQeTFwTVdzRHVwdDNSZE5fMDVhcWVxV2Rub09RZw?oc=5",
    "sources": [
+    "Google News Tesla",
     "Not a Tesla App"
    ],
    "cat": "tesla",
-   "base": 80,
+   "base": 110,
    "pub": "2026-11-25T19:59:00+00:00",
    "first_seen": "2026-11-25T23:23:14.193452+00:00",
-   "last_seen": "2026-11-28T17:45:50.704720+00:00",
+   "last_seen": "2026-11-29T03:44:43.587578+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -88,23 +70,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1795648994_48": {
-   "title": "Claude artifacts can now install as standalone apps on Mac and Windows",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5VZDA2UV9BNUdrZzVmSW9aWm1kVUFIZjg5OFB3NkZVR290QkZGOTlXSjQ1X3pkRE9nNWMwWUl6cHQxVGZTeVV0a3ZJZ1JMUXE3MW42TVVTblgtVFB1VHZPeE9Ja25hWHB1M0dMVG5jMzk?oc=5",
-   "sources": [
-    "Google News AI"
-   ],
-   "cat": "ai",
-   "base": 80,
-   "pub": "2026-11-25T20:18:23+00:00",
-   "first_seen": "2026-11-25T23:23:14.193452+00:00",
-   "last_seen": "2026-11-25T23:23:14.193452+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1795670583_41": {
    "title": "Tesla Sinks 5%, Sandisk Down 13% as AI Selloff Deepens and EU Stalls FSD Approval",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRWZLZTJBeFlPeVFFMHFhWXFrdzRjeUVISHlKNGJyWmZVOEpneXMxbVVQaGtPbVZRQTJJdExkMmIyNTlQTVRkS0FLdm1NZlY1LURsX0dteHJqdTEwaEVkcFcxNXNCcEd6REZpUXl3b2NCcEEydEVhUmxrUGZMNEJJamhEb2dkaG1JNFVvbUM2QjV2RUJ3Smc?oc=5",
@@ -134,91 +99,6 @@
    "first_seen": "2026-11-26T05:23:03.322203+00:00",
    "last_seen": "2026-11-26T15:41:06.810101+00:00",
    "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1795707666_12": {
-   "title": "Commodore Barry Bridge shut down for emergency repairs",
-   "link": "https://6abc.com/post/commodore-barry-bridge-shut-down-emergency-repairs/20084527/",
-   "sources": [
-    "6abc Action News"
-   ],
-   "cat": "local",
-   "base": 80,
-   "pub": "2026-11-26T11:47:04+00:00",
-   "first_seen": "2026-11-26T15:41:06.810101+00:00",
-   "last_seen": "2026-11-27T00:08:13.834411+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1795707666_16": {
-   "title": "BREAKING: Philadelphia Phillies and Alec Bohm PART WAYS, MLB Free Agency PRICE Tells the Real Story",
-   "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPLWVmY2NXM0Z0aF9qcDFDZVZvdG5Fbnp0X1JaWXdUYmR4S0d4a09aM3V3Qy1OM2EyQlJFc1RzeGVYS1J2cFRhRTVMMDdpbWxJRThjdjdFRk9VRDR3TWVUb0drSXhkRWlrUnFrREIta1lfcWFpLWJYRFYtTV9FYy1aTUtRdzZSanZ1cTJ3RXh6VERuT0ozVENNM3Z0VFpUVGhKTEJqVEV6U2RMSndSQ0VnNHF6cWRsVFV6Z3dWRTcwYk5Pa2tiSVRJU0I2V3puWnhEc3VGUnV3d0dBQkRueERJWHB2bXNDbGJBc0t0b0t4LUU3a1h6VlBKazg0NGdBTVNheFJMeUMzNlI5UkkxOGo1aFdvTVBaSTNyWUZTdnRvanVrQWczU0FXeW5oaWM4U2FPWnhLS2xHY1E?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-11-26T14:59:00+00:00",
-   "first_seen": "2026-11-26T15:41:06.810101+00:00",
-   "last_seen": "2026-11-26T15:41:06.810101+00:00",
-   "team": "phillies",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1795707666_17": {
-   "title": "76ers Beat Heat 111-104 As LeBron James Ends Miami's Winning Streak",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUk8tMzBtYzhXNGUxREVrQkxlSUJHdTJxUVlhaGxZbnhIckhVT01KNWh4aXRmNmF2SjdGT3pFLXB2cTd4eDV4QlpvNTJ4RFlXcTAxU3UyVlVJZWpibU5VMUVRY1dxWktDcmYyOWM5b2hLcU1lTGM0WHJOenFLbUY4UWlR?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-11-26T12:02:58+00:00",
-   "first_seen": "2026-11-26T15:41:06.810101+00:00",
-   "last_seen": "2026-11-26T15:41:06.810101+00:00",
-   "team": "sixers",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1795707666_18": {
-   "title": "Phillies Could Pursue Surprising Trade With Fierce Rival",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPODJvNnJEM1lyWk1kQkxVUHp3RlZBNC1yWU9wXy0tOE1fWVZIZXBFR2tOQU9fdGZjQXJPUHg0aUJwUUQ4Mzc2WHE2RkZhM2pZTTNlZzFqT2hkNlp2UXB3a0otektFbUdtWlZUS1BTMFVnMEpfeDhWejhOU2x5QlNDMDlCOWRrYnRtaGxwMXExelZ2SUt1N2c?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-11-26T12:00:37+00:00",
-   "first_seen": "2026-11-26T15:41:06.810101+00:00",
-   "last_seen": "2026-11-26T15:41:06.810101+00:00",
-   "team": "phillies",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1795707666_20": {
-   "title": "Eagles had big day after rehiring recently-fired Saints coach",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdEhURnFjZkZUdW5jbm9ZajJCOXlqSGdJalNaeG11cWpTRXQ1ZWd1SmtuOGRsNk44Nk5CV3Z0TTBIcktFMDhHUE8xb2hDS21jY3BLMFQzbUN1blJFazg3WGtQT3hHcUdaUmpDdFR0VDdxTnh5TGRqSXVqMnhSWkF0VDE4bHZCM1E?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-11-26T12:30:46+00:00",
-   "first_seen": "2026-11-26T15:41:06.810101+00:00",
-   "last_seen": "2026-11-26T15:41:06.810101+00:00",
-   "team": "eagles",
    "trust": 2,
    "gate": 0,
    "cas": 0,
@@ -408,7 +288,7 @@
    "base": 80,
    "pub": "2026-11-26T17:33:21+00:00",
    "first_seen": "2026-11-27T00:08:13.834411+00:00",
-   "last_seen": "2026-11-28T23:00:20.059000+00:00",
+   "last_seen": "2026-11-29T03:44:43.587578+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -426,7 +306,7 @@
    "base": 110,
    "pub": "2026-11-26T17:46:00+00:00",
    "first_seen": "2026-11-27T00:08:13.834411+00:00",
-   "last_seen": "2026-11-28T23:00:20.059000+00:00",
+   "last_seen": "2026-11-29T03:44:43.587578+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -447,23 +327,6 @@
    "team": null,
    "trust": 2,
    "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1795768436_2": {
-   "title": "TPUSA mourns Florida high school chapter president killed with family in devastating plane crash",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNGtQbFZSRXYxT3RpcmJsZlVUWmt6Rk1fMVI2b1d0MWkxUlhzbE1UTXlmM0dCeHd2ZTZVb0p0VV82VFJqTWxXX0tnTzl1U3FYZjc5LUk3d2lzRFl0ZmNhOEFEaFQxbTl0NXNnQ2ZFdEJWN2hYMEFfOXdjQ2RZVG5PaE52djY0RWpfTXNoTF9SOGVCb212Ymg4SWtwcllJUnRfc3BoMk9GMHNTVFZlZllpZ2x3emZPZ9IBuwFBVV95cUxNeVpjYTEzajhIc1gzcXByeHVObFNCLVJqOTRiTktMMjQzSjNJXzh5RXc2SDBiTTQ4bS1mTW80RWRZcHlGUVkzT0d5UlJqdVo1Smt2QUxZbmJ1dm5ZR3JTejJTd0NobWFCUlMxdHAyX2ZKYUF1c0ZnWmtwbzdlRlRzUUktejhoSVV3MVd4ZnNHWTh1dFBrLVZRUkMwS3JNbXFDZzhvWGdhcG5DZUpVS2dwT01HUG5FZDhPZFhB?oc=5",
-   "sources": [
-    "Google News Top Stories"
-   ],
-   "cat": "breaking",
-   "base": 75,
-   "pub": "2026-11-27T01:42:11+00:00",
-   "first_seen": "2026-11-27T08:33:56.425150+00:00",
-   "last_seen": "2026-11-27T08:33:56.425150+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 60,
    "cas": 0,
    "changelog": false
   },
@@ -593,13 +456,14 @@
    "title": "Supreme Court to tackle AR-15 bans in blockbuster Second Amendment case",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVlJaa1Q2M2p2YXZ2dVVhbXlxVU4ySVJpcTZwSzBmRlh4LS04VTRkU041TzNweDFGQ05QUGEyWll3cUROQlRPcEQ3dTFXQzFUX2dxNURUMjFUd2pHamxfZTZOYUhVanBRcGFTVm9rNEIzSTNWVkNPNVBMQ0libHd3WVRKd3p3bkE?oc=5",
    "sources": [
-    "Google News Top Stories"
+    "Google News Top Stories",
+    "PBS NewsHour"
    ],
    "cat": "breaking",
    "base": 60,
    "pub": "2026-11-27T11:00:16+00:00",
    "first_seen": "2026-11-27T18:24:58.271027+00:00",
-   "last_seen": "2026-11-28T23:00:20.059000+00:00",
+   "last_seen": "2026-11-29T03:44:43.587578+00:00",
    "team": null,
    "trust": 2,
    "gate": 60,
@@ -634,7 +498,7 @@
    "base": 80,
    "pub": "2026-11-27T18:18:46+00:00",
    "first_seen": "2026-11-27T18:24:58.271027+00:00",
-   "last_seen": "2026-11-28T23:00:20.059000+00:00",
+   "last_seen": "2026-11-29T03:44:43.587578+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -686,7 +550,7 @@
    "base": 80,
    "pub": "2026-11-27T14:48:15+00:00",
    "first_seen": "2026-11-27T18:24:58.271027+00:00",
-   "last_seen": "2026-11-28T23:00:20.059000+00:00",
+   "last_seen": "2026-11-29T03:44:43.587578+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -805,7 +669,7 @@
    "base": 80,
    "pub": "2026-11-27T14:30:00+00:00",
    "first_seen": "2026-11-28T01:37:24.237775+00:00",
-   "last_seen": "2026-11-28T23:00:20.059000+00:00",
+   "last_seen": "2026-11-29T03:44:43.587578+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -873,7 +737,7 @@
    "base": 80,
    "pub": "2026-11-27T19:48:19+00:00",
    "first_seen": "2026-11-28T01:37:24.237775+00:00",
-   "last_seen": "2026-11-28T23:00:20.059000+00:00",
+   "last_seen": "2026-11-29T03:44:43.587578+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -890,7 +754,7 @@
    "base": 80,
    "pub": "2026-11-27T14:04:09+00:00",
    "first_seen": "2026-11-28T01:37:24.237775+00:00",
-   "last_seen": "2026-11-28T23:00:20.059000+00:00",
+   "last_seen": "2026-11-29T03:44:43.587578+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -959,7 +823,7 @@
    "base": 80,
    "pub": "2026-11-28T00:41:00+00:00",
    "first_seen": "2026-11-28T09:24:30.932408+00:00",
-   "last_seen": "2026-11-28T23:00:20.059000+00:00",
+   "last_seen": "2026-11-29T03:44:43.587578+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -993,7 +857,7 @@
    "base": 80,
    "pub": "2026-11-28T03:03:55+00:00",
    "first_seen": "2026-11-28T09:24:30.932408+00:00",
-   "last_seen": "2026-11-28T23:00:20.059000+00:00",
+   "last_seen": "2026-11-29T03:44:43.587578+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1029,7 +893,7 @@
    "base": 60,
    "pub": "2026-11-28T11:32:37+00:00",
    "first_seen": "2026-11-28T17:45:50.704720+00:00",
-   "last_seen": "2026-11-28T23:00:20.059000+00:00",
+   "last_seen": "2026-11-29T03:44:43.587578+00:00",
    "team": null,
    "trust": 3,
    "gate": 60,
@@ -1057,13 +921,14 @@
    "title": "At least 10 killed across Ukraine; Russia downs over 1,200 drones overnight",
    "link": "https://www.cbsnews.com/news/russia-ukraine-war-deaths-drones-near-record/",
    "sources": [
-    "CBS News"
+    "CBS News",
+    "Google News Top Stories"
    ],
    "cat": "breaking",
    "base": 95,
    "pub": "2026-11-28T17:27:25+00:00",
    "first_seen": "2026-11-28T17:45:50.704720+00:00",
-   "last_seen": "2026-11-28T23:00:20.059000+00:00",
+   "last_seen": "2026-11-29T03:44:43.587578+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1081,7 +946,7 @@
    "base": 80,
    "pub": "2026-11-28T12:00:00+00:00",
    "first_seen": "2026-11-28T17:45:50.704720+00:00",
-   "last_seen": "2026-11-28T23:00:20.059000+00:00",
+   "last_seen": "2026-11-29T03:44:43.587578+00:00",
    "team": "flyers",
    "trust": 3,
    "gate": 0,
@@ -1098,7 +963,7 @@
    "base": 80,
    "pub": "2026-11-28T15:02:56+00:00",
    "first_seen": "2026-11-28T17:45:50.704720+00:00",
-   "last_seen": "2026-11-28T23:00:20.059000+00:00",
+   "last_seen": "2026-11-29T03:44:43.587578+00:00",
    "team": "phillies",
    "trust": 2,
    "gate": 0,
@@ -1116,7 +981,7 @@
    "base": 110,
    "pub": "2026-11-28T13:00:00+00:00",
    "first_seen": "2026-11-28T17:45:50.704720+00:00",
-   "last_seen": "2026-11-28T23:00:20.059000+00:00",
+   "last_seen": "2026-11-29T03:44:43.587578+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1133,7 +998,7 @@
    "base": 80,
    "pub": "2026-11-28T14:30:08+00:00",
    "first_seen": "2026-11-28T17:45:50.704720+00:00",
-   "last_seen": "2026-11-28T23:00:20.059000+00:00",
+   "last_seen": "2026-11-29T03:44:43.587578+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1162,13 +1027,14 @@
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EV0JXYWlvTFRyT05wbV9pYWVjZzI5Q0s5VzNVdGo0bEdQbzV0cDFiZFhhU0tOTklMRUhVVWZZWmNPaVFpSjlQdjkyaFMwRFY2VEpqbXJuNmlQbVAtQ1ZVWkl2UkJ2Z0hLNF82aHVZdTRwWXJGdGdYT09n?oc=5",
    "sources": [
     "CBS News",
+    "Google News Breaking",
     "Google News Top Stories"
    ],
    "cat": "breaking",
    "base": 60,
    "pub": "2026-11-28T19:50:00+00:00",
    "first_seen": "2026-11-28T23:00:20.059000+00:00",
-   "last_seen": "2026-11-28T23:00:20.059000+00:00",
+   "last_seen": "2026-11-29T03:44:43.587578+00:00",
    "team": null,
    "trust": 2,
    "gate": 60,
@@ -1179,13 +1045,14 @@
    "title": "2 earthquakes, aftershocks shake Los Angeles",
    "link": "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975",
    "sources": [
-    "ABC News"
+    "ABC News",
+    "Google News Top Stories"
    ],
    "cat": "breaking",
    "base": 60,
    "pub": "2026-11-28T21:47:52+00:00",
    "first_seen": "2026-11-28T23:00:20.059000+00:00",
-   "last_seen": "2026-11-28T23:00:20.059000+00:00",
+   "last_seen": "2026-11-29T03:44:43.587578+00:00",
    "team": null,
    "trust": 2,
    "gate": 60,
@@ -1202,7 +1069,7 @@
    "base": 80,
    "pub": "2026-11-28T21:55:00+00:00",
    "first_seen": "2026-11-28T23:00:20.059000+00:00",
-   "last_seen": "2026-11-28T23:00:20.059000+00:00",
+   "last_seen": "2026-11-29T03:44:43.587578+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -1219,7 +1086,7 @@
    "base": 80,
    "pub": "2026-11-28T19:57:58+00:00",
    "first_seen": "2026-11-28T23:00:20.059000+00:00",
-   "last_seen": "2026-11-28T23:00:20.059000+00:00",
+   "last_seen": "2026-11-29T03:44:43.587578+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1236,7 +1103,7 @@
    "base": 80,
    "pub": "2026-11-28T18:39:00+00:00",
    "first_seen": "2026-11-28T23:00:20.059000+00:00",
-   "last_seen": "2026-11-28T23:00:20.059000+00:00",
+   "last_seen": "2026-11-29T03:44:43.587578+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1259,6 +1126,75 @@
    "gate": 0,
    "cas": 0,
    "changelog": false
+  },
+  "s1795923883_6": {
+   "title": "Officials say no lead found in Iowa water near site of military's controlled explosion",
+   "link": "https://www.cbsnews.com/video/officials-say-no-lead-found-in-iowa-water-near-site-of-militarys-controlled-explosion/",
+   "sources": [
+    "CBS News"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2026-11-29T01:57:35+00:00",
+   "first_seen": "2026-11-29T03:44:43.587578+00:00",
+   "last_seen": "2026-11-29T03:44:43.587578+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1795923883_7": {
+   "title": "Southern California rattled by magnitude 5 earthquake",
+   "link": "https://www.cbsnews.com/video/southern-california-rattled-by-magnitude-5-earthquake/",
+   "sources": [
+    "CBS News"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2026-11-29T01:51:00+00:00",
+   "first_seen": "2026-11-29T03:44:43.587578+00:00",
+   "last_seen": "2026-11-29T03:44:43.587578+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1795923883_11": {
+   "title": "Pilot ordered to abort landing as earthquake shakes LAX",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2026-11-29T00:25:48+00:00",
+   "first_seen": "2026-11-29T03:44:43.587578+00:00",
+   "last_seen": "2026-11-29T03:44:43.587578+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1795923883_12": {
+   "title": "Philadelphia Phillies Could Pursue Risky Trade for Oneil Cruz",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObHBNbF9ObU1IMnZqbU5PZVd0R0x1Sjg4T2pWNzhtbW9COTA5S2g4ejJxN0M4cWRoc1dQMGFPOHBmdGQ0WkRKVTJodHA3MmRpcXgwYi1CbjRva2dpVGoyYW5ET0pidTcxMnZyNE0xZFBSNjlzZ2RqcHJsRTdvS25ETmstZWlmNENQUDN3YUp4Nzh2aU5WVG9iVQ?oc=5",
+   "sources": [
+    "Google News Philadelphia",
+    "Google News Philly Sports"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-11-28T22:45:13+00:00",
+   "first_seen": "2026-11-29T03:44:43.587578+00:00",
+   "last_seen": "2026-11-29T03:44:43.587578+00:00",
+   "team": "phillies",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
   }
  },
  "feeds": {
@@ -1271,8 +1207,8 @@
    "modified": ""
   },
   "https://www.pbs.org/newshour/feeds/rss/headlines": {
-   "etag": "W/\"445ef385427263068fdbcd2c2ad17eed\"",
-   "modified": "Sat, 28 Nov 2026 22:50:25 GMT"
+   "etag": "W/\"6b19ffaebae7fcf3142ff1469d738319\"",
+   "modified": "Sun, 29 Nov 2026 03:41:27 GMT"
   },
   "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1284,15 +1220,15 @@
   },
   "https://www.cbsnews.com/latest/rss/main": {
    "etag": "",
-   "modified": "Sat, 28 Nov 2026 22:58:29 GMT"
+   "modified": "Sun, 29 Nov 2026 03:40:32 GMT"
   },
   "https://abcnews.go.com/abcnews/topstories": {
    "etag": "",
    "modified": ""
   },
   "https://www.aljazeera.com/xml/rss/all.xml": {
-   "etag": "W/\"56c0def03d9cc85be6287df4da112809\"",
-   "modified": "Sat, 28 Nov 2026 22:43:26 GMT"
+   "etag": "W/\"f0cdb117be595a7445e0395599562549\"",
+   "modified": "Sun, 29 Nov 2026 03:29:43 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1300,7 +1236,7 @@
   },
   "https://6abc.com/feed/": {
    "etag": "",
-   "modified": "Sat, 28 Nov 2026 23:00:38 GMT"
+   "modified": "Sun, 29 Nov 2026 03:45:14 GMT"
   },
   "https://whyy.org/feed/": {
    "etag": "\"2572647a23dbb2ff68dd3509723a2985\"",
@@ -1311,24 +1247,24 @@
    "modified": "Sat, 28 Nov 2026 21:06:20 GMT"
   },
   "https://www.bleedinggreennation.com/rss/index.xml": {
-   "etag": "W/\"5fa5825fc34674568e1d62f55700cf13\"",
+   "etag": "W/\"022c4eda970dac12e08d47c9676cfd2b\"",
    "modified": ""
   },
   "https://www.broadstreethockey.com/rss/index.xml": {
-   "etag": "\"2023f7f2227e14b397216289741daf0e\"",
-   "modified": "Sat, 28 Nov 2026 21:00:00 GMT"
+   "etag": "\"78a1e57d2311526e79c2fe8b65c6ab7c\"",
+   "modified": "Sun, 29 Nov 2026 03:28:05 GMT"
   },
   "https://www.thegoodphight.com/rss/index.xml": {
    "etag": "W/\"ff59eb703b95eb0662c61190547440ce\"",
    "modified": ""
   },
   "https://www.libertyballers.com/rss/index.xml": {
-   "etag": "W/\"5c1ce7d8e6173a26985fb8258fbd8a3c\"",
+   "etag": "W/\"f8f7c5ee1fcaa56b4401e65ea8b0814c\"",
    "modified": ""
   },
   "https://www.crossingbroad.com/feed/": {
-   "etag": "\"2b63c625da78acad205e18dcf5f76557\"",
-   "modified": "Sat, 28 Nov 2026 21:45:00 GMT"
+   "etag": "\"105293ff75b47fcad346d462c43ca9a9\"",
+   "modified": "Sun, 29 Nov 2026 00:01:25 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia%20Eagles%20OR%20Flyers%20OR%20Phillies%20OR%2076ers&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",

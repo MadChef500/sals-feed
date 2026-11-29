@@ -4,7 +4,7 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 23:00:20 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 03:44:43 +0000</lastBuildDate>
     <ttl>20</ttl>
     <item>
       <title>⚡ Tap to Drive, Tap to Park: Tesla FSD V15 Update Coming Soon</title>
@@ -23,12 +23,12 @@
       <description>TechCrunch AI - Nov 28, 03:45 PM ET</description>
     </item>
     <item>
-      <title>🌍 At least 10 killed across Ukraine; Russia downs over 1,200 drones overnight</title>
-      <link>https://www.cbsnews.com/news/russia-ukraine-war-deaths-drones-near-record/</link>
-      <guid isPermaLink="true">https://www.cbsnews.com/news/russia-ukraine-war-deaths-drones-near-record/</guid>
-      <pubDate>Sat, 28 Nov 2026 17:27:25 +0000</pubDate>
-      <category>breaking</category>
-      <description>CBS News - Nov 28, 12:27 PM ET</description>
+      <title>⚡ Tesla Files Plans for New Robotaxi Charging Station in Texas</title>
+      <link>https://www.notateslaapp.com/news/5101/tesla-files-plans-for-new-robotaxi-charging-station-in-texas</link>
+      <guid isPermaLink="true">https://www.notateslaapp.com/news/5101/tesla-files-plans-for-new-robotaxi-charging-station-in-texas</guid>
+      <pubDate>Fri, 27 Nov 2026 20:46:00 +0000</pubDate>
+      <category>tesla</category>
+      <description>Not a Tesla App - Nov 27, 03:46 PM ET</description>
     </item>
     <item>
       <title>🏒 A Matvei Michkov trade feels inevitable for the Flyers now</title>
@@ -37,14 +37,6 @@
       <pubDate>Sat, 28 Nov 2026 12:00:00 +0000</pubDate>
       <category>sports</category>
       <description>Broad Street Hockey, Google News Philly Sports - Nov 28, 07:00 AM ET</description>
-    </item>
-    <item>
-      <title>⚡ Tesla Files Plans for New Robotaxi Charging Station in Texas</title>
-      <link>https://www.notateslaapp.com/news/5101/tesla-files-plans-for-new-robotaxi-charging-station-in-texas</link>
-      <guid isPermaLink="true">https://www.notateslaapp.com/news/5101/tesla-files-plans-for-new-robotaxi-charging-station-in-texas</guid>
-      <pubDate>Fri, 27 Nov 2026 20:46:00 +0000</pubDate>
-      <category>tesla</category>
-      <description>Not a Tesla App - Nov 27, 03:46 PM ET</description>
     </item>
   </channel>
 </rss>
