@@ -1,22 +1,5 @@
 {
  "stories": {
-  "s1795707666_35": {
-   "title": "Tesla Supercharger Network Adds 8 Sites Across Europe and South Korea - BASENOR",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSmswVTUyV051cHdfY2otdjU2VEJ4dDdpTjRvYXF6bTJSbms1VHFsYkdVdjdZSFZjYmdiYU1GWmRfek04UUpDencyb25JYzc1U2tSSm50NzJPM0prME5RcnRobmFIdkpjMmM3Nmk3ZkptRVRBS0lic1RHZ3ZwY2pjWTFSa2lRRExhSzFYVDZBM3YwTkpfVGlzb1UyMzVWWmpuWlVIeWtLbw?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-11-26T13:18:54+00:00",
-   "first_seen": "2026-11-26T15:41:06.810101+00:00",
-   "last_seen": "2026-11-27T18:24:58.271027+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1795738093_20": {
    "title": "Tesla FSD V15 Rolls Out to Model Ys Without Front Bumper Cameras",
    "link": "https://www.notateslaapp.com/news/5092/tesla-fsd-v15-rolls-out-to-model-ys-without-front-bumper-cameras",
@@ -29,24 +12,6 @@
    "pub": "2026-11-26T19:47:00+00:00",
    "first_seen": "2026-11-27T00:08:13.834411+00:00",
    "last_seen": "2026-11-29T12:43:17.139585+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1795738093_21": {
-   "title": "Tesla Update 2026.44.3.1 Release Notes",
-   "link": "https://www.notateslaapp.com/software-updates/version/2026.44.3.1/release-notes",
-   "sources": [
-    "Google News Tesla",
-    "Not a Tesla App"
-   ],
-   "cat": "tesla",
-   "base": 110,
-   "pub": "2026-11-26T10:06:00+00:00",
-   "first_seen": "2026-11-27T00:08:13.834411+00:00",
-   "last_seen": "2026-11-28T23:00:20.059000+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -83,24 +48,7 @@
    "base": 110,
    "pub": "2026-11-26T17:46:00+00:00",
    "first_seen": "2026-11-27T00:08:13.834411+00:00",
-   "last_seen": "2026-11-29T20:59:56.596814+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1795738093_42": {
-   "title": "Tesla HW3 FSD Claim Surpasses 9,500 Participants Across 41 Countries",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPa1V6c3VwNDZLOFFIcGFpVWtoQ3k4b2dOQnlZVmpYQjRfYS0wYkxaWF9uYWlkdnE1UUdlREkzUzBxeGRhZWNMVmQ1NlBOWS13XzlKSkh0MDJFY3pHT0hjRHJkODAzRmRuMy03NWJuQ2VLUnp1LWc?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-11-26T15:56:00+00:00",
-   "first_seen": "2026-11-27T00:08:13.834411+00:00",
-   "last_seen": "2026-11-27T00:08:13.834411+00:00",
+   "last_seen": "2026-11-30T02:28:00.341525+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -193,23 +141,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1795803898_13": {
-   "title": "Flyers and Senators aren\u2019t ideal trade partners despite recent reports",
-   "link": "https://www.broadstreethockey.com/post/flyers-and-senators-arent-ideal-trade-partners-despite-recent-reports/",
-   "sources": [
-    "Broad Street Hockey"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-11-27T12:30:00+00:00",
-   "first_seen": "2026-11-27T18:24:58.271027+00:00",
-   "last_seen": "2026-11-28T17:45:50.704720+00:00",
-   "team": "flyers",
-   "trust": 3,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1795803898_27": {
    "title": "This might be the real reason Elon Musk says Tesla\u2019s AI5 chip is going to Optimus",
    "link": "https://electrek.co/2026/11/27/tesla-ai5-optimus-real-reason-tsmc-3nm/",
@@ -221,7 +152,7 @@
    "base": 80,
    "pub": "2026-11-27T14:48:15+00:00",
    "first_seen": "2026-11-27T18:24:58.271027+00:00",
-   "last_seen": "2026-11-29T20:59:56.596814+00:00",
+   "last_seen": "2026-11-30T02:28:00.341525+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -296,23 +227,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1795829844_4": {
-   "title": "Will Taiwan vote to revive nuclear power \u2013 and why does that matter for AI?",
-   "link": "https://www.aljazeera.com/news/2026/11/27/will-taiwan-vote-to-revive-nuclear-power-and-why-does-that-matter-for-ai?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "cat": "breaking",
-   "base": 120,
-   "pub": "2026-11-27T23:09:04+00:00",
-   "first_seen": "2026-11-28T01:37:24.237775+00:00",
-   "last_seen": "2026-11-28T09:24:30.932408+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 120,
-   "cas": 0,
-   "changelog": false
-  },
   "s1795829844_8": {
    "title": "Amtrak cancels trains between Harrisburg and Philadelphia after tree blocks tracks",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRVJkb28xeVppVEM2SXlIYTVhY3JTTlpwQmRRbXhEa2xlVGc0TVRFdDlmOU1ZNlhiWDQxR3RrbjB6c1dBWlFzeFljUVMtaVE4ejNvNkJ4M1F1VUdPZnhTR3BycjJMVzB2SGJzUVNwZVFfV3ZTNTAwNU5ndDlSMFk1SjA4UEZFZ3pfMkNxWEZJTXRHUGtCdDhubDlWSFk2NDlOTFotQjVRNG5zZTRTcXFBeTJLYWpDdFNEZzBNUnVqZGV2VlnSAdcBQVVfeXFMT3Vhamh6bi11bUhObVlaVVhON29qZ1JpS09wYVJCM085MDh5V3BWMUhHd3ljZW5sekRFYUlmYW5BUWVmanBfQnpud0VPOC1jZUVnNWZHZ2RMTUI0QWR1R2VqSllNSnBTcUduWkJDOXJYTko4N2VpYllCTWh6V015dU5Ed3JhYUo0OGY3Vm9CU2huQXJKMTlIME93OERlVTFLT3hTSjREdzZkV241RjM1djRBSEJCMFNsa2NqT1JvZXJhUTluRjBEQnVtVXg2aEI2eENzNUhFaWs?oc=5",
@@ -357,7 +271,7 @@
    "base": 110,
    "pub": "2026-11-27T20:46:00+00:00",
    "first_seen": "2026-11-28T01:37:24.237775+00:00",
-   "last_seen": "2026-11-29T20:59:56.596814+00:00",
+   "last_seen": "2026-11-30T02:28:00.341525+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -600,7 +514,7 @@
    "base": 80,
    "pub": "2026-11-28T12:00:00+00:00",
    "first_seen": "2026-11-28T17:45:50.704720+00:00",
-   "last_seen": "2026-11-29T20:59:56.596814+00:00",
+   "last_seen": "2026-11-30T02:28:00.341525+00:00",
    "team": "flyers",
    "trust": 3,
    "gate": 0,
@@ -635,7 +549,7 @@
    "base": 110,
    "pub": "2026-11-28T13:00:00+00:00",
    "first_seen": "2026-11-28T17:45:50.704720+00:00",
-   "last_seen": "2026-11-29T20:59:56.596814+00:00",
+   "last_seen": "2026-11-30T02:28:00.341525+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -652,7 +566,7 @@
    "base": 80,
    "pub": "2026-11-28T14:30:08+00:00",
    "first_seen": "2026-11-28T17:45:50.704720+00:00",
-   "last_seen": "2026-11-29T20:59:56.596814+00:00",
+   "last_seen": "2026-11-30T02:28:00.341525+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -673,7 +587,7 @@
    "base": 60,
    "pub": "2026-11-28T19:50:00+00:00",
    "first_seen": "2026-11-28T23:00:20.059000+00:00",
-   "last_seen": "2026-11-29T20:59:56.596814+00:00",
+   "last_seen": "2026-11-30T02:28:00.341525+00:00",
    "team": null,
    "trust": 2,
    "gate": 60,
@@ -708,7 +622,7 @@
    "base": 80,
    "pub": "2026-11-28T21:55:00+00:00",
    "first_seen": "2026-11-28T23:00:20.059000+00:00",
-   "last_seen": "2026-11-29T20:59:56.596814+00:00",
+   "last_seen": "2026-11-30T02:28:00.341525+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -725,7 +639,7 @@
    "base": 80,
    "pub": "2026-11-28T19:57:58+00:00",
    "first_seen": "2026-11-28T23:00:20.059000+00:00",
-   "last_seen": "2026-11-29T20:59:56.596814+00:00",
+   "last_seen": "2026-11-30T02:28:00.341525+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -760,7 +674,7 @@
    "base": 80,
    "pub": "2026-11-28T20:45:00+00:00",
    "first_seen": "2026-11-28T23:00:20.059000+00:00",
-   "last_seen": "2026-11-29T20:59:56.596814+00:00",
+   "last_seen": "2026-11-30T02:28:00.341525+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -794,7 +708,7 @@
    "base": 60,
    "pub": "2026-11-29T01:51:00+00:00",
    "first_seen": "2026-11-29T03:44:43.587578+00:00",
-   "last_seen": "2026-11-29T12:43:17.139585+00:00",
+   "last_seen": "2026-11-30T02:28:00.341525+00:00",
    "team": null,
    "trust": 2,
    "gate": 60,
@@ -846,7 +760,7 @@
    "base": 60,
    "pub": "2026-11-28T22:57:54+00:00",
    "first_seen": "2026-11-29T12:43:17.139585+00:00",
-   "last_seen": "2026-11-29T20:59:56.596814+00:00",
+   "last_seen": "2026-11-30T02:28:00.341525+00:00",
    "team": null,
    "trust": 3,
    "gate": 60,
@@ -880,7 +794,7 @@
    "base": 80,
    "pub": "2026-11-29T10:34:47+00:00",
    "first_seen": "2026-11-29T12:43:17.139585+00:00",
-   "last_seen": "2026-11-29T20:59:56.596814+00:00",
+   "last_seen": "2026-11-30T02:28:00.341525+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -914,7 +828,7 @@
    "base": 80,
    "pub": "2026-11-29T05:35:09+00:00",
    "first_seen": "2026-11-29T12:43:17.139585+00:00",
-   "last_seen": "2026-11-29T20:59:56.596814+00:00",
+   "last_seen": "2026-11-30T02:28:00.341525+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -966,7 +880,7 @@
    "base": 80,
    "pub": "2026-11-29T19:09:27+00:00",
    "first_seen": "2026-11-29T20:59:56.596814+00:00",
-   "last_seen": "2026-11-29T20:59:56.596814+00:00",
+   "last_seen": "2026-11-30T02:28:00.341525+00:00",
    "team": "phillies",
    "trust": 2,
    "gate": 0,
@@ -983,7 +897,7 @@
    "base": 35,
    "pub": "2026-11-29T17:45:21+00:00",
    "first_seen": "2026-11-29T20:59:56.596814+00:00",
-   "last_seen": "2026-11-29T20:59:56.596814+00:00",
+   "last_seen": "2026-11-30T02:28:00.341525+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1000,7 +914,7 @@
    "base": 60,
    "pub": "2026-11-29T17:11:20+00:00",
    "first_seen": "2026-11-29T20:59:56.596814+00:00",
-   "last_seen": "2026-11-29T20:59:56.596814+00:00",
+   "last_seen": "2026-11-30T02:28:00.341525+00:00",
    "team": null,
    "trust": 3,
    "gate": 60,
@@ -1018,7 +932,7 @@
    "base": 80,
    "pub": "2026-11-29T13:44:07+00:00",
    "first_seen": "2026-11-29T20:59:56.596814+00:00",
-   "last_seen": "2026-11-29T20:59:56.596814+00:00",
+   "last_seen": "2026-11-30T02:28:00.341525+00:00",
    "team": "phillies",
    "trust": 2,
    "gate": 0,
@@ -1035,7 +949,7 @@
    "base": 80,
    "pub": "2026-11-29T13:35:02+00:00",
    "first_seen": "2026-11-29T20:59:56.596814+00:00",
-   "last_seen": "2026-11-29T20:59:56.596814+00:00",
+   "last_seen": "2026-11-30T02:28:00.341525+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1052,7 +966,75 @@
    "base": 80,
    "pub": "2026-11-29T17:26:06+00:00",
    "first_seen": "2026-11-29T20:59:56.596814+00:00",
-   "last_seen": "2026-11-29T20:59:56.596814+00:00",
+   "last_seen": "2026-11-30T02:28:00.341525+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796005680_1": {
+   "title": "How a six-pack of beer landed an Alaska bush pilot before the Supreme Court",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRDB4YzN1Nk1KTnd1cmNCanhKZnNFcnZaNXpPbzJ0alBsQlh6eWVKMnlpdGN5OXZ2SkZNeHRvVlc1SHNRTlAwUmZsZkhNbVFvVV8zZUxCNl9SYlA4cVlTMXI0ZTBkd05HWTc2YnlUM0tQOTFMeHk0RDBFdE1yWnNRR1pGaTkycExUZTFkVk1qZUthNVdkMG5pTjJkX2YxOHF4bkRCU3F6LUhqbGFYbW5YUVdqNA?oc=5",
+   "sources": [
+    "Google News Top Stories"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2026-11-29T19:00:00+00:00",
+   "first_seen": "2026-11-30T02:28:00.341525+00:00",
+   "last_seen": "2026-11-30T02:28:00.341525+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796005680_10": {
+   "title": "SEPTA ridership in October was the highest its been since before the pandemic",
+   "link": "https://whyy.org/articles/septa-ridership-highest-since-pandemic/",
+   "sources": [
+    "WHYY"
+   ],
+   "cat": "local",
+   "base": 80,
+   "pub": "2026-11-29T22:11:28+00:00",
+   "first_seen": "2026-11-30T02:28:00.341525+00:00",
+   "last_seen": "2026-11-30T02:28:00.341525+00:00",
+   "team": null,
+   "trust": 3,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796005680_11": {
+   "title": "Report: Luis Arr\u00e1ez signs with Yankees, continuing the Phillies' infield exodus",
+   "link": "https://www.phillyvoice.com/phillies-second-baseman-luis-arraez-signs-yankees-mlb-free-agency-lockout-news-rumors/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "sources": [
+    "PhillyVoice"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-11-30T01:15:16+00:00",
+   "first_seen": "2026-11-30T02:28:00.341525+00:00",
+   "last_seen": "2026-11-30T02:28:00.341525+00:00",
+   "team": "phillies",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796005680_21": {
+   "title": "Tesla Promised A Robotaxi Revolution: Here's The Reality So Far",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeUdBMzhFblVNWVQzVkhuSTBzWkRWS2RfS0NHdmRIbWZLWi1NUGNFeXhvZl9JX3hDbmEzd1FYZk5UeUhrdklGaEVySkNNa0k5SFNaYWNmLXk2VDEzT0dXRF9iWTdXcDI2Y1E1Z1h4UENjT1NNbHktOUptR2JyanJtaUJB?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-11-30T00:00:00+00:00",
+   "first_seen": "2026-11-30T02:28:00.341525+00:00",
+   "last_seen": "2026-11-30T02:28:00.341525+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1070,8 +1052,8 @@
    "modified": ""
   },
   "https://www.pbs.org/newshour/feeds/rss/headlines": {
-   "etag": "W/\"6a6a0b528de847446ef528090acfc2d0\"",
-   "modified": "Sun, 29 Nov 2026 20:55:11 GMT"
+   "etag": "W/\"858cab611ce613cc9a449371d39fa62e\"",
+   "modified": "Mon, 30 Nov 2026 02:27:31 GMT"
   },
   "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1083,15 +1065,15 @@
   },
   "https://www.cbsnews.com/latest/rss/main": {
    "etag": "",
-   "modified": "Sun, 29 Nov 2026 20:55:33 GMT"
+   "modified": "Mon, 30 Nov 2026 02:25:09 GMT"
   },
   "https://abcnews.go.com/abcnews/topstories": {
    "etag": "",
    "modified": ""
   },
   "https://www.aljazeera.com/xml/rss/all.xml": {
-   "etag": "W/\"abee4b6acaeb4d14af99ef3f53416859\"",
-   "modified": "Sun, 29 Nov 2026 20:50:06 GMT"
+   "etag": "W/\"174908b6fc7ae9290c330f81626bda49\"",
+   "modified": "Mon, 30 Nov 2026 01:59:33 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1099,23 +1081,23 @@
   },
   "https://6abc.com/feed/": {
    "etag": "",
-   "modified": "Sun, 29 Nov 2026 21:00:21 GMT"
+   "modified": "Mon, 30 Nov 2026 02:28:23 GMT"
   },
   "https://whyy.org/feed/": {
-   "etag": "\"36201c241fc3a4273d9d8ce2dbd8b396\"",
-   "modified": "Sun, 29 Nov 2026 18:40:31 GMT"
+   "etag": "\"9133c71f5ffe514f35a260c784ede568\"",
+   "modified": "Sun, 29 Nov 2026 22:12:04 GMT"
   },
   "https://www.phillyvoice.com/feed/": {
    "etag": "",
-   "modified": "Sun, 29 Nov 2026 15:51:03 GMT"
+   "modified": "Mon, 30 Nov 2026 01:15:16 GMT"
   },
   "https://www.bleedinggreennation.com/rss/index.xml": {
-   "etag": "W/\"9e5e2b871dcd34e1a139138d313c4b73\"",
+   "etag": "W/\"b54108ccfb3c16af4e320cab9951ea2e\"",
    "modified": ""
   },
   "https://www.broadstreethockey.com/rss/index.xml": {
-   "etag": "\"96125ad365bbd014e77b73fe77718c06\"",
-   "modified": "Sun, 29 Nov 2026 03:59:17 GMT"
+   "etag": "",
+   "modified": ""
   },
   "https://www.thegoodphight.com/rss/index.xml": {
    "etag": "W/\"1ef66501e50c9b34284207a37b595ed2\"",
@@ -1126,8 +1108,8 @@
    "modified": ""
   },
   "https://www.crossingbroad.com/feed/": {
-   "etag": "\"48c6f7bbf935b4fa35e71924b090ca31\"",
-   "modified": "Sun, 29 Nov 2026 17:03:28 GMT"
+   "etag": "\"a81fe33ba5b3933f6330ea9148d8d2ac\"",
+   "modified": "Mon, 30 Nov 2026 00:20:27 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia%20Eagles%20OR%20Flyers%20OR%20Phillies%20OR%2076ers&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1139,11 +1121,11 @@
   },
   "https://www.notateslaapp.com/rss": {
    "etag": "",
-   "modified": "Sun, 29 Nov 2026 20:22:30 GMT"
+   "modified": "Sun, 29 Nov 2026 23:26:15 GMT"
   },
   "https://electrek.co/feed/": {
-   "etag": "W/\"e434b8cad69ee27c72640e1e1d43016f\"",
-   "modified": "Sun, 29 Nov 2026 18:31:05 GMT"
+   "etag": "W/\"4b399eefeaf46b54b6face5654c38bd9\"",
+   "modified": "Mon, 30 Nov 2026 00:09:40 GMT"
   },
   "https://insideevs.com/feed/": {
    "etag": "",
@@ -1154,8 +1136,8 @@
    "modified": ""
   },
   "https://techcrunch.com/category/artificial-intelligence/feed/": {
-   "etag": "W/\"cbbbab8da09ae2e73818faab7754a885\"",
-   "modified": "Sun, 29 Nov 2026 20:20:19 GMT"
+   "etag": "W/\"034ee093f4fefb515665de0cd9fed204\"",
+   "modified": "Mon, 30 Nov 2026 00:00:03 GMT"
   },
   "https://news.google.com/rss/search?q=artificial%20intelligence%20OR%20ChatGPT%20OR%20Claude&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",

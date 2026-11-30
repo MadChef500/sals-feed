@@ -4,8 +4,16 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 20:59:56 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 02:28:00 +0000</lastBuildDate>
     <ttl>20</ttl>
+    <item>
+      <title>🏙️ SEPTA ridership in October was the highest its been since before the pandemic</title>
+      <link>https://whyy.org/articles/septa-ridership-highest-since-pandemic/</link>
+      <guid isPermaLink="true">https://whyy.org/articles/septa-ridership-highest-since-pandemic/</guid>
+      <pubDate>Sun, 29 Nov 2026 22:11:28 +0000</pubDate>
+      <category>local</category>
+      <description>WHYY - Nov 29, 05:11 PM ET</description>
+    </item>
     <item>
       <title>⚡ Tap to Drive, Tap to Park: Tesla FSD V15 Update Coming Soon</title>
       <link>https://www.notateslaapp.com/news/5102/tesla-fsd-v15-to-get-point-to-drive-in-upcoming-update</link>
