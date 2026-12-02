@@ -4,23 +4,39 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 19:17:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:39:33 +0000</lastBuildDate>
     <ttl>20</ttl>
     <item>
-      <title>🏒 Flyers couldn’t trade Matvei Michkov even if they wanted to</title>
-      <link>https://www.broadstreethockey.com/post/flyers-couldnt-trade-matvei-michkov-even-if-they-wanted-to/</link>
-      <guid isPermaLink="true">https://www.broadstreethockey.com/post/flyers-couldnt-trade-matvei-michkov-even-if-they-wanted-to/</guid>
-      <pubDate>Tue, 01 Dec 2026 03:49:11 +0000</pubDate>
-      <category>sports</category>
-      <description>Broad Street Hockey, Google News Philly Sports - Nov 30, 10:49 PM ET</description>
+      <title>⚡ Tesla's Next FSD V15 Update Could Arrive This Weekend, Says Musk</title>
+      <link>https://www.notateslaapp.com/news/5117/teslas-next-fsd-v15-update-could-arrive-this-weekend-says-musk</link>
+      <guid isPermaLink="true">https://www.notateslaapp.com/news/5117/teslas-next-fsd-v15-update-could-arrive-this-weekend-says-musk</guid>
+      <pubDate>Wed, 02 Dec 2026 04:34:00 +0000</pubDate>
+      <category>tesla</category>
+      <description>Not a Tesla App - Dec 01, 11:34 PM ET</description>
     </item>
     <item>
-      <title>⚡ EU Says Tesla FSD Approval Vote ‘Likely’ in December</title>
-      <link>https://www.notateslaapp.com/news/5107/eu-says-tesla-fsd-approval-vote-likely-in-december</link>
-      <guid isPermaLink="true">https://www.notateslaapp.com/news/5107/eu-says-tesla-fsd-approval-vote-likely-in-december</guid>
-      <pubDate>Mon, 30 Nov 2026 18:55:00 +0000</pubDate>
+      <title>🤖 AWS is making Anthropic Claude available on-premises for the first time</title>
+      <link>https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/</guid>
+      <pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
+      <category>ai</category>
+      <description>TechCrunch AI - Dec 02, 09:00 AM ET</description>
+    </item>
+    <item>
+      <title>🏀 Should the Sixers try to trade for Anthony Davis?</title>
+      <link>https://www.libertyballers.com/76ers-analysis/103115/joel-embiid-anthony-davis-trade-rumor-lebron-james-tyrese-maxey-sixers-wizards-lakers</link>
+      <guid isPermaLink="true">https://www.libertyballers.com/76ers-analysis/103115/joel-embiid-anthony-davis-trade-rumor-lebron-james-tyrese-maxey-sixers-wizards-lakers</guid>
+      <pubDate>Wed, 02 Dec 2026 14:33:50 +0000</pubDate>
+      <category>sports</category>
+      <description>Liberty Ballers - Dec 02, 09:33 AM ET</description>
+    </item>
+    <item>
+      <title>⚡ Tesla FSD’s Reality View will get a ‘point and go’ feature soon</title>
+      <link>https://www.teslarati.com/tesla-fsd-reality-view-point-and-go-feature-soon/</link>
+      <guid isPermaLink="true">https://www.teslarati.com/tesla-fsd-reality-view-point-and-go-feature-soon/</guid>
+      <pubDate>Tue, 01 Dec 2026 19:33:53 +0000</pubDate>
       <category>tesla</category>
-      <description>Not a Tesla App - Nov 30, 01:55 PM ET</description>
+      <description>Google News Tesla, Not a Tesla App, Teslarati - Dec 01, 02:33 PM ET</description>
     </item>
   </channel>
 </rss>
