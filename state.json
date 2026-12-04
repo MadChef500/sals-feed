@@ -1,23 +1,5 @@
 {
  "stories": {
-  "s1796090607_26": {
-   "title": "EU Says Tesla FSD Approval Vote \u2018Likely\u2019 in December",
-   "link": "https://www.notateslaapp.com/news/5107/eu-says-tesla-fsd-approval-vote-likely-in-december",
-   "sources": [
-    "Google News Tesla",
-    "Not a Tesla App"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-11-30T18:55:00+00:00",
-   "first_seen": "2026-12-01T02:03:27.565972+00:00",
-   "last_seen": "2026-12-03T17:28:42.821676+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1796090607_29": {
    "title": "tesla-fsd-v15-review",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeW1YR2NaTzRkSjItS25BMnZ5UVMxRFpvV3dYVmJjUV9HcG45QUkyVThDcG1McmRjRk1WMExtc3ZETXJVYkFGajY2UjFxS3E0QU9SRS1wZk1JeWE5c3lULV9TbVlRZS12UWpZa1ZXRFFsMmlyemtYc2djeEg5RjAwMUJIbm1YSUhSdXRCS1p1QmFqT3RvZGc?oc=5",
@@ -29,305 +11,12 @@
    "base": 80,
    "pub": "2026-11-30T22:15:25+00:00",
    "first_seen": "2026-12-01T02:03:27.565972+00:00",
-   "last_seen": "2026-12-03T17:28:42.821676+00:00",
+   "last_seen": "2026-12-04T09:15:38.079542+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
    "cas": 0,
    "changelog": true
-  },
-  "s1796090607_30": {
-   "title": "Real Estate Firm Oppenheim Group Buys 10 Tesla Model Ys for Staff After FSD Wins Over Its Founder - BASENOR",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSjRXN1JxaXF1b3NEU0RKdkU1a3lNNURLU3ppWWY4eUIyN2dlaXVYZmdFWW9qNENsWkp2a1A4VllLZVhsempiQnpibllNM0Z1bjdzWlNkWERmOVhiUy1HVjRrdTJaZklsVHFjVFVpQW5aaEFWbzBIN3oxdjFRNzVEU0RINEVPcWxiZzF6akZWQ1VYdmg2RTZiaUx1Z3UtWFdXRnNtVmt5azNoQXVhZDRNZHpFU2NWWGZVdWpNSEVIc2d5YV9CT0g2NEJRYTg?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 110,
-   "pub": "2026-11-30T23:07:23+00:00",
-   "first_seen": "2026-12-01T02:03:27.565972+00:00",
-   "last_seen": "2026-12-01T02:03:27.565972+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1796090607_31": {
-   "title": "Tesla Robotaxi Valuation Needs $78B in Free Cash Flow",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVC1yMUlTMmV2NDVCT3ZCYzBfeWJRY2hDNHhRdm5va1RvNUp5N0xYVHJnN0prXzFTZnI3cVBQaUFBLUNYbzRPRjktMk5EQWJfTk02TDVJMVlQU2U3UTFBS2VwUExyYlc5WHAwcGFuTHNuY0N5M2N3Yk5qOEVwcVp0Y3JMUDhEOVJibldoVS1RM3VUY2ozYWhDQ0dlb3VNOTVWVWc?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-12-01T00:15:28+00:00",
-   "first_seen": "2026-12-01T02:03:27.565972+00:00",
-   "last_seen": "2026-12-01T02:03:27.565972+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1796090607_32": {
-   "title": "Tesla deploys its first V4 Superchargers in South Korea",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNejRBYzY2T0FFNklfZUNJR0t0V1poR2tETk9RcHRGT3JNR1BqLU85QVFQb3UwTjY4M0FQUnQyaVdzeEhHbzhlYnpXcURYdGJyZjdodWhIVExfanA1S2R1ZWo0blo5Q0dqODREVjExZFRwYU9ocDF5ZFBRN2laWU1NYzhKUENLMFJFaE5qd0xBalRjcGdDZ0RSMw?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-11-30T17:30:00+00:00",
-   "first_seen": "2026-12-01T02:03:27.565972+00:00",
-   "last_seen": "2026-12-01T19:17:16.703196+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1796090607_33": {
-   "title": "Tesla issues harsh warning to Supercharger queue-jumpers\u2014new alert says 'repeated violations' could mean 'restricted access'",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVFNESXpacldBRTV2N0hMaU9wQWJkN01oRHBHUDVONE1BSTNMQ1lDS3NrdEdiSXhqQ1B6emx4YVFlTUxjbE9TbWU1RUN2TW5RNWV5YnIydmdiRzgxbHA2XzdnanlPZksxUS13ajhudGRJU2xDbm9TeG1iMUNTVzFacWdkZ3FzUWx3S3pDQlRRSkUzRmxZY1BLRGJSeWNOTXlEOXNXMnlLWDNxdw?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-11-30T15:49:07+00:00",
-   "first_seen": "2026-12-01T02:03:27.565972+00:00",
-   "last_seen": "2026-12-01T02:03:27.565972+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1796090607_34": {
-   "title": "Tesla Supercharger Waitlist: 0 Violation Limits Set",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMzhoTVZrYVZualRSS3JoMTRQa3hlQ0hITnBCZFNtb0gyTkFIYVRkVGNPUTg3UDI5T2JYQ3lXUVlBWUpOSW1mTU9WemNoQWpVVnJQWTUtTHgzbDJleHY2MXFfY1g3bkw2SlJkbWU5TnI0OVhrcEVxRGxtRFFwU1Q1MVJKTGZfOVY0QzBQWndmcVVwb05idldrWXJkR0k?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-11-30T16:35:04+00:00",
-   "first_seen": "2026-12-01T02:03:27.565972+00:00",
-   "last_seen": "2026-12-01T02:03:27.565972+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1796090607_36": {
-   "title": "In the News: Melinda Mattox on Technology Outages and Artificial Intelligence",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSkNZZFBZb09SMkdLQzJoMklOTFB2NkljSFZ4U2tDa0Q3YWpFbnpYaU9Ta3FTTXV5ekxKNEU5aUhpSDZFM1NyeG9mM3lLc1gxbndVRmh5SDJ1c0FyS3J3VHhQREIyeHp3SU5ZX080dkdXc1RZRWg0Z00xbm5KeXBQd0hGVHhfRlNkX2NTMC02TDdVOTQxT295djkwODdaaXc3ZkFUMlVB?oc=5",
-   "sources": [
-    "Google News AI"
-   ],
-   "cat": "ai",
-   "base": 80,
-   "pub": "2026-11-30T16:06:00+00:00",
-   "first_seen": "2026-12-01T02:03:27.565972+00:00",
-   "last_seen": "2026-12-02T15:39:33.021991+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1796090607_37": {
-   "title": "Hey, do you use Claude in a small business? We want to hear from you",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYUZ3b0Vva05haDQ4ZjBkUEJJUWRMdGlBTHNOaVEzVkpoY0kzeExCa3Zxd1J1TVVuWF9yc0FnVEhvLU03MS03M0ZlUGRsbm15SnF2NDVnWDc1eU5Qem1yU0RCSDM3dy1tRlFnM09JaFRUS0VQNHlMOXhQMHVLYW9IdXJBNUJZbV90dHlrU0d2Mkl4ZEk4N1FyZ25B?oc=5",
-   "sources": [
-    "Google News AI"
-   ],
-   "cat": "ai",
-   "base": 80,
-   "pub": "2026-12-01T00:32:22+00:00",
-   "first_seen": "2026-12-01T02:03:27.565972+00:00",
-   "last_seen": "2026-12-01T02:03:27.565972+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1796152636_0": {
-   "title": "Families of kids killed in massacres implore Supreme Court to uphold gun bans",
-   "link": "https://abcnews.com/Politics/families-children-killed-gun-massacres-implore-supreme-court/story?id=138330899",
-   "sources": [
-    "6abc Action News",
-    "ABC News",
-    "CBS News",
-    "Google News Top Stories"
-   ],
-   "cat": "breaking",
-   "base": 75,
-   "pub": "2026-12-01T18:10:57+00:00",
-   "first_seen": "2026-12-01T19:17:16.703196+00:00",
-   "last_seen": "2026-12-02T15:39:33.021991+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 60,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1796152636_1": {
-   "title": "Breaking the stalemate - American Nuclear Society -- ANS",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SOFVaZWRyWTdNOV9mR1FOWTRBWUNoMXpUYTJLbVB1eXYxcW94cU53TjcycFc5QjZDb25ZSGtFVHNxWGY3ZkVrV3NDckxXZ0taRVBfXzJMV2JmZ1cwNkNYY0pNdUQxWDVzdTRDNklqVktqbFB1VU53Z1NRWE8?oc=5",
-   "sources": [
-    "Google News Breaking"
-   ],
-   "cat": "breaking",
-   "base": 135,
-   "pub": "2026-12-01T18:00:20+00:00",
-   "first_seen": "2026-12-01T19:17:16.703196+00:00",
-   "last_seen": "2026-12-01T19:17:16.703196+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 120,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1796152636_10": {
-   "title": "SEPTA seeks developer to transform historic trolley substation",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZUNNVnNiWmxDajJtQ3FmN01ZSmo3NlZkalZDU05vOXMwUDBXSUJIRzJoMVIwV015RmVCNHN3cko2SHkteFRhdzJYVnNXTXFzVmh4TVRacmY3UTZxTlREWnotRUptODlaUDI2X1JacGppUHBWLUVsMU81Z25FLXY3NXY4Zk91anA1SHZXRVpHTTRxWmVyeEQ4OGt2MVlsamgta0pza09SUEFTRWJ1SGZjdEVfMXVTQzVaN1YwaS12a0dYN0RCUkNOUkJBdE16amROTzhCWmh2U20tNkZxcHRhck53eWfSAewBQVVfeXFMTWlRM18wQUxGMDFwVC0tZ2szU0d3V1ctcGQ2MDhZTlpkbFBUbmdQWC1rbkhLVTAtT1JUV0xJbmhEbzYxNVR3czRwcWxsMENRdndOdEozckdkWWdIRlhKTUZ3TVo4cWw1TzhPaW1IQkM3aFc5eFBDS3Z6dmRwemJjbXhRRmV2dGNVenVyRW14dGtKM3NIT25kUG42QzVORk56TUlRWDFGX04tcnhoSm0xOEJQVE9HdVlzaW55Ym1qNFdYdEcwS2xFd2VIWVRkVjBXZUp6Qi1yZEVKZklRaE4wcGc5aWJRUDFRWnpjeDA?oc=5",
-   "sources": [
-    "Google News Philadelphia"
-   ],
-   "cat": "local",
-   "base": 80,
-   "pub": "2026-12-01T15:12:11+00:00",
-   "first_seen": "2026-12-01T19:17:16.703196+00:00",
-   "last_seen": "2026-12-01T19:17:16.703196+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1796152636_11": {
-   "title": "4 Assets 76ers Could Use to Make Jalen Smith Trade Happen",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYURPNVNGTXJ1R05Nei1nX2FyQ2xxRHYzemZYRkdUNTVOZ3NTTm5DNnY0MHRRN1N0bXZxaHJ6T3RWbkRpeDZacTVleFJjZUhpbF9tUGkwNlhlRl91dzdtbmlEREI2c0JaRmhNT1N5dzBBdDNUemFsYmh5VS1qY1pJOWs2dUg1Zw?oc=5",
-   "sources": [
-    "Google News Philadelphia",
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-01T12:00:07+00:00",
-   "first_seen": "2026-12-01T19:17:16.703196+00:00",
-   "last_seen": "2026-12-02T15:39:33.021991+00:00",
-   "team": "sixers",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1796152636_12": {
-   "title": "New Jersey Gov. Sherrill, gun safety groups call on the U.S. Supreme Court to uphold the state\u2019s assault weapons ban",
-   "link": "https://whyy.org/articles/new-jersey-gun-control-assault-weapons/",
-   "sources": [
-    "WHYY"
-   ],
-   "cat": "breaking",
-   "base": 60,
-   "pub": "2026-12-01T19:16:30+00:00",
-   "first_seen": "2026-12-01T19:17:16.703196+00:00",
-   "last_seen": "2026-12-02T15:39:33.021991+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 60,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1796152636_17": {
-   "title": "Padres Free Agent Outfielder Signs With Phillies Amid Pre-Lockout Spending Spree",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYndraHYtaWZHaEpHWkNHdlh3OHN2V1p4c0NkWXZIaVJ5aW81OTh0UFVhZlo4d2VyV2YxcEpEWUtSSUtUNHMwQVBVZFBiVVVCSFUtUUk3TGRvdHlpRm9JQXkwbU1CM09IT3JDTGdjUlduc0Q1Qi1LTVF2Q3hfY256MlM2VTU?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-01T16:37:41+00:00",
-   "first_seen": "2026-12-01T19:17:16.703196+00:00",
-   "last_seen": "2026-12-01T19:17:16.703196+00:00",
-   "team": "phillies",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1796152636_18": {
-   "title": "Phillies add another outfielder to the mix with the signing of Ram\u00f3n Laureano",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUGRMNmtWcFV3NVVMWHB0enhUYmZYTTl2bVU3Zm10ZVFaSFpVOVg5YWVOTGVaTVFGY1lPVDFtM09ZSVEzVTUtX0ZlRnNlcEVZdlByeHg3Rm5SUjJYRG1pT2hTWUF4T0s3bVJtYTZPZ1RVcnB4V2tyR3VtazNNZHd4SHZ3emQyZGtKZ2ZGaFhLc1lfOG9HRG9XVU5HZVNiQQ?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-01T15:38:00+00:00",
-   "first_seen": "2026-12-01T19:17:16.703196+00:00",
-   "last_seen": "2026-12-01T19:17:16.703196+00:00",
-   "team": "phillies",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1796152636_19": {
-   "title": "Phillies\u2019 Justin Crawford Gets Bad News With Varsho Signing",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSHpmVk1qanFjbnlfVGxFbmdCdkl5a2VCV0kzZXI3Y1p1ZVlrTGItY0hfUkg2TURyaDFLVjJKbzJjazhtb09mTDhwWmFLNGhScDRuQ3RMcFpaYWhfbTBwWUZaUlhab3BfVkxCc0JKRVJZdFpfV3JTOWJad1FvbDNSd0x1d1JpbnAyamkwS0JQdw?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-01T16:49:42+00:00",
-   "first_seen": "2026-12-01T19:17:16.703196+00:00",
-   "last_seen": "2026-12-01T19:17:16.703196+00:00",
-   "team": "phillies",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1796152636_21": {
-   "title": "Watch Can the Philadelphia Eagles make a miracle playoff run? - Wake Up Barstool",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRnEwUWdXdzdtWWhVOF9QOFNxQTlWM3V6LWliUTZkcDl1Z3RQYkRMVUJ6TVZuTVBpMURNdnhtRlBtSjctdjZONGZtb0NsbWlyQTF2QnFwa2szOVhxZzFsQmJDUjg5WWF3MVhHdkotanUtU0lNNWxZTmZPR3R2RVNFd3ZYQXctajZLYU15bzFJVUJoWWhpdTlxZTJQVWNVZDdKa01IVlF6Qm5hZw?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-01T15:50:15+00:00",
-   "first_seen": "2026-12-01T19:17:16.703196+00:00",
-   "last_seen": "2026-12-01T19:17:16.703196+00:00",
-   "team": "eagles",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1796152636_23": {
-   "title": "ESPN Trade Idea Sends Anthony Davis to 76ers for Joel Embiid, Reuniting Him With LeBron James",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBteUpFa1hjLXUwSGhjdGhiRVh6azZvbi1jR0E4R1NYUjk0WXpnYUU1aHJjaHpiVVJPWjZyNmkzSUdDSHlIZlhfZURNRWdXemM?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-01T15:49:00+00:00",
-   "first_seen": "2026-12-01T19:17:16.703196+00:00",
-   "last_seen": "2026-12-01T19:17:16.703196+00:00",
-   "team": "sixers",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
   },
   "s1796152636_27": {
    "title": "Tesla Superchargers Set A Thanksgiving Record, Yet Drivers Waited Less Than Ever",
@@ -529,28 +218,11 @@
    "base": 35,
    "pub": "2026-12-02T15:26:00+00:00",
    "first_seen": "2026-12-02T15:39:33.021991+00:00",
-   "last_seen": "2026-12-03T17:28:42.821676+00:00",
+   "last_seen": "2026-12-04T09:15:38.079542+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
    "cas": 2,
-   "changelog": false
-  },
-  "s1796225973_15": {
-   "title": "Previewing the major cases facing the Supreme Court",
-   "link": "https://whyy.org/episodes/previewing-the-major-cases-facing-the-supreme-court/",
-   "sources": [
-    "WHYY"
-   ],
-   "cat": "breaking",
-   "base": 60,
-   "pub": "2026-12-01T20:39:31+00:00",
-   "first_seen": "2026-12-02T15:39:33.021991+00:00",
-   "last_seen": "2026-12-02T15:39:33.021991+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 60,
-   "cas": 0,
    "changelog": false
   },
   "s1796225973_19": {
@@ -579,23 +251,6 @@
    "cat": "sports",
    "base": 80,
    "pub": "2026-12-02T00:01:46+00:00",
-   "first_seen": "2026-12-02T15:39:33.021991+00:00",
-   "last_seen": "2026-12-02T15:39:33.021991+00:00",
-   "team": "phillies",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1796225973_22": {
-   "title": "For Now, Phillies Have No Plans To Trade Veteran Outfielder",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbDJnR3dSQmJIYktsRklIMmFtNmdKMU82di02OHVaeGlrZTc0ZUJtYXdDVU5xbC1RQ2VDTUFMY0FKWUtoamRkRllDUnM2MUROelplREJXdnZrM1B5eFJ3RU5Ob2lNOExfSzMtXzdJcEJObVh2bGNYUkotWDlSd0wwVHJJRUVEcFlOQlV0M0k2eTZFMWNXY1UzN3k1UQ?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-01T19:30:00+00:00",
    "first_seen": "2026-12-02T15:39:33.021991+00:00",
    "last_seen": "2026-12-02T15:39:33.021991+00:00",
    "team": "phillies",
@@ -634,7 +289,7 @@
    "base": 80,
    "pub": "2026-12-01T19:33:53+00:00",
    "first_seen": "2026-12-02T15:39:33.021991+00:00",
-   "last_seen": "2026-12-03T17:28:42.821676+00:00",
+   "last_seen": "2026-12-04T09:15:38.079542+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -651,7 +306,7 @@
    "base": 110,
    "pub": "2026-12-02T04:34:00+00:00",
    "first_seen": "2026-12-02T15:39:33.021991+00:00",
-   "last_seen": "2026-12-03T17:28:42.821676+00:00",
+   "last_seen": "2026-12-04T09:15:38.079542+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -736,7 +391,7 @@
    "base": 80,
    "pub": "2026-12-02T14:00:00+00:00",
    "first_seen": "2026-12-02T15:39:33.021991+00:00",
-   "last_seen": "2026-12-03T17:28:42.821676+00:00",
+   "last_seen": "2026-12-04T09:15:38.079542+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -856,7 +511,7 @@
    "base": 80,
    "pub": "2026-12-03T12:00:53+00:00",
    "first_seen": "2026-12-03T17:28:42.821676+00:00",
-   "last_seen": "2026-12-03T17:28:42.821676+00:00",
+   "last_seen": "2026-12-04T09:15:38.079542+00:00",
    "team": "phillies",
    "trust": 2,
    "gate": 0,
@@ -873,7 +528,7 @@
    "base": 80,
    "pub": "2026-12-03T17:16:49+00:00",
    "first_seen": "2026-12-03T17:28:42.821676+00:00",
-   "last_seen": "2026-12-03T17:28:42.821676+00:00",
+   "last_seen": "2026-12-04T09:15:38.079542+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -924,7 +579,7 @@
    "base": 80,
    "pub": "2026-12-03T15:38:08+00:00",
    "first_seen": "2026-12-03T17:28:42.821676+00:00",
-   "last_seen": "2026-12-03T17:28:42.821676+00:00",
+   "last_seen": "2026-12-04T09:15:38.079542+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -942,7 +597,7 @@
    "base": 80,
    "pub": "2026-12-03T04:11:03+00:00",
    "first_seen": "2026-12-03T17:28:42.821676+00:00",
-   "last_seen": "2026-12-03T17:28:42.821676+00:00",
+   "last_seen": "2026-12-04T09:15:38.079542+00:00",
    "team": "flyers",
    "trust": 3,
    "gate": 0,
@@ -976,7 +631,7 @@
    "base": 80,
    "pub": "2026-12-02T20:30:00+00:00",
    "first_seen": "2026-12-03T17:28:42.821676+00:00",
-   "last_seen": "2026-12-03T17:28:42.821676+00:00",
+   "last_seen": "2026-12-04T09:15:38.079542+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -994,7 +649,7 @@
    "base": 80,
    "pub": "2026-12-02T15:59:14+00:00",
    "first_seen": "2026-12-03T17:28:42.821676+00:00",
-   "last_seen": "2026-12-03T17:28:42.821676+00:00",
+   "last_seen": "2026-12-04T09:15:38.079542+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1011,7 +666,7 @@
    "base": 80,
    "pub": "2026-12-03T02:17:00+00:00",
    "first_seen": "2026-12-03T17:28:42.821676+00:00",
-   "last_seen": "2026-12-03T17:28:42.821676+00:00",
+   "last_seen": "2026-12-04T09:15:38.079542+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1029,7 +684,7 @@
    "base": 80,
    "pub": "2026-12-02T21:51:00+00:00",
    "first_seen": "2026-12-03T17:28:42.821676+00:00",
-   "last_seen": "2026-12-03T17:28:42.821676+00:00",
+   "last_seen": "2026-12-04T09:15:38.079542+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1046,7 +701,7 @@
    "base": 80,
    "pub": "2026-12-03T14:00:00+00:00",
    "first_seen": "2026-12-03T17:28:42.821676+00:00",
-   "last_seen": "2026-12-03T17:28:42.821676+00:00",
+   "last_seen": "2026-12-04T09:15:38.079542+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1064,7 +719,7 @@
    "base": 80,
    "pub": "2026-12-03T00:03:37+00:00",
    "first_seen": "2026-12-03T17:28:42.821676+00:00",
-   "last_seen": "2026-12-03T17:28:42.821676+00:00",
+   "last_seen": "2026-12-04T09:15:38.079542+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1087,6 +742,280 @@
    "gate": 0,
    "cas": 0,
    "changelog": false
+  },
+  "s1796375738_0": {
+   "title": "Five reported dead in serious incident at Russian nuclear centre",
+   "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    "BBC News"
+   ],
+   "cat": "breaking",
+   "base": 135,
+   "pub": "2026-12-04T09:00:43+00:00",
+   "first_seen": "2026-12-04T09:15:38.079542+00:00",
+   "last_seen": "2026-12-04T09:15:38.079542+00:00",
+   "team": null,
+   "trust": 3,
+   "gate": 120,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796375738_1": {
+   "title": "Supreme Court rules against parent challenging state vaccine laws on religious grounds",
+   "link": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs",
+   "sources": [
+    "NPR News"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2026-12-03T21:55:01+00:00",
+   "first_seen": "2026-12-04T09:15:38.079542+00:00",
+   "last_seen": "2026-12-04T09:15:38.079542+00:00",
+   "team": null,
+   "trust": 3,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796375738_2": {
+   "title": "Oregon Supreme Court upholds most of Measure 114 gun law - Oregon Public Broadcasting",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOV8wMGNQMVcwN0FRRV9TTG51YTlfU0plaEFubGZpbGNsZFh4ZDVuMUFaQV84ZDRRYWVaWTdveFY5a19YVnEtMkIxWWsxcHlRSlNmZlhzUXcwOW5NMHduSDJ3YktXYVpHU2NVS3EzR1J0V1FGdEZGZ2R0VHhBRXJGNWNIYjU5MlRjaTA4bDZ5Z2hxQQ?oc=5",
+   "sources": [
+    "Google News Top Stories"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2026-12-04T00:54:38+00:00",
+   "first_seen": "2026-12-04T09:15:38.079542+00:00",
+   "last_seen": "2026-12-04T09:15:38.079542+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796375738_3": {
+   "title": "Indonesian police report at least 62 people killed in Papua unrest",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbFRzNjlsRzZLNmN0enJyYmZKNUxXU1BaQTMxOFNzdXN5ZFJsdmc0TGg3Z1BWVERGUUVHUHVXWHZJZ2Jfb1lQZHFSa1hSWU1INVp2N2RJQlRITC1fNndxaW9YZHRmMGN2SzRZV0V0UVRHazRPUXQzRnZ1Z0w5OW5TQXdwQjJvdmxvTzB1MnIxV1ZjS2JJdndfUmtxNm4zbFRub2VMTnNqUzZiNmfSAbABQVVfeXFMT0k1eXRJM2NZaXhUdGJ1Yy1hZHF2LS1GZHpMdjRoWXJNX3hzT25mS19BNklzaWg0NWd2NkNwUVZibmF0c0VsbjdpbE9sblZkWmxmNzJKekdMSnYtWlFYYzB4N3hjcFU4WVVsam5iYW1EeFJNRlU2d0Rtb3hkX0NlUHVQRllXbFBZTllCd1lfQ0dWOGpDSDQyS2ZXUnMyRF8tUkZXeFAtcHFFbU9PR0I1QWw?oc=5",
+   "sources": [
+    "Al Jazeera",
+    "Google News Top Stories"
+   ],
+   "cat": "breaking",
+   "base": 95,
+   "pub": "2026-12-04T08:08:17+00:00",
+   "first_seen": "2026-12-04T09:15:38.079542+00:00",
+   "last_seen": "2026-12-04T09:15:38.079542+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 62,
+   "changelog": false
+  },
+  "s1796375738_4": {
+   "title": "Mississippi lawmakers approve new state Supreme Court voting districts",
+   "link": "https://abcnews.com/Politics/wireStory/mississippi-lawmakers-approve-new-state-supreme-court-voting-138649279",
+   "sources": [
+    "ABC News"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2026-12-04T01:51:35+00:00",
+   "first_seen": "2026-12-04T09:15:38.079542+00:00",
+   "last_seen": "2026-12-04T09:15:38.079542+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796375738_8": {
+   "title": "NTSB to Hold Philadelphia News Conference on SEPTA Fire Investigation",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5keXFnUThPSF9zc2dNS0RjTHhzYU1LTUw1d0RmVVBnbjlKUXg0UHV6YlhoWWpyMVhhQi1GZFVHOFMyWUpUSkJ0R0tzb0tsWkFVYkRLYjZ1RzdBQnBoZTJJZTdiQXJJZUZUcURSQk50a18?oc=5",
+   "sources": [
+    "Google News Philadelphia"
+   ],
+   "cat": "local",
+   "base": 115,
+   "pub": "2026-12-03T19:46:41+00:00",
+   "first_seen": "2026-12-04T09:15:38.079542+00:00",
+   "last_seen": "2026-12-04T09:15:38.079542+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796375738_9": {
+   "title": "Christmas Village vendors who were forced to shut down for the tree lighting say they feel 'disrespect'",
+   "link": "https://www.phillyvoice.com/christmas-village-vendors-philly-tree-lighting-shut-down-city-hall/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "sources": [
+    "PhillyVoice"
+   ],
+   "cat": "local",
+   "base": 80,
+   "pub": "2026-12-04T00:23:06+00:00",
+   "first_seen": "2026-12-04T09:15:38.079542+00:00",
+   "last_seen": "2026-12-04T09:15:38.079542+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796375738_10": {
+   "title": "City creates dedicated fund for programs offering free and discounted SEPTA fares",
+   "link": "https://www.phillyvoice.com/septa-transit-access-fund-approved-city-council/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "sources": [
+    "PhillyVoice"
+   ],
+   "cat": "local",
+   "base": 80,
+   "pub": "2026-12-03T23:03:09+00:00",
+   "first_seen": "2026-12-04T09:15:38.079542+00:00",
+   "last_seen": "2026-12-04T09:15:38.079542+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796375738_13": {
+   "title": "Howie Roseman Got Brutal Reminder of Eagles\u2019 2026 Free Agent Signings",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd2ZoSFlBb2pqWHgtX0k3TXk1R01jdWxjWnpwcXpwOHlfTDVtb0tmNkRvcVdVREtxeElyal9GbnhLZGRtd19oelVqa1Mwc1Znek1fNlIybUlEMl9QcXpIMjQtQ2M0WHREQkdvS1gtdl9kcWxTejhZY0pFWmhNN1h0N19aeTNMZTNacUdsd0U5SQ?oc=5",
+   "sources": [
+    "Google News Philly Sports"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-12-03T18:56:09+00:00",
+   "first_seen": "2026-12-04T09:15:38.079542+00:00",
+   "last_seen": "2026-12-04T09:15:38.079542+00:00",
+   "team": "eagles",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796375738_16": {
+   "title": "Flyers Engaged in Trade Talks With Metropolitan Rival After Vladimir Tarasenko Report",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbVFURXV3VEZKTmpmc0NjSFA2X00yeXJGT1VKTUZxeENiZzAwTXEwb1RlckZzVjFuNUt5aThIeTNzaTdZUFpaZ3dWXzY0Uk5wd09uVmJZVllIaUc3MXdlbVhGbDcwYnFaUElmeEZ4ZFJZNEx4aHE5SXpnTXlwdVRkb25tNy14aE5UZjZ6bzdfZE9lRTlKWlc4?oc=5",
+   "sources": [
+    "Google News Philly Sports"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-12-03T16:50:00+00:00",
+   "first_seen": "2026-12-04T09:15:38.079542+00:00",
+   "last_seen": "2026-12-04T09:15:38.079542+00:00",
+   "team": "flyers",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796375738_18": {
+   "title": "Tesla FSD HW3 owners got the Elon Musk answer they\u2019ve waited for",
+   "link": "https://www.teslarati.com/elon-musk-fsd-hw3-upgrade/",
+   "sources": [
+    "Google News Tesla",
+    "Teslarati"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-12-04T05:32:25+00:00",
+   "first_seen": "2026-12-04T09:15:38.079542+00:00",
+   "last_seen": "2026-12-04T09:15:38.079542+00:00",
+   "team": null,
+   "trust": 3,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796375738_31": {
+   "title": "Tesla gets closer to deploy autonomous Robotaxi in Miami",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbW1EVGlvOUhmZjJldGs5MEFhcmpET2c0ZFJWVHJYeEZWc3FxRy14MmxpNmUzUndTWTJneHZyVE1XLVd4VUgtbVFYZXRlVnFUSlUxR01wRnoyVWljNEVaclk2OE1rSzdTRERqNkthejlGV2Q4MFQtaV94VGpqZ1VkZ3NKUDB2WlRsTHBVUlhUaE5BeDJGNVhaNDdhT1M5Zw?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-12-04T01:11:59+00:00",
+   "first_seen": "2026-12-04T09:15:38.079542+00:00",
+   "last_seen": "2026-12-04T09:15:38.079542+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796375738_32": {
+   "title": "Tesla Expects FSD Supervised Approval in Europe and China This Month - BASENOR",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObTd2TkpMTUZKN3dxc3NmWXE2c3hVczl1eE82THAwVzNlZjRTQVpfRlZWRFI3aGM2VmNobFpxNmdCakVfNk9aWVNGcW15aHZjRE1KR3p4UmpjUk9rX0NEMS00UlFabm43c0hVai14YzV0X0g1UXlHZjhwQlZSWC1qdHprVjM3OFhoMzhjT3lNaFkyeElZYlBSTWR0ZXhXXzQ5aExsZld3?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-12-03T22:14:09+00:00",
+   "first_seen": "2026-12-04T09:15:38.079542+00:00",
+   "last_seen": "2026-12-04T09:15:38.079542+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796375738_33": {
+   "title": "Tesla Commissions 1M-Unit Optimus Line at Fremont, AI5 Chip Set for Q2 2027 - BASENOR",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRDBza25DV0ZVd1ZYMDl6MUlHYnJSVmxrY3lwaTJjLU93aVFRZ19EZEhWOXROaERIWk5Zd2VHa1JlMEJxX1k4bVZYUHR2NFBzcnh4WERmQk9ncnJiZVZmVkczeWpiLWFTRTY4OXc4S3loRVNNR3RqQTB2c3ZPaEhGaDl5OS1tM2ltb3lDRHJRajhqLTI4WHU2MkJ5TkdJWXY5TnllX2ZDcW9lZVctMXc?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-12-03T23:06:36+00:00",
+   "first_seen": "2026-12-04T09:15:38.079542+00:00",
+   "last_seen": "2026-12-04T09:15:38.079542+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796375738_36": {
+   "title": "Tesla Put a Waitlist on 300 U.S. Superchargers \u2014 Now Line-Cutters Get Warned \u2018Repeated Violations May Result in Restricted Access\u2019",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWU5CdzlIUGhSWUJUQ2R6bGVUTWREWjBaMTl6RlBWeDBaVDJFMk1ES0o1X2FXWTFVWjlnSXFXUWdMekZ4RHh6Y0x0ZXRWLTJUQ0lmZEc5bnAyckhIcDVrWDJvUXl6MU1Wb19NSF90NzdYRTU5aFA2MUEySy1LUWRqTVdETTNGbmFHcG1abGc4RjEtRENpVmc?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-12-03T22:10:00+00:00",
+   "first_seen": "2026-12-04T09:15:38.079542+00:00",
+   "last_seen": "2026-12-04T09:15:38.079542+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796375738_37": {
+   "title": "Tesla's FSD Feature May Be Popular With Seniors, But You Should Know About Its Safety Record",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPV05FN2lXN3J4VVBKaHdydi1FX0FXSWVzMkVuSkc3UkRKMU84TWE2WllucDZaLVVHZkxHTjJObG00Z2x0dHNaSmg2bE5SQjNGN3UxZXFxajludThEb0VrTi11UE5hZXBPNE9vRG1LTXBPY1JEd3h3YldReEM5MWNUSmR0cDlwbmhfVnZjanlfYw?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-12-03T16:17:00+00:00",
+   "first_seen": "2026-12-04T09:15:38.079542+00:00",
+   "last_seen": "2026-12-04T09:15:38.079542+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
   }
  },
  "feeds": {
@@ -1099,8 +1028,8 @@
    "modified": ""
   },
   "https://www.pbs.org/newshour/feeds/rss/headlines": {
-   "etag": "W/\"3c7f6388e01716a8335bf3fcfa2b7f43\"",
-   "modified": "Thu, 03 Dec 2026 17:27:38 GMT"
+   "etag": "W/\"5fb78a133c9015a1ab0cee1f2e577df0\"",
+   "modified": "Fri, 04 Dec 2026 09:13:36 GMT"
   },
   "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1112,15 +1041,15 @@
   },
   "https://www.cbsnews.com/latest/rss/main": {
    "etag": "",
-   "modified": "Thu, 03 Dec 2026 17:26:25 GMT"
+   "modified": "Fri, 04 Dec 2026 09:12:31 GMT"
   },
   "https://abcnews.go.com/abcnews/topstories": {
    "etag": "",
    "modified": ""
   },
   "https://www.aljazeera.com/xml/rss/all.xml": {
-   "etag": "W/\"84d7db5a1d834811bb789fabf0f76fe7\"",
-   "modified": "Thu, 03 Dec 2026 17:06:43 GMT"
+   "etag": "W/\"8197d05d2c31a7d96772841c69a3c82b\"",
+   "modified": "Fri, 04 Dec 2026 08:40:04 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1128,51 +1057,51 @@
   },
   "https://6abc.com/feed/": {
    "etag": "",
-   "modified": "Thu, 03 Dec 2026 17:28:54 GMT"
+   "modified": "Fri, 04 Dec 2026 09:15:49 GMT"
   },
   "https://whyy.org/feed/": {
-   "etag": "\"7afa40dd14db4d73fae6a20ccb3843b9\"",
-   "modified": "Thu, 03 Dec 2026 17:25:30 GMT"
+   "etag": "\"87e6651febe12b611a3d459b735423d2\"",
+   "modified": "Fri, 04 Dec 2026 02:39:18 GMT"
   },
   "https://www.phillyvoice.com/feed/": {
    "etag": "",
-   "modified": "Thu, 03 Dec 2026 16:32:11 GMT"
+   "modified": "Fri, 04 Dec 2026 05:22:34 GMT"
   },
   "https://www.bleedinggreennation.com/rss/index.xml": {
-   "etag": "W/\"02342bc768201a15b90d7c50100797e2\"",
+   "etag": "W/\"1a7f7780cdaefa68f6134a1c70bd6690\"",
    "modified": ""
   },
   "https://www.broadstreethockey.com/rss/index.xml": {
-   "etag": "\"3437f055b31aa5151a33c6eb8a12e198\"",
-   "modified": "Thu, 03 Dec 2026 16:14:46 GMT"
+   "etag": "\"9c40534f49b94f600bb034b8811e7826\"",
+   "modified": "Fri, 04 Dec 2026 03:27:02 GMT"
   },
   "https://www.thegoodphight.com/rss/index.xml": {
-   "etag": "W/\"b4d30abd0926adc00d10917e47c2ad64\"",
+   "etag": "W/\"14d20d03d03a9ea15009dcb5e66b90c8\"",
    "modified": ""
   },
   "https://www.libertyballers.com/rss/index.xml": {
-   "etag": "W/\"19e3d0d34918817df5d18b372f7b2911\"",
+   "etag": "W/\"2a3eebf9d5660dc0392dd7993401af23\"",
    "modified": ""
   },
   "https://www.crossingbroad.com/feed/": {
-   "etag": "\"894eb00dfc8293f12a2c50fcf80ac76a\"",
-   "modified": "Thu, 03 Dec 2026 17:25:02 GMT"
+   "etag": "\"33a499736bcbe7c534d21e0bdcae971d\"",
+   "modified": "Fri, 04 Dec 2026 00:28:59 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia%20Eagles%20OR%20Flyers%20OR%20Phillies%20OR%2076ers&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
    "modified": ""
   },
   "https://www.teslarati.com/feed/": {
-   "etag": "\"68a0c2a2572eb48d050a97e1636a6dd4\"",
-   "modified": "Thu, 03 Dec 2026 05:48:47 GMT"
+   "etag": "\"ad7d30fcf7cbb472538bc74d56026d77\"",
+   "modified": "Fri, 04 Dec 2026 05:43:09 GMT"
   },
   "https://www.notateslaapp.com/rss": {
    "etag": "",
-   "modified": "Thu, 03 Dec 2026 03:19:04 GMT"
+   "modified": "Fri, 04 Dec 2026 02:00:39 GMT"
   },
   "https://electrek.co/feed/": {
-   "etag": "W/\"af0a059683cea49126efffba83ef2871\"",
-   "modified": "Thu, 03 Dec 2026 16:10:29 GMT"
+   "etag": "W/\"405c13aa00aa63a601b61675c0af4d78\"",
+   "modified": "Fri, 04 Dec 2026 00:41:15 GMT"
   },
   "https://insideevs.com/feed/": {
    "etag": "",
@@ -1183,8 +1112,8 @@
    "modified": ""
   },
   "https://techcrunch.com/category/artificial-intelligence/feed/": {
-   "etag": "W/\"a9447038c4e4c7107b6fd6f7af930063\"",
-   "modified": "Thu, 03 Dec 2026 17:23:19 GMT"
+   "etag": "W/\"540c231ccb6fddb567c2c0a784b3b48f\"",
+   "modified": "Fri, 04 Dec 2026 08:50:50 GMT"
   },
   "https://news.google.com/rss/search?q=artificial%20intelligence%20OR%20ChatGPT%20OR%20Claude&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
