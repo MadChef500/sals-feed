@@ -10,7 +10,7 @@
    "base": 80,
    "pub": "2026-12-02T11:45:02+00:00",
    "first_seen": "2026-12-02T15:39:33.021991+00:00",
-   "last_seen": "2026-12-03T17:28:42.821676+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -133,7 +133,7 @@
    "base": 80,
    "pub": "2026-12-02T21:51:00+00:00",
    "first_seen": "2026-12-03T17:28:42.821676+00:00",
-   "last_seen": "2026-12-05T17:27:24.904346+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -150,7 +150,7 @@
    "base": 80,
    "pub": "2026-12-03T14:00:00+00:00",
    "first_seen": "2026-12-03T17:28:42.821676+00:00",
-   "last_seen": "2026-12-05T17:27:24.904346+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -168,7 +168,7 @@
    "base": 80,
    "pub": "2026-12-03T00:03:37+00:00",
    "first_seen": "2026-12-03T17:28:42.821676+00:00",
-   "last_seen": "2026-12-05T17:27:24.904346+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -206,23 +206,6 @@
    "team": null,
    "trust": 3,
    "gate": 120,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1796375738_1": {
-   "title": "Supreme Court rules against parent challenging state vaccine laws on religious grounds",
-   "link": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs",
-   "sources": [
-    "NPR News"
-   ],
-   "cat": "breaking",
-   "base": 60,
-   "pub": "2026-12-03T21:55:01+00:00",
-   "first_seen": "2026-12-04T09:15:38.079542+00:00",
-   "last_seen": "2026-12-04T09:15:38.079542+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 60,
    "cas": 0,
    "changelog": false
   },
@@ -305,7 +288,7 @@
    "base": 80,
    "pub": "2026-12-04T00:23:06+00:00",
    "first_seen": "2026-12-04T09:15:38.079542+00:00",
-   "last_seen": "2026-12-05T17:27:24.904346+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -374,7 +357,7 @@
    "base": 80,
    "pub": "2026-12-04T05:32:25+00:00",
    "first_seen": "2026-12-04T09:15:38.079542+00:00",
-   "last_seen": "2026-12-05T17:27:24.904346+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -410,7 +393,7 @@
    "base": 80,
    "pub": "2026-12-03T22:14:09+00:00",
    "first_seen": "2026-12-04T09:15:38.079542+00:00",
-   "last_seen": "2026-12-05T17:27:24.904346+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -546,7 +529,7 @@
    "base": 80,
    "pub": "2026-12-04T16:15:09+00:00",
    "first_seen": "2026-12-04T17:59:27.927831+00:00",
-   "last_seen": "2026-12-05T17:27:24.904346+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -566,7 +549,7 @@
    "base": 80,
    "pub": "2026-12-04T17:38:31+00:00",
    "first_seen": "2026-12-04T17:59:27.927831+00:00",
-   "last_seen": "2026-12-05T17:27:24.904346+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
    "team": "eagles",
    "trust": 3,
    "gate": 0,
@@ -770,7 +753,7 @@
    "base": 110,
    "pub": "2026-12-04T10:19:19+00:00",
    "first_seen": "2026-12-04T17:59:27.927831+00:00",
-   "last_seen": "2026-12-04T17:59:27.927831+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -787,7 +770,7 @@
    "base": 110,
    "pub": "2026-12-04T12:10:12+00:00",
    "first_seen": "2026-12-04T17:59:27.927831+00:00",
-   "last_seen": "2026-12-05T17:27:24.904346+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -872,7 +855,7 @@
    "base": 135,
    "pub": "2026-12-04T12:20:29+00:00",
    "first_seen": "2026-12-05T00:39:00.908836+00:00",
-   "last_seen": "2026-12-05T17:27:24.904346+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
    "team": null,
    "trust": 2,
    "gate": 120,
@@ -924,7 +907,7 @@
    "base": 80,
    "pub": "2026-12-04T20:07:52+00:00",
    "first_seen": "2026-12-05T00:39:00.908836+00:00",
-   "last_seen": "2026-12-05T17:27:24.904346+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -959,7 +942,7 @@
    "base": 80,
    "pub": "2026-12-04T23:30:05+00:00",
    "first_seen": "2026-12-05T00:39:00.908836+00:00",
-   "last_seen": "2026-12-05T17:27:24.904346+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -976,7 +959,7 @@
    "base": 80,
    "pub": "2026-12-04T20:54:08+00:00",
    "first_seen": "2026-12-05T00:39:00.908836+00:00",
-   "last_seen": "2026-12-05T17:27:24.904346+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1061,7 +1044,7 @@
    "base": 185,
    "pub": "2026-12-05T03:27:19+00:00",
    "first_seen": "2026-12-05T08:22:59.178534+00:00",
-   "last_seen": "2026-12-05T08:22:59.178534+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
    "team": null,
    "trust": 2,
    "gate": 120,
@@ -1072,13 +1055,14 @@
    "title": "Armed fighters take foreign hostages at Pakistan\u2019s Barrick copper-gold mine",
    "link": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
    "sources": [
-    "Al Jazeera"
+    "Al Jazeera",
+    "Google News Top Stories"
    ],
    "cat": "breaking",
    "base": 60,
    "pub": "2026-12-05T03:10:28+00:00",
    "first_seen": "2026-12-05T08:22:59.178534+00:00",
-   "last_seen": "2026-12-05T08:22:59.178534+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
    "team": null,
    "trust": 2,
    "gate": 60,
@@ -1095,7 +1079,7 @@
    "base": 80,
    "pub": "2026-12-04T22:29:58+00:00",
    "first_seen": "2026-12-05T08:22:59.178534+00:00",
-   "last_seen": "2026-12-05T17:27:24.904346+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
    "team": "flyers",
    "trust": 2,
    "gate": 0,
@@ -1113,7 +1097,7 @@
    "base": 80,
    "pub": "2026-12-05T02:14:00+00:00",
    "first_seen": "2026-12-05T08:22:59.178534+00:00",
-   "last_seen": "2026-12-05T17:27:24.904346+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -1130,7 +1114,7 @@
    "base": 110,
    "pub": "2026-12-05T00:25:40+00:00",
    "first_seen": "2026-12-05T08:22:59.178534+00:00",
-   "last_seen": "2026-12-05T17:27:24.904346+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1147,7 +1131,7 @@
    "base": 80,
    "pub": "2026-12-05T03:21:33+00:00",
    "first_seen": "2026-12-05T08:22:59.178534+00:00",
-   "last_seen": "2026-12-05T17:27:24.904346+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1164,7 +1148,7 @@
    "base": 120,
    "pub": "2026-12-05T12:57:42+00:00",
    "first_seen": "2026-12-05T17:27:24.904346+00:00",
-   "last_seen": "2026-12-05T17:27:24.904346+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
    "team": null,
    "trust": 3,
    "gate": 120,
@@ -1183,7 +1167,7 @@
    "base": 125,
    "pub": "2026-12-05T10:43:08+00:00",
    "first_seen": "2026-12-05T17:27:24.904346+00:00",
-   "last_seen": "2026-12-05T17:27:24.904346+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
    "team": null,
    "trust": 3,
    "gate": 60,
@@ -1200,7 +1184,7 @@
    "base": 60,
    "pub": "2026-12-05T16:49:09+00:00",
    "first_seen": "2026-12-05T17:27:24.904346+00:00",
-   "last_seen": "2026-12-05T17:27:24.904346+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
    "team": null,
    "trust": 3,
    "gate": 60,
@@ -1279,13 +1263,14 @@
    "title": "Nidal Hasan execution: Supreme Court won\u2019t halt firing squad execution of man who killed 13 people at Fort Hood",
    "link": "https://6abc.com/story/nidal-hasan-execution-supreme-court-wont-halt-firing-squad-man-killed-13-people-fort-hood/20118594/",
    "sources": [
-    "6abc Action News"
+    "6abc Action News",
+    "Google News Breaking"
    ],
    "cat": "breaking",
    "base": 75,
    "pub": "2026-12-05T01:40:48+00:00",
    "first_seen": "2026-12-05T17:27:24.904346+00:00",
-   "last_seen": "2026-12-05T17:27:24.904346+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
    "team": null,
    "trust": 3,
    "gate": 60,
@@ -1302,7 +1287,7 @@
    "base": 80,
    "pub": "2026-12-05T13:46:00+00:00",
    "first_seen": "2026-12-05T17:27:24.904346+00:00",
-   "last_seen": "2026-12-05T17:27:24.904346+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -1319,7 +1304,7 @@
    "base": 80,
    "pub": "2026-12-05T11:30:00+00:00",
    "first_seen": "2026-12-05T17:27:24.904346+00:00",
-   "last_seen": "2026-12-05T17:27:24.904346+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
    "team": "phillies",
    "trust": 2,
    "gate": 0,
@@ -1355,7 +1340,7 @@
    "base": 80,
    "pub": "2026-12-05T16:34:19+00:00",
    "first_seen": "2026-12-05T17:27:24.904346+00:00",
-   "last_seen": "2026-12-05T17:27:24.904346+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1389,7 +1374,7 @@
    "base": 80,
    "pub": "2026-12-05T16:49:41+00:00",
    "first_seen": "2026-12-05T17:27:24.904346+00:00",
-   "last_seen": "2026-12-05T17:27:24.904346+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1406,7 +1391,7 @@
    "base": 80,
    "pub": "2026-12-05T13:11:14+00:00",
    "first_seen": "2026-12-05T17:27:24.904346+00:00",
-   "last_seen": "2026-12-05T17:27:24.904346+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1440,7 +1425,145 @@
    "base": 80,
    "pub": "2026-12-05T15:35:09+00:00",
    "first_seen": "2026-12-05T17:27:24.904346+00:00",
-   "last_seen": "2026-12-05T17:27:24.904346+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796513179_5": {
+   "title": "Yellowstone\u2019s geysers could hold clues to the next explosion \u2014 and scientists are listening",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbEdWZDZKM0tPRUhDZGNGT2EyQVMtLXlQVGdVRVlkU1RkRS1Eal9jcWgxckpBN1hVQkllREJBWnpVSWVUZE1NNXdiQjBXZDVEMHRqNFNHMHhjR1V2RWVOcXAwNHMySy0tSl9NZHdHMUYzbFJnUjRaWTlOSmtTXzFRdnBCUV9SbXhJY1JQS29YSDlhVXkxMHFwSTU2SzVqZTFqQWJ2TTVB0gGrAUFVX3lxTFByU1BEeGFsX1RIVkVyNDFPcVRCeGpUSjZRZmJ4UVhWSUdHbUJEbEVCOXdvRXI3NDhRSW9QWTBfRzktbi1XVHo5MzNnNkxWSGNmS28xNXladXpsYjZicklicVdleHZteWVYSFRyUVNsNFFLNlpENEdPR1RqUzQ0TUJhbUtMZWp2NUdWSHg0U0RGcGdUQU5GbENiYkxSUFN3T1A0ci1zOG41RldqUQ?oc=5",
+   "sources": [
+    "Google News Top Stories"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2026-12-05T00:21:00+00:00",
+   "first_seen": "2026-12-05T23:26:19.315195+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796513179_7": {
+   "title": "POV: At the Supreme Court, a small town\u2019s name transports a reporter back 4 decades",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVjk4LTdCZGxSb2RjVUhSdDZodHEwOVVFRzZzZEh6WkptUzNZYnVNektEYUJXUlMwNDNuNV95R29XQk93RGhtcnNkU25qRjljT1lYT0FhQm5kam1GeFBCTWJlQ0FfbHJSTmpiNm1rZ3pOY0lmQUxZS1R5cnZsQUJqTXIyZzNfMDMwbkJUWFQ0eDhkUW9Ha0p6Q0dEVE15UkdhN0tqQko5aUIzbE9yTlhVZmJWcnBqdw?oc=5",
+   "sources": [
+    "Google News Breaking"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2026-12-05T15:32:59+00:00",
+   "first_seen": "2026-12-05T23:26:19.315195+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796513179_9": {
+   "title": "Pakistan says 7 gunmen, 8 hostages are dead in mining camp attack",
+   "link": "https://www.cbsnews.com/news/pakistan-balochistan-mine-attack-hostages/",
+   "sources": [
+    "CBS News"
+   ],
+   "cat": "breaking",
+   "base": 125,
+   "pub": "2026-12-05T18:11:25+00:00",
+   "first_seen": "2026-12-05T23:26:19.315195+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 60,
+   "cas": 8,
+   "changelog": false
+  },
+  "s1796513179_11": {
+   "title": "Former Philadelphia Phillies Star Signs New Deal With Giants Amid Offseason",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUGU5WVZxdjJCUkJLYWtlY2ExZXVNSC1hQzR2VXJ1YUp6NnJMc0dZV1BzZXViM0FCNTgtNHhsMkRQR2F2SzFLNTRwaE9WNzFPcng5OEFMaFJUV1dqaTFFaUxHQVlHc2tpZDNWRDNrNDNKMFFpcXM1X3k0eVA4WUlyU1ZSdm8yYjVsYWdyRU9wYjB2V1lsbWNv?oc=5",
+   "sources": [
+    "Google News Philadelphia",
+    "Google News Philly Sports"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-12-05T22:53:16+00:00",
+   "first_seen": "2026-12-05T23:26:19.315195+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
+   "team": "phillies",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796513179_13": {
+   "title": "Ex-Philadelphia Phillies Slugger Could Retire With $133 Million In Career Earnings",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMWlyWmVENEdSQWd1MEtYV0puWkZfNUVlOUN3bVJxcHhwaVF0N0laOWxtQkduYTdLdDNKemtpS1IzOC1aUXliYnJJM1BtNDNPaFRIZm5keUFSRlZ5VVBrZ1h0ejA5Z3VPTXlZc2hrdGszUWtGSnRaeHR4TWNkSGQyRGl1R2w1dlpFX0wyMjJMazN0Nk1xMVhPcWZBdkQ?oc=5",
+   "sources": [
+    "Google News Philadelphia"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-12-05T22:43:09+00:00",
+   "first_seen": "2026-12-05T23:26:19.315195+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
+   "team": "phillies",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796513179_23": {
+   "title": "Flyers place Vladar on injured reserve before matchup with Wild",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWDJUd2g5a2Q0STRHb0x0UlFpbDBYVTg3ZjRTRVhjR2ZJbVB4REt4TFFGbnhhb1pTc1JseVZxOGRnemxpemtDMVJqN0lLSEZ5WVRwb1R6VDlSajY0M3lfU3czbUhCdTg1T1NMZ1VGeTNTSW10U2FFdmpQdThtRTRLSENuZTA0Y3lpbkpad0FsZU0xUQ?oc=5",
+   "sources": [
+    "Google News Philly Sports"
+   ],
+   "cat": "sports",
+   "base": 110,
+   "pub": "2026-12-05T17:56:02+00:00",
+   "first_seen": "2026-12-05T23:26:19.315195+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
+   "team": "flyers",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796513179_26": {
+   "title": "Tesla, Zoox, Waymo get clear path for robotaxi airport pickups in California after CPUC vote",
+   "link": "https://www.teslarati.com/tesla-zoox-waymo-get-clear-path-for-robotaxi-airport-pickups-in-california-after-cpuc-vote/",
+   "sources": [
+    "Google News Tesla",
+    "Teslarati"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-12-05T20:09:08+00:00",
+   "first_seen": "2026-12-05T23:26:19.315195+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
+   "team": null,
+   "trust": 3,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796513179_36": {
+   "title": "Tesla robotaxis now available in Round Rock, Cedar Park and Leander - Austin American-Statesman",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUmhVcC1LSWVVeERCQVhyUHhaZFZtT3JLN29JLWttM1ZfOEhVeW91UU9fWkhUZFA4dFhVX21VclFiVWYtd1BMNWpNcDhjVmhiMlBvM01NQy1FaXpCZkpDQm9VUExBNXhTTGVub085YXctM0xkU1BKOVVwVHBvYTA2Qnl1UzV1UE9NUnVmaUlKRUFURUJKOG9Bd0FXczJtNWF3V3c?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-12-05T21:57:16+00:00",
+   "first_seen": "2026-12-05T23:26:19.315195+00:00",
+   "last_seen": "2026-12-05T23:26:19.315195+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1458,8 +1581,8 @@
    "modified": ""
   },
   "https://www.pbs.org/newshour/feeds/rss/headlines": {
-   "etag": "W/\"b5801f3053cd410ef35ea9ff6ba75e82\"",
-   "modified": "Sat, 05 Dec 2026 17:20:23 GMT"
+   "etag": "W/\"6fe26df712f64b4211094141e574274f\"",
+   "modified": "Sat, 05 Dec 2026 23:21:29 GMT"
   },
   "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1471,15 +1594,15 @@
   },
   "https://www.cbsnews.com/latest/rss/main": {
    "etag": "",
-   "modified": "Sat, 05 Dec 2026 17:23:49 GMT"
+   "modified": "Sat, 05 Dec 2026 23:24:11 GMT"
   },
   "https://abcnews.go.com/abcnews/topstories": {
    "etag": "",
    "modified": ""
   },
   "https://www.aljazeera.com/xml/rss/all.xml": {
-   "etag": "W/\"2208bb0fcc566a874ecd2876f4b5bdad\"",
-   "modified": "Sat, 05 Dec 2026 17:11:51 GMT"
+   "etag": "W/\"3858254154f11bf80e4e8839521c8405\"",
+   "modified": "Sat, 05 Dec 2026 23:00:23 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1487,51 +1610,51 @@
   },
   "https://6abc.com/feed/": {
    "etag": "",
-   "modified": "Sat, 05 Dec 2026 17:27:41 GMT"
+   "modified": "Sat, 05 Dec 2026 23:27:17 GMT"
   },
   "https://whyy.org/feed/": {
-   "etag": "\"49f30a5171aa2791e704c489f8870133\"",
-   "modified": "Sat, 05 Dec 2026 15:10:28 GMT"
+   "etag": "\"37fff23ccae765a7cd3c269573390d95\"",
+   "modified": "Sat, 05 Dec 2026 21:41:49 GMT"
   },
   "https://www.phillyvoice.com/feed/": {
    "etag": "",
-   "modified": "Sat, 05 Dec 2026 16:25:09 GMT"
+   "modified": "Sat, 05 Dec 2026 19:10:13 GMT"
   },
   "https://www.bleedinggreennation.com/rss/index.xml": {
-   "etag": "W/\"8ac8e827a1421571d4a38c16c957b368\"",
+   "etag": "W/\"1afa60497016dda3b2ba658237e738b6\"",
    "modified": ""
   },
   "https://www.broadstreethockey.com/rss/index.xml": {
-   "etag": "\"03a89e94b5e6263b099f78718561ed28\"",
-   "modified": "Sat, 05 Dec 2026 14:49:56 GMT"
+   "etag": "\"3343a929f644f02590daf6aa1371da40\"",
+   "modified": "Sat, 05 Dec 2026 22:42:09 GMT"
   },
   "https://www.thegoodphight.com/rss/index.xml": {
-   "etag": "W/\"6fe1eb7c629e797f7d0edce6c9b6d03a\"",
+   "etag": "W/\"3b5dea43d79a9c3421ad0a8b2e37b15e\"",
    "modified": ""
   },
   "https://www.libertyballers.com/rss/index.xml": {
-   "etag": "W/\"042e5328b1cae6f6a8bc6d80a89fa962\"",
+   "etag": "W/\"9c826c0a887a0a52f042c54b3f5ce5fd\"",
    "modified": ""
   },
   "https://www.crossingbroad.com/feed/": {
-   "etag": "\"f36e000f70fba0ab39e12233a380bd86\"",
-   "modified": "Sat, 05 Dec 2026 16:03:05 GMT"
+   "etag": "\"c01cfe97096055a4208be69b8cc97e76\"",
+   "modified": "Sat, 05 Dec 2026 22:47:17 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia%20Eagles%20OR%20Flyers%20OR%20Phillies%20OR%2076ers&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
    "modified": ""
   },
   "https://www.teslarati.com/feed/": {
-   "etag": "\"f70526bdd9fc0e197a7ad72e6d927072\"",
-   "modified": "Sat, 05 Dec 2026 16:34:19 GMT"
+   "etag": "\"95caf4ae0ee1e326ac5e21e569eaa565\"",
+   "modified": "Sat, 05 Dec 2026 20:12:25 GMT"
   },
   "https://www.notateslaapp.com/rss": {
    "etag": "",
    "modified": "Sat, 05 Dec 2026 16:24:29 GMT"
   },
   "https://electrek.co/feed/": {
-   "etag": "W/\"ce733d9c1fdcddc2f494cd1abd54f4b6\"",
-   "modified": "Sat, 05 Dec 2026 15:14:39 GMT"
+   "etag": "W/\"bf830eb35ebc106db12b15ab1bd3f155\"",
+   "modified": "Sat, 05 Dec 2026 22:16:17 GMT"
   },
   "https://insideevs.com/feed/": {
    "etag": "",
@@ -1542,8 +1665,8 @@
    "modified": ""
   },
   "https://techcrunch.com/category/artificial-intelligence/feed/": {
-   "etag": "W/\"8499f0e4b8b1feb8bca3f5839723f5f3\"",
-   "modified": "Sat, 05 Dec 2026 17:00:48 GMT"
+   "etag": "W/\"1312e472493b5fa04a6480b11217bce8\"",
+   "modified": "Sat, 05 Dec 2026 23:10:24 GMT"
   },
   "https://news.google.com/rss/search?q=artificial%20intelligence%20OR%20ChatGPT%20OR%20Claude&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
