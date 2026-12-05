@@ -1,59 +1,5 @@
 {
  "stories": {
-  "s1796225973_11": {
-   "title": "Officer, 2 children killed in Ocean County shooting; suspect shot dead by police, source says",
-   "link": "https://6abc.com/post/officer-shot-killed-barnegat-township-ocean-county-suspect-custody-police/20109809/",
-   "sources": [
-    "6abc Action News",
-    "Google News Philadelphia"
-   ],
-   "cat": "local",
-   "base": 35,
-   "pub": "2026-12-02T15:26:00+00:00",
-   "first_seen": "2026-12-02T15:39:33.021991+00:00",
-   "last_seen": "2026-12-04T09:15:38.079542+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 2,
-   "changelog": false
-  },
-  "s1796225973_19": {
-   "title": "Should the Sixers try to trade for Anthony Davis?",
-   "link": "https://www.libertyballers.com/76ers-analysis/103115/joel-embiid-anthony-davis-trade-rumor-lebron-james-tyrese-maxey-sixers-wizards-lakers",
-   "sources": [
-    "Liberty Ballers"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-02T14:33:50+00:00",
-   "first_seen": "2026-12-02T15:39:33.021991+00:00",
-   "last_seen": "2026-12-03T17:28:42.821676+00:00",
-   "team": "sixers",
-   "trust": 3,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1796225973_25": {
-   "title": "Tesla FSD\u2019s Reality View will get a \u2018point and go\u2019 feature soon",
-   "link": "https://www.teslarati.com/tesla-fsd-reality-view-point-and-go-feature-soon/",
-   "sources": [
-    "Google News Tesla",
-    "Not a Tesla App",
-    "Teslarati"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-12-01T19:33:53+00:00",
-   "first_seen": "2026-12-02T15:39:33.021991+00:00",
-   "last_seen": "2026-12-04T09:15:38.079542+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1796225973_27": {
    "title": "Tesla's Next FSD V15 Update Could Arrive This Weekend, Says Musk",
    "link": "https://www.notateslaapp.com/news/5117/teslas-next-fsd-v15-update-could-arrive-this-weekend-says-musk",
@@ -64,7 +10,7 @@
    "base": 110,
    "pub": "2026-12-02T04:34:00+00:00",
    "first_seen": "2026-12-02T15:39:33.021991+00:00",
-   "last_seen": "2026-12-05T00:39:00.908836+00:00",
+   "last_seen": "2026-12-05T08:22:59.178534+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -177,6 +123,7 @@
    "title": "Fort Hood shooter Nidal Hasan files emergency appeal with Supreme Court, asking for stay of execution - ABC News",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWlZOdmNST25laEZnVVlURDc4bVBmNXVOZ3IwRG9RLXFjN1prRjF5TDhNUjQyUmt0dkFwNFdZZXpsR2VwZ3o3anhqalJ0WFJwTVBMcmd0OG5tdTJJZDBjT0pJOUhEb0pqZ1JYeUM4am1USl81Q1ZxSHlXQ2xOQ0RrUFgtQTMxNmZYTTZCZm9CLU11Uzl40gGaAUFVX3lxTE8wYllyUl9zQW9vZEJEUEdId29lYmN1WGZvb1dWNHVxWUdELUZuVU1xYjc1ZzhOWUpUY3BfX0VNcjZCaE1kaTZJUTI1NzNkVUVJRGlHM0tVbmhrZmw0dXhRbGE1Z1JzVG80ZjE4VVd1SnNvVFJQOVJXeGFtYW5tRTZkUDVSNVR2Y2tOSmNIZmlyVXlLVUZnSjdrUnc?oc=5",
    "sources": [
+    "6abc Action News",
     "ABC News",
     "Al Jazeera",
     "BBC News",
@@ -190,7 +137,7 @@
    "base": 75,
    "pub": "2026-12-03T13:16:00+00:00",
    "first_seen": "2026-12-03T17:28:42.821676+00:00",
-   "last_seen": "2026-12-05T00:39:00.908836+00:00",
+   "last_seen": "2026-12-05T08:22:59.178534+00:00",
    "team": null,
    "trust": 2,
    "gate": 60,
@@ -223,23 +170,6 @@
    "cat": "breaking",
    "base": 60,
    "pub": "2026-12-03T12:12:00+00:00",
-   "first_seen": "2026-12-03T17:28:42.821676+00:00",
-   "last_seen": "2026-12-03T17:28:42.821676+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 60,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1796318922_3": {
-   "title": "Breaking news: The Supreme Court appeared skeptical that state and local bans on semiautomatic rifles such as AR-15s are constitutional.\n\nThis could set up a blockbuster ruling on some of the nation\u2019s most popular and controversial firearms.",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUXVXZWppczl0Vm1hT1JOSldiNzF0NXR5SGcxYm1vdk9lSlBqU2lYZ1RmNW52NG9EUDNpLUljZ0x4X3REbnR1N2Vwa2h1Rk9XMXFKMWdVTE1KWVA3dDZyUkZLYkxaYnc0TFR5NkkzbnZTcUxhWkhiMmc0ZF8ybm1pdWZSbW9QRW1iRUc0UFEyYWUtclhyRHgtWWx1M3YxbDZ5ZnhKT0ZTX2RiVk5xcUg0N3o3bERhbkFna0Y0VmJOdUhhYjdNRmZXelBhVUxjSUwxRUh0YjdGOEpYTDYt?oc=5",
-   "sources": [
-    "Google News Breaking"
-   ],
-   "cat": "breaking",
-   "base": 75,
-   "pub": "2026-12-03T07:37:04+00:00",
    "first_seen": "2026-12-03T17:28:42.821676+00:00",
    "last_seen": "2026-12-03T17:28:42.821676+00:00",
    "team": null,
@@ -327,7 +257,7 @@
    "base": 80,
    "pub": "2026-12-03T15:38:08+00:00",
    "first_seen": "2026-12-03T17:28:42.821676+00:00",
-   "last_seen": "2026-12-05T00:39:00.908836+00:00",
+   "last_seen": "2026-12-05T08:22:59.178534+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -414,7 +344,7 @@
    "base": 80,
    "pub": "2026-12-03T02:17:00+00:00",
    "first_seen": "2026-12-03T17:28:42.821676+00:00",
-   "last_seen": "2026-12-05T00:39:00.908836+00:00",
+   "last_seen": "2026-12-05T08:22:59.178534+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -433,7 +363,7 @@
    "base": 80,
    "pub": "2026-12-02T21:51:00+00:00",
    "first_seen": "2026-12-03T17:28:42.821676+00:00",
-   "last_seen": "2026-12-05T00:39:00.908836+00:00",
+   "last_seen": "2026-12-05T08:22:59.178534+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -450,7 +380,7 @@
    "base": 80,
    "pub": "2026-12-03T14:00:00+00:00",
    "first_seen": "2026-12-03T17:28:42.821676+00:00",
-   "last_seen": "2026-12-05T00:39:00.908836+00:00",
+   "last_seen": "2026-12-05T08:22:59.178534+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -468,7 +398,7 @@
    "base": 80,
    "pub": "2026-12-03T00:03:37+00:00",
    "first_seen": "2026-12-03T17:28:42.821676+00:00",
-   "last_seen": "2026-12-05T00:39:00.908836+00:00",
+   "last_seen": "2026-12-05T08:22:59.178534+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -605,7 +535,7 @@
    "base": 80,
    "pub": "2026-12-04T00:23:06+00:00",
    "first_seen": "2026-12-04T09:15:38.079542+00:00",
-   "last_seen": "2026-12-05T00:39:00.908836+00:00",
+   "last_seen": "2026-12-05T08:22:59.178534+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -622,7 +552,7 @@
    "base": 80,
    "pub": "2026-12-03T23:03:09+00:00",
    "first_seen": "2026-12-04T09:15:38.079542+00:00",
-   "last_seen": "2026-12-05T00:39:00.908836+00:00",
+   "last_seen": "2026-12-05T08:22:59.178534+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -674,7 +604,7 @@
    "base": 80,
    "pub": "2026-12-04T05:32:25+00:00",
    "first_seen": "2026-12-04T09:15:38.079542+00:00",
-   "last_seen": "2026-12-05T00:39:00.908836+00:00",
+   "last_seen": "2026-12-05T08:22:59.178534+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -709,7 +639,7 @@
    "base": 80,
    "pub": "2026-12-03T22:14:09+00:00",
    "first_seen": "2026-12-04T09:15:38.079542+00:00",
-   "last_seen": "2026-12-05T00:39:00.908836+00:00",
+   "last_seen": "2026-12-05T08:22:59.178534+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -845,7 +775,7 @@
    "base": 80,
    "pub": "2026-12-04T16:15:09+00:00",
    "first_seen": "2026-12-04T17:59:27.927831+00:00",
-   "last_seen": "2026-12-05T00:39:00.908836+00:00",
+   "last_seen": "2026-12-05T08:22:59.178534+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -864,7 +794,7 @@
    "base": 80,
    "pub": "2026-12-04T17:38:31+00:00",
    "first_seen": "2026-12-04T17:59:27.927831+00:00",
-   "last_seen": "2026-12-05T00:39:00.908836+00:00",
+   "last_seen": "2026-12-05T08:22:59.178534+00:00",
    "team": "eagles",
    "trust": 3,
    "gate": 0,
@@ -949,7 +879,7 @@
    "base": 80,
    "pub": "2026-12-03T03:11:00+00:00",
    "first_seen": "2026-12-04T17:59:27.927831+00:00",
-   "last_seen": "2026-12-05T00:39:00.908836+00:00",
+   "last_seen": "2026-12-05T08:22:59.178534+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1017,7 +947,7 @@
    "base": 80,
    "pub": "2026-12-04T13:39:42+00:00",
    "first_seen": "2026-12-04T17:59:27.927831+00:00",
-   "last_seen": "2026-12-05T00:39:00.908836+00:00",
+   "last_seen": "2026-12-05T08:22:59.178534+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1085,7 +1015,7 @@
    "base": 110,
    "pub": "2026-12-04T12:10:12+00:00",
    "first_seen": "2026-12-04T17:59:27.927831+00:00",
-   "last_seen": "2026-12-05T00:39:00.908836+00:00",
+   "last_seen": "2026-12-05T08:22:59.178534+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1102,7 +1032,7 @@
    "base": 60,
    "pub": "2026-12-04T21:11:49+00:00",
    "first_seen": "2026-12-05T00:39:00.908836+00:00",
-   "last_seen": "2026-12-05T00:39:00.908836+00:00",
+   "last_seen": "2026-12-05T08:22:59.178534+00:00",
    "team": null,
    "trust": 3,
    "gate": 60,
@@ -1119,7 +1049,7 @@
    "base": 60,
    "pub": "2026-12-04T18:52:56+00:00",
    "first_seen": "2026-12-05T00:39:00.908836+00:00",
-   "last_seen": "2026-12-05T00:39:00.908836+00:00",
+   "last_seen": "2026-12-05T08:22:59.178534+00:00",
    "team": null,
    "trust": 3,
    "gate": 60,
@@ -1170,7 +1100,7 @@
    "base": 135,
    "pub": "2026-12-04T12:20:29+00:00",
    "first_seen": "2026-12-05T00:39:00.908836+00:00",
-   "last_seen": "2026-12-05T00:39:00.908836+00:00",
+   "last_seen": "2026-12-05T08:22:59.178534+00:00",
    "team": null,
    "trust": 2,
    "gate": 120,
@@ -1187,7 +1117,7 @@
    "base": 95,
    "pub": "2026-12-04T23:02:12+00:00",
    "first_seen": "2026-12-05T00:39:00.908836+00:00",
-   "last_seen": "2026-12-05T00:39:00.908836+00:00",
+   "last_seen": "2026-12-05T08:22:59.178534+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1222,7 +1152,7 @@
    "base": 80,
    "pub": "2026-12-04T20:07:52+00:00",
    "first_seen": "2026-12-05T00:39:00.908836+00:00",
-   "last_seen": "2026-12-05T00:39:00.908836+00:00",
+   "last_seen": "2026-12-05T08:22:59.178534+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1240,7 +1170,7 @@
    "base": 80,
    "pub": "2026-12-04T20:56:00+00:00",
    "first_seen": "2026-12-05T00:39:00.908836+00:00",
-   "last_seen": "2026-12-05T00:39:00.908836+00:00",
+   "last_seen": "2026-12-05T08:22:59.178534+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1257,7 +1187,7 @@
    "base": 80,
    "pub": "2026-12-04T23:30:05+00:00",
    "first_seen": "2026-12-05T00:39:00.908836+00:00",
-   "last_seen": "2026-12-05T00:39:00.908836+00:00",
+   "last_seen": "2026-12-05T08:22:59.178534+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1274,7 +1204,7 @@
    "base": 80,
    "pub": "2026-12-04T20:54:08+00:00",
    "first_seen": "2026-12-05T00:39:00.908836+00:00",
-   "last_seen": "2026-12-05T00:39:00.908836+00:00",
+   "last_seen": "2026-12-05T08:22:59.178534+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1291,7 +1221,7 @@
    "base": 80,
    "pub": "2026-12-04T12:42:00+00:00",
    "first_seen": "2026-12-05T00:39:00.908836+00:00",
-   "last_seen": "2026-12-05T00:39:00.908836+00:00",
+   "last_seen": "2026-12-05T08:22:59.178534+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1325,7 +1255,126 @@
    "base": 80,
    "pub": "2026-12-04T21:30:08+00:00",
    "first_seen": "2026-12-05T00:39:00.908836+00:00",
-   "last_seen": "2026-12-05T00:39:00.908836+00:00",
+   "last_seen": "2026-12-05T08:22:59.178534+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796458979_0": {
+   "title": "Five killed and hostages seized in militant attack on Pakistan mining project",
+   "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    "BBC News"
+   ],
+   "cat": "breaking",
+   "base": 75,
+   "pub": "2026-12-05T08:10:36+00:00",
+   "first_seen": "2026-12-05T08:22:59.178534+00:00",
+   "last_seen": "2026-12-05T08:22:59.178534+00:00",
+   "team": null,
+   "trust": 3,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796458979_6": {
+   "title": "Russia: At least 5 killed in nuclear research center blast. What really happened?",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMDk5S19QVjlZTzZuX3JreGVjajdKclc3UDZVb0pPLWt1LWF6UnVkR2E3MzJqTjNhWjdELWVSdjBxRFkxbHhodFVwVHZSbFFVQU82R3UwYlJELWNNYWwweC13WmVfYVd2M0x2LXFpVzlnMFlIdGtJRV9obHN2Z2thbkM0MEp0Wlpid29GaUYySjJBUGQza2xZUVpsdUVXUdIBngFBVV95cUxNQ0dMWUtlek9qZUl6cU0xSTQ2N2tBQ0MzeGRyWnEzcTdXSXlQcjFZSm5TWldxV3hEQmoxYVpqa2ljb1dVNTZEMDhWUTBiQ2IyWXNQRzUtbnpJR0RTSTEwSkpUWmNCYXByb0VuTENmSnBXMXIwMmtIMGlCcDdLdUp2NWdlbjZCTWFxdEZEbUw2czlIZGY2LW9tTGhSU2NOUQ?oc=5",
+   "sources": [
+    "Google News Top Stories"
+   ],
+   "cat": "breaking",
+   "base": 185,
+   "pub": "2026-12-05T03:27:19+00:00",
+   "first_seen": "2026-12-05T08:22:59.178534+00:00",
+   "last_seen": "2026-12-05T08:22:59.178534+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 120,
+   "cas": 5,
+   "changelog": false
+  },
+  "s1796458979_9": {
+   "title": "Armed fighters take foreign hostages at Pakistan\u2019s Barrick copper-gold mine",
+   "link": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2026-12-05T03:10:28+00:00",
+   "first_seen": "2026-12-05T08:22:59.178534+00:00",
+   "last_seen": "2026-12-05T08:22:59.178534+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796458979_19": {
+   "title": "Matvei Michkov Trade Request Update Emerges Amid Flyers Drama",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVHE3WlF6dUdoYWZHV3B3THJndzRsUXhCbmZsQW1xN2pFZ1FuRDBjRWVJbk1qN0NQeUhFYW10UWJELUpvYkVMcmhlNWJ5aXVhZEwyeXlqZ09yTFNYaVplYmgwTDJlRGc2aFJINFk3YnNEZ1ZSaUxfRmFXVGlIVU9yWUppeU1uVEhxdXQtWlNxT0N3amc?oc=5",
+   "sources": [
+    "Google News Philly Sports"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-12-04T22:29:58+00:00",
+   "first_seen": "2026-12-05T08:22:59.178534+00:00",
+   "last_seen": "2026-12-05T08:22:59.178534+00:00",
+   "team": "flyers",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796458979_20": {
+   "title": "Philadelphia 76ers main trade target revealed by NBA Insider",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdENIc3F5NEp0cEZDUG11bXVORFZ5ZEVySjhlRkYxWm9jNHFhV1RXNDd2TkV5Q2p0SHJ1X202Vy1NeUZYay1kWjBmZ0hUYlhTTVdfM2xoMHRHcUNzUnNfOUZrN0FvVWx6dDI4TjBCVDFqcWJCRXllRjZFMUJiaHBybm5vbzAtSzFqdFZuSjM2T292dGYyTWFvcXlrZFJyQVVkZUE?oc=5",
+   "sources": [
+    "Google News Philly Sports"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-12-05T02:14:00+00:00",
+   "first_seen": "2026-12-05T08:22:59.178534+00:00",
+   "last_seen": "2026-12-05T08:22:59.178534+00:00",
+   "team": "sixers",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796458979_34": {
+   "title": "Tesla upgrades Supercharger site to 415 kW at winery that has offered EV charging for 20 years",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeXZqRlN0dzhGcHB3RkFLc3NlU0VMVHYwWnZOdElLVHpsRk5oTklvWUtHRkIwejgwWUtCNjV5RnFSWmRaeWdsZnZlMS0tWVpzNkh3TGU2MXZrbjFwZUNFbWVtaDU3ejl3SnpRZW54U0I3NnBEdTFxVW5DZWYtNWxWaGxVdjFOdURYWkRuNTdyTUgyRFNqdDRjdW9famJRV0dHUHEyc3ZybmQtVFVRbk5McG9fNzhFTFdkMkpvUUs5X3VYZEQwbkE?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 110,
+   "pub": "2026-12-05T00:25:40+00:00",
+   "first_seen": "2026-12-05T08:22:59.178534+00:00",
+   "last_seen": "2026-12-05T08:22:59.178534+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796458979_35": {
+   "title": "Tesla's Robotaxi expansion in WilCo positively impacts blind teen in Round Rock",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYS1tRUxpU2stSE9CaWNZOVlXMFk3clBrTlVuR0RsUE5QWDRUWjJSMmFzSUxNSnlpeTNQWDh6cHhHSDZ3cDFic0VSMlF6Mzhxb3VlYzNSNVhjbU8tMkRzclpGZi1WN3RlTng1UXlpZGJWSzhGS2JQU0FZTFhCZ0V5TkFQOGdrdGszdVdGNnEtclNpbGxsXzlIT2swNGdDOVFtazlaV3dsRQ?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-12-05T03:21:33+00:00",
+   "first_seen": "2026-12-05T08:22:59.178534+00:00",
+   "last_seen": "2026-12-05T08:22:59.178534+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1343,8 +1392,8 @@
    "modified": ""
   },
   "https://www.pbs.org/newshour/feeds/rss/headlines": {
-   "etag": "W/\"89e30498820a1d111cb8d0863a876c79\"",
-   "modified": "Sat, 05 Dec 2026 00:32:04 GMT"
+   "etag": "W/\"6f4c4b869dd62a7dc04fc6845f9f73c9\"",
+   "modified": "Sat, 05 Dec 2026 08:18:38 GMT"
   },
   "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1356,15 +1405,15 @@
   },
   "https://www.cbsnews.com/latest/rss/main": {
    "etag": "",
-   "modified": "Sat, 05 Dec 2026 00:38:19 GMT"
+   "modified": "Sat, 05 Dec 2026 08:19:21 GMT"
   },
   "https://abcnews.go.com/abcnews/topstories": {
    "etag": "",
    "modified": ""
   },
   "https://www.aljazeera.com/xml/rss/all.xml": {
-   "etag": "W/\"775e402b921c5ffc86b5fd34c20e21df\"",
-   "modified": "Sat, 05 Dec 2026 00:22:44 GMT"
+   "etag": "W/\"18134a86837d8f8d43ce15cb2a51dcbc\"",
+   "modified": "Sat, 05 Dec 2026 07:57:19 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1372,30 +1421,30 @@
   },
   "https://6abc.com/feed/": {
    "etag": "",
-   "modified": "Sat, 05 Dec 2026 00:39:04 GMT"
+   "modified": "Sat, 05 Dec 2026 08:23:35 GMT"
   },
   "https://whyy.org/feed/": {
-   "etag": "\"4c014276e0c769d742e13fca93d97f47\"",
-   "modified": "Sat, 05 Dec 2026 00:31:03 GMT"
+   "etag": "\"1e984d1cde8f6b9b8c84ee9e1e6156c4\"",
+   "modified": "Sat, 05 Dec 2026 00:39:26 GMT"
   },
   "https://www.phillyvoice.com/feed/": {
    "etag": "",
-   "modified": "Fri, 04 Dec 2026 23:59:08 GMT"
+   "modified": "Sat, 05 Dec 2026 02:54:49 GMT"
   },
   "https://www.bleedinggreennation.com/rss/index.xml": {
    "etag": "W/\"8ac8e827a1421571d4a38c16c957b368\"",
    "modified": ""
   },
   "https://www.broadstreethockey.com/rss/index.xml": {
-   "etag": "\"fe87a368f566385842125d7cf03967e5\"",
-   "modified": "Fri, 04 Dec 2026 18:02:14 GMT"
+   "etag": "\"54ae8f42c89327e81b2f8d0d4ea3b517\"",
+   "modified": "Sat, 05 Dec 2026 03:48:25 GMT"
   },
   "https://www.thegoodphight.com/rss/index.xml": {
-   "etag": "W/\"b7fd591a9185f6e56865a1c8d78c3cc3\"",
+   "etag": "W/\"32f99be13d96dbc9a0113c41354c61e8\"",
    "modified": ""
   },
   "https://www.libertyballers.com/rss/index.xml": {
-   "etag": "W/\"21fa9dbbc1514afb9fb88f48d2ab8b91\"",
+   "etag": "W/\"042e5328b1cae6f6a8bc6d80a89fa962\"",
    "modified": ""
   },
   "https://www.crossingbroad.com/feed/": {
@@ -1412,7 +1461,7 @@
   },
   "https://www.notateslaapp.com/rss": {
    "etag": "",
-   "modified": "Fri, 04 Dec 2026 23:36:10 GMT"
+   "modified": "Fri, 04 Dec 2026 23:36:23 GMT"
   },
   "https://electrek.co/feed/": {
    "etag": "W/\"aeacb3796e7d1e73ac0fafb667804a12\"",
@@ -1427,8 +1476,8 @@
    "modified": ""
   },
   "https://techcrunch.com/category/artificial-intelligence/feed/": {
-   "etag": "W/\"8fa78a657ab801c6dc276e3475f19618\"",
-   "modified": "Sat, 05 Dec 2026 00:14:57 GMT"
+   "etag": "W/\"a8ff8b06ccc4bb71b36aa5b402eb8d48\"",
+   "modified": "Sat, 05 Dec 2026 06:51:14 GMT"
   },
   "https://news.google.com/rss/search?q=artificial%20intelligence%20OR%20ChatGPT%20OR%20Claude&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
