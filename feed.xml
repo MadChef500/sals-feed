@@ -4,8 +4,32 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 17:59:27 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:39:00 +0000</lastBuildDate>
     <ttl>20</ttl>
+    <item>
+      <title>⚡ Tesla FSD V14 Finally Starts Rolling Out in China</title>
+      <link>https://www.notateslaapp.com/news/5132/tesla-fsd-v14-finally-starts-rolling-out-in-china</link>
+      <guid isPermaLink="true">https://www.notateslaapp.com/news/5132/tesla-fsd-v14-finally-starts-rolling-out-in-china</guid>
+      <pubDate>Fri, 04 Dec 2026 20:56:00 +0000</pubDate>
+      <category>tesla</category>
+      <description>Google News Tesla, Not a Tesla App - Dec 04, 03:56 PM ET</description>
+    </item>
+    <item>
+      <title>🦅 NFL, NFLPA announce investigation into Eagles’ handling of Jalen Hurts’ blood clot diagnosis</title>
+      <link>https://www.bleedinggreennation.com/news/192476/nfl-nflpa-announce-investigation-into-eagles-handling-of-jalen-hurts-blood-clot-diagnosis</link>
+      <guid isPermaLink="true">https://www.bleedinggreennation.com/news/192476/nfl-nflpa-announce-investigation-into-eagles-handling-of-jalen-hurts-blood-clot-diagnosis</guid>
+      <pubDate>Fri, 04 Dec 2026 17:38:31 +0000</pubDate>
+      <category>sports</category>
+      <description>Bleeding Green Nation, Google News Philadelphia, Google News Philly Sports - Dec 04, 12:38 PM ET</description>
+    </item>
+    <item>
+      <title>🌍 Four children among 23 migrants found dead after boat sinks off Tunisia</title>
+      <link>https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss</link>
+      <guid isPermaLink="true">https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss</guid>
+      <pubDate>Fri, 04 Dec 2026 23:02:12 +0000</pubDate>
+      <category>breaking</category>
+      <description>Al Jazeera - Dec 04, 06:02 PM ET</description>
+    </item>
     <item>
       <title>🌍 Watch: What we know about deadly accident at nuclear research centre in Sarov</title>
       <link>https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&amp;at_campaign=rss</link>
@@ -23,12 +47,12 @@
       <description>BBC News - Dec 04, 04:00 AM ET</description>
     </item>
     <item>
-      <title>🦅 NFL, NFLPA announce investigation into Eagles’ handling of Jalen Hurts’ blood clot diagnosis</title>
-      <link>https://www.bleedinggreennation.com/news/192476/nfl-nflpa-announce-investigation-into-eagles-handling-of-jalen-hurts-blood-clot-diagnosis</link>
-      <guid isPermaLink="true">https://www.bleedinggreennation.com/news/192476/nfl-nflpa-announce-investigation-into-eagles-handling-of-jalen-hurts-blood-clot-diagnosis</guid>
-      <pubDate>Fri, 04 Dec 2026 17:38:31 +0000</pubDate>
-      <category>sports</category>
-      <description>Bleeding Green Nation, Google News Philly Sports - Dec 04, 12:38 PM ET</description>
+      <title>⚡ Tesla FSD HW3 owners got the Elon Musk answer they’ve waited for</title>
+      <link>https://www.teslarati.com/elon-musk-fsd-hw3-upgrade/</link>
+      <guid isPermaLink="true">https://www.teslarati.com/elon-musk-fsd-hw3-upgrade/</guid>
+      <pubDate>Fri, 04 Dec 2026 05:32:25 +0000</pubDate>
+      <category>tesla</category>
+      <description>Google News Tesla, Teslarati - Dec 04, 12:32 AM ET</description>
     </item>
     <item>
       <title>🏙️ Judge allows Kennedy Center closure, renovation to proceed</title>
@@ -37,14 +61,6 @@
       <pubDate>Fri, 04 Dec 2026 17:30:52 +0000</pubDate>
       <category>local</category>
       <description>6abc Action News - Dec 04, 12:30 PM ET</description>
-    </item>
-    <item>
-      <title>⚡ Tesla FSD HW3 owners got the Elon Musk answer they’ve waited for</title>
-      <link>https://www.teslarati.com/elon-musk-fsd-hw3-upgrade/</link>
-      <guid isPermaLink="true">https://www.teslarati.com/elon-musk-fsd-hw3-upgrade/</guid>
-      <pubDate>Fri, 04 Dec 2026 05:32:25 +0000</pubDate>
-      <category>tesla</category>
-      <description>Google News Tesla, Teslarati - Dec 04, 12:32 AM ET</description>
     </item>
   </channel>
 </rss>
