@@ -1,22 +1,5 @@
 {
  "stories": {
-  "s1796318922_7": {
-   "title": "Philadelphia Christmas tree lighting: road closures, parking restrictions and SEPTA detours",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT0hMRURjRkVVS1ZieVJqS1l6M3VmU1R2WTZRNE9uMmkxWVE4NkFqYy1ZV2JsZDlFVWJreGJhTGphM1lVclpkVnNPVVBfRThrVHV0OGFlc2NtcDY3dFZxMlVHT2ZFRGJlMUw0ZFBybVpLNVBFdGFTWVkwdGVfYkI4Z1pTeFZGQVZrN21sMVk1WXRvTW5RbnYxd2dMZ1Jac28?oc=5",
-   "sources": [
-    "Google News Philadelphia"
-   ],
-   "cat": "local",
-   "base": 80,
-   "pub": "2026-12-03T17:16:49+00:00",
-   "first_seen": "2026-12-03T17:28:42.821676+00:00",
-   "last_seen": "2026-12-04T09:15:38.079542+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1796318922_26": {
    "title": "Tesla Adds Supercharger Voting to the Tesla App",
    "link": "https://www.notateslaapp.com/news/5123/you-can-now-vote-for-superchargers-in-the-tesla-app",
@@ -34,25 +17,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1796318922_27": {
-   "title": "Tesla Expands Austin Robotaxi Service Area by More Than 50%",
-   "link": "https://www.notateslaapp.com/news/5120/tesla-expands-austin-robotaxi-service-area-by-more-than-50",
-   "sources": [
-    "Google News Tesla",
-    "Not a Tesla App",
-    "Teslarati"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-12-02T21:51:00+00:00",
-   "first_seen": "2026-12-03T17:28:42.821676+00:00",
-   "last_seen": "2026-12-06T04:15:06.075921+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1796318922_31": {
    "title": "Ford's Next-Generation Hands-Free System Aims To Take On Tesla FSD. It Starts With The Fathom",
    "link": "https://insideevs.com/news/817587/ford-fathom-next-generation-hands-free-blue-cruise/",
@@ -63,25 +27,7 @@
    "base": 80,
    "pub": "2026-12-03T14:00:00+00:00",
    "first_seen": "2026-12-03T17:28:42.821676+00:00",
-   "last_seen": "2026-12-06T04:15:06.075921+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1796318922_32": {
-   "title": "Tesla Robotaxis Have Surpassed 10 Million Autonomous Miles",
-   "link": "https://insideevs.com/news/817581/tesla-robotaxi-10-million-miles/",
-   "sources": [
-    "Google News Tesla",
-    "InsideEVs"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-12-03T00:03:37+00:00",
-   "first_seen": "2026-12-03T17:28:42.821676+00:00",
-   "last_seen": "2026-12-05T23:26:19.315195+00:00",
+   "last_seen": "2026-12-06T13:29:59.851643+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -100,126 +46,6 @@
    "first_seen": "2026-12-03T17:28:42.821676+00:00",
    "last_seen": "2026-12-03T17:28:42.821676+00:00",
    "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1796375738_0": {
-   "title": "Five killed in explosion at Russian nuclear centre, officials say",
-   "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    "BBC News"
-   ],
-   "cat": "breaking",
-   "base": 195,
-   "pub": "2026-12-04T09:00:43+00:00",
-   "first_seen": "2026-12-04T09:15:38.079542+00:00",
-   "last_seen": "2026-12-05T00:39:00.908836+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 120,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1796375738_3": {
-   "title": "Indonesian police report at least 62 people killed in Papua unrest",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbFRzNjlsRzZLNmN0enJyYmZKNUxXU1BaQTMxOFNzdXN5ZFJsdmc0TGg3Z1BWVERGUUVHUHVXWHZJZ2Jfb1lQZHFSa1hSWU1INVp2N2RJQlRITC1fNndxaW9YZHRmMGN2SzRZV0V0UVRHazRPUXQzRnZ1Z0w5OW5TQXdwQjJvdmxvTzB1MnIxV1ZjS2JJdndfUmtxNm4zbFRub2VMTnNqUzZiNmfSAbABQVVfeXFMT0k1eXRJM2NZaXhUdGJ1Yy1hZHF2LS1GZHpMdjRoWXJNX3hzT25mS19BNklzaWg0NWd2NkNwUVZibmF0c0VsbjdpbE9sblZkWmxmNzJKekdMSnYtWlFYYzB4N3hjcFU4WVVsam5iYW1EeFJNRlU2d0Rtb3hkX0NlUHVQRllXbFBZTllCd1lfQ0dWOGpDSDQyS2ZXUnMyRF8tUkZXeFAtcHFFbU9PR0I1QWw?oc=5",
-   "sources": [
-    "Al Jazeera",
-    "Google News Top Stories"
-   ],
-   "cat": "breaking",
-   "base": 95,
-   "pub": "2026-12-04T08:08:17+00:00",
-   "first_seen": "2026-12-04T09:15:38.079542+00:00",
-   "last_seen": "2026-12-04T09:15:38.079542+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 62,
-   "changelog": false
-  },
-  "s1796375738_8": {
-   "title": "NTSB to Hold Philadelphia News Conference on SEPTA Fire Investigation",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5keXFnUThPSF9zc2dNS0RjTHhzYU1LTUw1d0RmVVBnbjlKUXg0UHV6YlhoWWpyMVhhQi1GZFVHOFMyWUpUSkJ0R0tzb0tsWkFVYkRLYjZ1RzdBQnBoZTJJZTdiQXJJZUZUcURSQk50a18?oc=5",
-   "sources": [
-    "Google News Philadelphia"
-   ],
-   "cat": "local",
-   "base": 115,
-   "pub": "2026-12-03T19:46:41+00:00",
-   "first_seen": "2026-12-04T09:15:38.079542+00:00",
-   "last_seen": "2026-12-04T09:15:38.079542+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1796375738_9": {
-   "title": "Christmas Village vendors who were forced to shut down for the tree lighting say they feel 'disrespect'",
-   "link": "https://www.phillyvoice.com/christmas-village-vendors-philly-tree-lighting-shut-down-city-hall/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "sources": [
-    "PhillyVoice"
-   ],
-   "cat": "local",
-   "base": 80,
-   "pub": "2026-12-04T00:23:06+00:00",
-   "first_seen": "2026-12-04T09:15:38.079542+00:00",
-   "last_seen": "2026-12-06T04:15:06.075921+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1796375738_10": {
-   "title": "City creates dedicated fund for programs offering free and discounted SEPTA fares",
-   "link": "https://www.phillyvoice.com/septa-transit-access-fund-approved-city-council/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "sources": [
-    "PhillyVoice"
-   ],
-   "cat": "local",
-   "base": 80,
-   "pub": "2026-12-03T23:03:09+00:00",
-   "first_seen": "2026-12-04T09:15:38.079542+00:00",
-   "last_seen": "2026-12-05T17:27:24.904346+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1796375738_13": {
-   "title": "Howie Roseman Got Brutal Reminder of Eagles\u2019 2026 Free Agent Signings",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd2ZoSFlBb2pqWHgtX0k3TXk1R01jdWxjWnpwcXpwOHlfTDVtb0tmNkRvcVdVREtxeElyal9GbnhLZGRtd19oelVqa1Mwc1Znek1fNlIybUlEMl9QcXpIMjQtQ2M0WHREQkdvS1gtdl9kcWxTejhZY0pFWmhNN1h0N19aeTNMZTNacUdsd0U5SQ?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-03T18:56:09+00:00",
-   "first_seen": "2026-12-04T09:15:38.079542+00:00",
-   "last_seen": "2026-12-04T09:15:38.079542+00:00",
-   "team": "eagles",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1796375738_16": {
-   "title": "Flyers Engaged in Trade Talks With Metropolitan Rival After Vladimir Tarasenko Report",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbVFURXV3VEZKTmpmc0NjSFA2X00yeXJGT1VKTUZxeENiZzAwTXEwb1RlckZzVjFuNUt5aThIeTNzaTdZUFpaZ3dWXzY0Uk5wd09uVmJZVllIaUc3MXdlbVhGbDcwYnFaUElmeEZ4ZFJZNEx4aHE5SXpnTXlwdVRkb25tNy14aE5UZjZ6bzdfZE9lRTlKWlc4?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-03T16:50:00+00:00",
-   "first_seen": "2026-12-04T09:15:38.079542+00:00",
-   "last_seen": "2026-12-04T09:15:38.079542+00:00",
-   "team": "flyers",
    "trust": 2,
    "gate": 0,
    "cas": 0,
@@ -272,7 +98,7 @@
    "base": 80,
    "pub": "2026-12-03T22:14:09+00:00",
    "first_seen": "2026-12-04T09:15:38.079542+00:00",
-   "last_seen": "2026-12-05T23:26:19.315195+00:00",
+   "last_seen": "2026-12-06T13:29:59.851643+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -347,23 +173,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1796407167_2": {
-   "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qaG4zTkNRZ1FyY2NiSXFCZlJrdHZTZER5WlJmYVFpVXNMZ0Rpb3RKamVfaVYtSWRJMGxPTUNqTkJCVnc5Q001LXg3bjdhQ1V5bWJWMnpFZHJqNnAxNXVZdnc2RXRjUDh5VDRETDNub2hVLVRoYXYwUmQ2VFBJQQ?oc=5",
-   "sources": [
-    "Google News Top Stories"
-   ],
-   "cat": "breaking",
-   "base": 120,
-   "pub": "2026-12-04T11:42:48+00:00",
-   "first_seen": "2026-12-04T17:59:27.927831+00:00",
-   "last_seen": "2026-12-04T17:59:27.927831+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 120,
-   "cas": 0,
-   "changelog": false
-  },
   "s1796407167_4": {
    "title": "3 dead in Arizona plane crash: Officials",
    "link": "https://abcnews.com/US/3-dead-arizona-plane-crash-officials/story?id=138665661",
@@ -408,7 +217,7 @@
    "base": 80,
    "pub": "2026-12-04T16:15:09+00:00",
    "first_seen": "2026-12-04T17:59:27.927831+00:00",
-   "last_seen": "2026-12-06T04:15:06.075921+00:00",
+   "last_seen": "2026-12-06T13:29:59.851643+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -428,7 +237,7 @@
    "base": 80,
    "pub": "2026-12-04T17:38:31+00:00",
    "first_seen": "2026-12-04T17:59:27.927831+00:00",
-   "last_seen": "2026-12-06T04:15:06.075921+00:00",
+   "last_seen": "2026-12-06T13:29:59.851643+00:00",
    "team": "eagles",
    "trust": 3,
    "gate": 0,
@@ -649,7 +458,7 @@
    "base": 110,
    "pub": "2026-12-04T12:10:12+00:00",
    "first_seen": "2026-12-04T17:59:27.927831+00:00",
-   "last_seen": "2026-12-06T04:15:06.075921+00:00",
+   "last_seen": "2026-12-06T13:29:59.851643+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -707,40 +516,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1796431140_9": {
-   "title": "A fake transcript had Macron and Burnham plotting to blockade Kaliningrad and Crimea. Now Russian state TV is threatening France and Britain with nuclear annihilation.",
-   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOM3RFMDRwRWZDRmJpRDJfZFc0amFxREp1djVvYU05WjFXYVk0NGdjQnVJeVpfajJPVUFBbEZlSUUyUXl6endUaC1SMm14a09YZnVJTGtfWVA4cWJDamRXM1hTNkQybmstNEZwM21JWWNONld0OFFFV1NvM2lXN1prT05YNy13TFFRQTQ4MzBpRnBTMUxtV3BBYWgtNzVyeVk5R1pTdXZKOHBEM1JOakYzcE5DMk9HY2I5OFhUc0V0WmJjTVREaEVFZDVuU0R3S2JnQVVzMDY3RmZQTW9hd1hNbTQ0NGk2YUVSa21QckZzNy1vUTlFdVZmR1A3U1VkTlA1UUhubzByUUY2Yzk3QXhaOTJFY3B1cmMzZnpPNjl3aFc4bFo0c0gzcVR3WTdaQdIBswJBVV95cUxNa1A5SmthNmtGYzNrQV9oRG5rb0hSY2tKUUZXX2FQb2FYaW1nTHBENDI0OFBPYU9JVnVWZ2RKMjRvQ0E5N0VYcHVuUW13a3U4Q1IxWUFDcnVpaDh2ZlFuR2pJY2xfWWJtWEdjMzM4cVpMVVc1dDJsTkhOZUcwdHpYUERRZlJlWlJEdk1YV2sxV3lka1VEQThyY3NvUEJsZVJNcnctMUpGMWc1bTliOTlwb1dSdXM0UklnQ3QxMDlRYmdST2Q1ZFNnXzQ3OS01QmVIRVU5X1YtampVUmVpMVhSaDc4UmZUSVdDT09KTjV3dXRIYnBib2pyNHdkcldHMW5pYnROdU0wWGRlakdzOWtwcG5JZUVyQ0dxaGJOMnJtSWNVVHNsemJnMTMyX0ZBVUlDOVlj?oc=5",
-   "sources": [
-    "Google News Top Stories"
-   ],
-   "cat": "breaking",
-   "base": 120,
-   "pub": "2026-12-04T08:05:00+00:00",
-   "first_seen": "2026-12-05T00:39:00.908836+00:00",
-   "last_seen": "2026-12-05T00:39:00.908836+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 120,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1796431140_11": {
-   "title": "Breaking News: A fire at a top Russian nuclear weapons facility killed five employees. Officials said the incident had been contained.",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaE9ma3BEWTRwd0NLXzFlTE5EdmpmMFZibVhPZEFmZERvaTFEcE9qcGF2VlVYaFVULU9KUGtSZnB3V2dQQ1VVMi1Yc0ZKdkUxSjhhTGRaVGc4OXJaSVVBbDN5ZUozUC1zcGl4OEJER3M1dmE2LVZhMWlDbTBJTm9BaXpIYmtLSXdYeEVlV0E3VkVWZ3E2MjFEQ0RDSlBSb28yMGZ5MFhiSEE1MkpFUmtMWFprWVI5TWFFTGg3VlpRWVRSZ05IaFBqVkVqWjF3N2lnRUs4?oc=5",
-   "sources": [
-    "Google News Breaking"
-   ],
-   "cat": "breaking",
-   "base": 135,
-   "pub": "2026-12-04T12:20:29+00:00",
-   "first_seen": "2026-12-05T00:39:00.908836+00:00",
-   "last_seen": "2026-12-05T23:26:19.315195+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 120,
-   "cas": 0,
-   "changelog": false
-  },
   "s1796431140_14": {
    "title": "Four children among 23 migrants found dead after boat sinks off Tunisia",
    "link": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss",
@@ -786,7 +561,7 @@
    "base": 80,
    "pub": "2026-12-04T20:07:52+00:00",
    "first_seen": "2026-12-05T00:39:00.908836+00:00",
-   "last_seen": "2026-12-06T04:15:06.075921+00:00",
+   "last_seen": "2026-12-06T13:29:59.851643+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -804,7 +579,7 @@
    "base": 80,
    "pub": "2026-12-04T20:56:00+00:00",
    "first_seen": "2026-12-05T00:39:00.908836+00:00",
-   "last_seen": "2026-12-05T17:27:24.904346+00:00",
+   "last_seen": "2026-12-06T13:29:59.851643+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -976,7 +751,7 @@
    "base": 80,
    "pub": "2026-12-05T02:14:00+00:00",
    "first_seen": "2026-12-05T08:22:59.178534+00:00",
-   "last_seen": "2026-12-06T04:15:06.075921+00:00",
+   "last_seen": "2026-12-06T13:29:59.851643+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -993,7 +768,7 @@
    "base": 110,
    "pub": "2026-12-05T00:25:40+00:00",
    "first_seen": "2026-12-05T08:22:59.178534+00:00",
-   "last_seen": "2026-12-06T04:15:06.075921+00:00",
+   "last_seen": "2026-12-06T13:29:59.851643+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1063,7 +838,7 @@
    "base": 60,
    "pub": "2026-12-05T16:49:09+00:00",
    "first_seen": "2026-12-05T17:27:24.904346+00:00",
-   "last_seen": "2026-12-06T04:15:06.075921+00:00",
+   "last_seen": "2026-12-06T13:29:59.851643+00:00",
    "team": null,
    "trust": 3,
    "gate": 60,
@@ -1131,7 +906,7 @@
    "base": 35,
    "pub": "2026-12-05T15:13:13+00:00",
    "first_seen": "2026-12-05T17:27:24.904346+00:00",
-   "last_seen": "2026-12-05T17:27:24.904346+00:00",
+   "last_seen": "2026-12-06T13:29:59.851643+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1149,7 +924,7 @@
    "base": 75,
    "pub": "2026-12-05T01:40:48+00:00",
    "first_seen": "2026-12-05T17:27:24.904346+00:00",
-   "last_seen": "2026-12-06T04:15:06.075921+00:00",
+   "last_seen": "2026-12-06T13:29:59.851643+00:00",
    "team": null,
    "trust": 3,
    "gate": 60,
@@ -1167,7 +942,7 @@
    "base": 80,
    "pub": "2026-12-05T13:46:00+00:00",
    "first_seen": "2026-12-05T17:27:24.904346+00:00",
-   "last_seen": "2026-12-06T04:15:06.075921+00:00",
+   "last_seen": "2026-12-06T13:29:59.851643+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -1220,7 +995,7 @@
    "base": 80,
    "pub": "2026-12-05T16:34:19+00:00",
    "first_seen": "2026-12-05T17:27:24.904346+00:00",
-   "last_seen": "2026-12-06T04:15:06.075921+00:00",
+   "last_seen": "2026-12-06T13:29:59.851643+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1237,7 +1012,7 @@
    "base": 80,
    "pub": "2026-12-03T17:48:00+00:00",
    "first_seen": "2026-12-05T17:27:24.904346+00:00",
-   "last_seen": "2026-12-05T17:27:24.904346+00:00",
+   "last_seen": "2026-12-06T13:29:59.851643+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1254,7 +1029,7 @@
    "base": 80,
    "pub": "2026-12-05T16:49:41+00:00",
    "first_seen": "2026-12-05T17:27:24.904346+00:00",
-   "last_seen": "2026-12-06T04:15:06.075921+00:00",
+   "last_seen": "2026-12-06T13:29:59.851643+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1305,7 +1080,7 @@
    "base": 80,
    "pub": "2026-12-05T15:35:09+00:00",
    "first_seen": "2026-12-05T17:27:24.904346+00:00",
-   "last_seen": "2026-12-06T04:15:06.075921+00:00",
+   "last_seen": "2026-12-06T13:29:59.851643+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1374,7 +1149,7 @@
    "base": 80,
    "pub": "2026-12-05T22:53:16+00:00",
    "first_seen": "2026-12-05T23:26:19.315195+00:00",
-   "last_seen": "2026-12-05T23:26:19.315195+00:00",
+   "last_seen": "2026-12-06T13:29:59.851643+00:00",
    "team": "phillies",
    "trust": 2,
    "gate": 0,
@@ -1443,7 +1218,7 @@
    "base": 80,
    "pub": "2026-12-05T21:57:16+00:00",
    "first_seen": "2026-12-05T23:26:19.315195+00:00",
-   "last_seen": "2026-12-06T04:15:06.075921+00:00",
+   "last_seen": "2026-12-06T13:29:59.851643+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1478,7 +1253,7 @@
    "base": 80,
    "pub": "2026-12-06T00:00:00+00:00",
    "first_seen": "2026-12-06T04:15:06.075921+00:00",
-   "last_seen": "2026-12-06T04:15:06.075921+00:00",
+   "last_seen": "2026-12-06T13:29:59.851643+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -1495,7 +1270,7 @@
    "base": 80,
    "pub": "2026-12-06T01:43:56+00:00",
    "first_seen": "2026-12-06T04:15:06.075921+00:00",
-   "last_seen": "2026-12-06T04:15:06.075921+00:00",
+   "last_seen": "2026-12-06T13:29:59.851643+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1512,7 +1287,7 @@
    "base": 80,
    "pub": "2026-12-06T02:03:56+00:00",
    "first_seen": "2026-12-06T04:15:06.075921+00:00",
-   "last_seen": "2026-12-06T04:15:06.075921+00:00",
+   "last_seen": "2026-12-06T13:29:59.851643+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1529,7 +1304,7 @@
    "base": 80,
    "pub": "2026-12-06T02:45:04+00:00",
    "first_seen": "2026-12-06T04:15:06.075921+00:00",
-   "last_seen": "2026-12-06T04:15:06.075921+00:00",
+   "last_seen": "2026-12-06T13:29:59.851643+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1569,6 +1344,108 @@
    "gate": 0,
    "cas": 0,
    "changelog": false
+  },
+  "s1796563799_1": {
+   "title": "Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNN0UtU0lYNmM2ck1vRkQwTm9ZMlBtZnIwUkc2T1JsU2JmYk54LW9pZlFRQnEteU5FbFRYd3lJUjJzMldZTE01UF9zZEpxMXktLUtmMGFsdkltb01FbFdKTUdPRjM5Q2NBcGxoRlJ1cHN0MjJHWnZlUko2Uk0wQi1OaXZ6dGRKejFIRXNWUzU4c1JnbE1GUGZBYWJCTTQ0LXJsYnUtY0MtMnh1aG9hRjhsbFF6czhNajVROWtQbzJMaWo5d2lR?oc=5",
+   "sources": [
+    "Google News Top Stories"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2026-12-06T08:00:49+00:00",
+   "first_seen": "2026-12-06T13:29:59.851643+00:00",
+   "last_seen": "2026-12-06T13:29:59.851643+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796563799_2": {
+   "title": "No. 6 Miami's fourth-quarter fake field goal backfires as No. 7 Wake Forest beats Hurricanes for ACC title",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOWDlxYzU2Q1dvUjdjSHRIZzJCamo3cXpQMjdoV21kdjlLOE1UcDB2R0R6MHRJUTlJbVBtSG9LcjNMb29xSjBFb3RzLS1XajM5cTV5aDRleGFhUzN3RzhvYzZGcGlpMVZ3TG05QXgxOVJKUFI2aXVnZkwwZ3JPZy03am1NSHdlSDF5U1doNWxhaG54RE11cmhPNExONm40NWcxdzRNUm5kZWt5d2lxdzdqQ2lKZkVTMUFmaVA4cEg3UEt5OW5Xa0tubm9YNkpYcE1HeURwbWpCRTlzdW1rNVpTYVZ4Zk1ZaHhSUXRtb2ZKZzRIVG0tZGtvcg?oc=5",
+   "sources": [
+    "Google News Top Stories"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2026-12-06T05:39:00+00:00",
+   "first_seen": "2026-12-06T13:29:59.851643+00:00",
+   "last_seen": "2026-12-06T13:29:59.851643+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796563799_9": {
+   "title": "Christmas Village vendors who were forced to shut down for the tree lighting say they feel 'disrespect'",
+   "link": "https://www.phillyvoice.com/christmas-village-vendors-philly-tree-lighting-shut-down-city-hall/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "sources": [
+    "PhillyVoice"
+   ],
+   "cat": "local",
+   "base": 80,
+   "pub": "2026-12-04T17:05:30+00:00",
+   "first_seen": "2026-12-06T13:29:59.851643+00:00",
+   "last_seen": "2026-12-06T13:29:59.851643+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796563799_14": {
+   "title": "Phillies Top Trade Targets When the MLB Lockout Ends",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMkt3OENpZlJZbDgzek1qSnZ4WGZRM3lnT1l0OGZpWUtDMDRmUGJlNUlKRXdMMFExMTg3MzRHZUV2amJDcGo5UWJRZ1FVSGxvbmVkVEZPbXBvampMZ2w0bHAtazJ0Z1pVS2hCXy1oeEhIOEFTcXhFdUhzRElTc2NlU3hYb282UHNRekpTaVAtV2VwTFk?oc=5",
+   "sources": [
+    "Google News Philly Sports"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-12-06T12:00:01+00:00",
+   "first_seen": "2026-12-06T13:29:59.851643+00:00",
+   "last_seen": "2026-12-06T13:29:59.851643+00:00",
+   "team": "phillies",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796563799_23": {
+   "title": "Tesla FSD Europe Safety Data: 3x Fewer Collisions",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVzFRQTJTZW9ndWs3OXVIanJyeEI0bkltR0hrLS1KbFR4SEZYNHVuSVJxRnk0U1RqdmRaaG91ZEF5TWZHMTB1eUJHaVUzdjVucXBoaG53WWlLZ3dZT1BlLTRDQXpRN3BhVGVtRmhnV0JEMXlBOTVhRlNlcm1telF6YjVVNnc2WXNfd3lnUEd5dnlPNVRXdjlz?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-12-06T12:01:26+00:00",
+   "first_seen": "2026-12-06T13:29:59.851643+00:00",
+   "last_seen": "2026-12-06T13:29:59.851643+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1796563799_31": {
+   "title": "Tesla Robotaxi Austin Zone Grows 56% to 690 Square Miles",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUkdWNEFPYnMtbTk0UE1HaE5Xc3JsYko2eDJkV20xQlZ5RkE1OHFhVFhINzZLbTU5Mld3WmJpU2ViRGFVaHpVaWlYdFlhVmQ2MFl3YTZpaDE4alFZemY5ZDkwcVhDaXNQRWVva0pQWTk4QlBzMmNHVW5HajkxcjEyTC1tUV9uSWNoVUpULWZqQQ?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-12-06T01:59:20+00:00",
+   "first_seen": "2026-12-06T13:29:59.851643+00:00",
+   "last_seen": "2026-12-06T13:29:59.851643+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
   }
  },
  "feeds": {
@@ -1581,8 +1458,8 @@
    "modified": ""
   },
   "https://www.pbs.org/newshour/feeds/rss/headlines": {
-   "etag": "W/\"4f45e768a245cf9d5e5a4da138bab62f\"",
-   "modified": "Sun, 06 Dec 2026 04:12:26 GMT"
+   "etag": "W/\"6d1cd304cdce0239274ff69ddd0a51c5\"",
+   "modified": "Sun, 06 Dec 2026 13:24:02 GMT"
   },
   "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1594,15 +1471,15 @@
   },
   "https://www.cbsnews.com/latest/rss/main": {
    "etag": "",
-   "modified": "Sun, 06 Dec 2026 04:15:03 GMT"
+   "modified": "Sun, 06 Dec 2026 13:26:28 GMT"
   },
   "https://abcnews.go.com/abcnews/topstories": {
    "etag": "",
    "modified": ""
   },
   "https://www.aljazeera.com/xml/rss/all.xml": {
-   "etag": "W/\"686f6e045557511c3a7e2115c52fa5f0\"",
-   "modified": "Sun, 06 Dec 2026 04:00:02 GMT"
+   "etag": "W/\"a7b9d4487d4a1cfe258a7cbcb4cec2a3\"",
+   "modified": "Sun, 06 Dec 2026 13:00:04 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1610,26 +1487,26 @@
   },
   "https://6abc.com/feed/": {
    "etag": "",
-   "modified": "Sun, 06 Dec 2026 04:15:10 GMT"
+   "modified": "Sun, 06 Dec 2026 13:30:27 GMT"
   },
   "https://whyy.org/feed/": {
-   "etag": "\"37fff23ccae765a7cd3c269573390d95\"",
-   "modified": "Sat, 05 Dec 2026 21:41:49 GMT"
+   "etag": "\"f2c7f6f830d8628f05864ee9bef2c8dd\"",
+   "modified": "Sun, 06 Dec 2026 13:10:28 GMT"
   },
   "https://www.phillyvoice.com/feed/": {
    "etag": "",
-   "modified": "Sun, 06 Dec 2026 03:11:51 GMT"
+   "modified": "Sun, 06 Dec 2026 11:02:27 GMT"
   },
   "https://www.bleedinggreennation.com/rss/index.xml": {
-   "etag": "W/\"1afa60497016dda3b2ba658237e738b6\"",
+   "etag": "W/\"5c670ffe6e327a42d8a859d9d3084cc1\"",
    "modified": ""
   },
   "https://www.broadstreethockey.com/rss/index.xml": {
-   "etag": "\"3343a929f644f02590daf6aa1371da40\"",
-   "modified": "Sat, 05 Dec 2026 22:42:09 GMT"
+   "etag": "\"8fa4c3d63521cf123bdc6ddbbe173021\"",
+   "modified": "Sun, 06 Dec 2026 04:29:34 GMT"
   },
   "https://www.thegoodphight.com/rss/index.xml": {
-   "etag": "W/\"3b5dea43d79a9c3421ad0a8b2e37b15e\"",
+   "etag": "W/\"c09ecb4fb257fefd51452f87b4e15571\"",
    "modified": ""
   },
   "https://www.libertyballers.com/rss/index.xml": {
@@ -1637,8 +1514,8 @@
    "modified": ""
   },
   "https://www.crossingbroad.com/feed/": {
-   "etag": "\"d8218c7e513a144cdd95b17245d3efe6\"",
-   "modified": "Sun, 06 Dec 2026 00:34:37 GMT"
+   "etag": "\"46e66781cd6cfd4a4e71773be657b077\"",
+   "modified": "Sun, 06 Dec 2026 13:17:09 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia%20Eagles%20OR%20Flyers%20OR%20Phillies%20OR%2076ers&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1650,11 +1527,11 @@
   },
   "https://www.notateslaapp.com/rss": {
    "etag": "",
-   "modified": "Sat, 05 Dec 2026 16:24:29 GMT"
+   "modified": "Sat, 05 Dec 2026 16:28:26 GMT"
   },
   "https://electrek.co/feed/": {
-   "etag": "W/\"bf830eb35ebc106db12b15ab1bd3f155\"",
-   "modified": "Sat, 05 Dec 2026 22:16:17 GMT"
+   "etag": "W/\"5418d4b9e23535dd340b5f2dfeebd6cb\"",
+   "modified": "Sun, 06 Dec 2026 05:51:46 GMT"
   },
   "https://insideevs.com/feed/": {
    "etag": "",
