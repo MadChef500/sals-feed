@@ -4,7 +4,7 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 23:26:19 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 04:15:06 +0000</lastBuildDate>
     <ttl>20</ttl>
     <item>
       <title>⚡ Tesla’s Robovan Diner is coming to Superchargers, with one big catch</title>
@@ -29,22 +29,6 @@
       <pubDate>Sat, 05 Dec 2026 18:11:25 +0000</pubDate>
       <category>breaking</category>
       <description>CBS News - Dec 05, 01:11 PM ET</description>
-    </item>
-    <item>
-      <title>🌍 Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage</title>
-      <link>https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage</link>
-      <guid isPermaLink="true">https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage</guid>
-      <pubDate>Sat, 05 Dec 2026 10:43:08 +0000</pubDate>
-      <category>breaking</category>
-      <description>Google News Breaking, Google News Top Stories, NPR News - Dec 05, 05:43 AM ET</description>
-    </item>
-    <item>
-      <title>🌍 At least 5 reportedly killed, dozens held hostage in Pakistan mining camp</title>
-      <link>https://www.cbsnews.com/news/pakistan-balochistan-mine-attack-hostages/</link>
-      <guid isPermaLink="true">https://www.cbsnews.com/news/pakistan-balochistan-mine-attack-hostages/</guid>
-      <pubDate>Sat, 05 Dec 2026 13:11:11 +0000</pubDate>
-      <category>breaking</category>
-      <description>CBS News - Dec 05, 08:11 AM ET</description>
     </item>
   </channel>
 </rss>
