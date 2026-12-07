@@ -4,23 +4,8 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 02:50:21 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:15:12 +0000</lastBuildDate>
     <ttl>20</ttl>
-    <item>
-      <title>⚡ Tesla’s Robovan Diner is coming to Superchargers, with one big catch</title>
-      <link>https://www.teslarati.com/tesla-robovan-diner-supercharger/</link>
-      <guid isPermaLink="true">https://www.teslarati.com/tesla-robovan-diner-supercharger/</guid>
-      <pubDate>Sat, 05 Dec 2026 16:34:19 +0000</pubDate>
-      <category>tesla</category>
-      <description>Google News Tesla, Not a Tesla App, Teslarati - Dec 05, 11:34 AM ET</description>
-    </item>
-    <item>
-      <title>⚡ Tesla, Zoox, Waymo get clear path for robotaxi airport pickups in California after CPUC vote</title>
-      <link>https://www.teslarati.com/tesla-zoox-waymo-get-clear-path-for-robotaxi-airport-pickups-in-california-after-cpuc-vote/</link>
-      <guid isPermaLink="true">https://www.teslarati.com/tesla-zoox-waymo-get-clear-path-for-robotaxi-airport-pickups-in-california-after-cpuc-vote/</guid>
-      <pubDate>Sat, 05 Dec 2026 20:09:08 +0000</pubDate>
-      <category>tesla</category>
-      <description>Google News Tesla, Teslarati - Dec 05, 03:09 PM ET</description>
-    </item>
+
   </channel>
 </rss>
