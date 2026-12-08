@@ -4,15 +4,23 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 02:00:05 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:52:43 +0000</lastBuildDate>
     <ttl>20</ttl>
     <item>
-      <title>🌍 Malaysia resumes search for MH370 airliner missing for 12 years</title>
-      <link>https://www.pbs.org/newshour/world/malaysia-resumes-search-for-mh370-airliner-missing-for-12-years</link>
-      <guid isPermaLink="true">https://www.pbs.org/newshour/world/malaysia-resumes-search-for-mh370-airliner-missing-for-12-years</guid>
-      <pubDate>Mon, 07 Dec 2026 21:01:43 +0000</pubDate>
+      <title>🌍 Inside one company's plans to mass-produce nuclear power</title>
+      <link>https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump</link>
+      <guid isPermaLink="true">https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump</guid>
+      <pubDate>Tue, 08 Dec 2026 10:00:00 +0000</pubDate>
       <category>breaking</category>
-      <description>PBS NewsHour - Dec 07, 04:01 PM ET</description>
+      <description>Google News Top Stories, NPR News - Dec 08, 05:00 AM ET</description>
+    </item>
+    <item>
+      <title>🏙️ NTSB to announced findings of investigation into SEPTA train fire in Ridley Park, Delaware County</title>
+      <link>https://6abc.com/post/ntsb-announced-findings-investigation-septa-train-fire-crum-lynne-station-ridley-park-delaware-county/20131264/</link>
+      <guid isPermaLink="true">https://6abc.com/post/ntsb-announced-findings-investigation-septa-train-fire-crum-lynne-station-ridley-park-delaware-county/20131264/</guid>
+      <pubDate>Tue, 08 Dec 2026 11:41:43 +0000</pubDate>
+      <category>local</category>
+      <description>6abc Action News - Dec 08, 06:41 AM ET</description>
     </item>
     <item>
       <title>⚡ Tesla to Launch Robotaxi in Las Vegas and Arizona Soon</title>
@@ -29,14 +37,6 @@
       <pubDate>Mon, 07 Dec 2026 19:25:00 +0000</pubDate>
       <category>tesla</category>
       <description>Not a Tesla App - Dec 07, 02:25 PM ET</description>
-    </item>
-    <item>
-      <title>🏀 The Sixers shouldn’t trade anyone right now</title>
-      <link>https://www.libertyballers.com/76ers-analysis/103412/sixers-trade-rumors-joel-embiid-anthony-davis-brook-lopez-kevin-love-jalen-smith</link>
-      <guid isPermaLink="true">https://www.libertyballers.com/76ers-analysis/103412/sixers-trade-rumors-joel-embiid-anthony-davis-brook-lopez-kevin-love-jalen-smith</guid>
-      <pubDate>Mon, 07 Dec 2026 18:20:08 +0000</pubDate>
-      <category>sports</category>
-      <description>Liberty Ballers - Dec 07, 01:20 PM ET</description>
     </item>
   </channel>
 </rss>
