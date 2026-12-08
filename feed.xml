@@ -4,8 +4,39 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 12:15:12 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 02:00:05 +0000</lastBuildDate>
     <ttl>20</ttl>
-
+    <item>
+      <title>🌍 Malaysia resumes search for MH370 airliner missing for 12 years</title>
+      <link>https://www.pbs.org/newshour/world/malaysia-resumes-search-for-mh370-airliner-missing-for-12-years</link>
+      <guid isPermaLink="true">https://www.pbs.org/newshour/world/malaysia-resumes-search-for-mh370-airliner-missing-for-12-years</guid>
+      <pubDate>Mon, 07 Dec 2026 21:01:43 +0000</pubDate>
+      <category>breaking</category>
+      <description>PBS NewsHour - Dec 07, 04:01 PM ET</description>
+    </item>
+    <item>
+      <title>⚡ Tesla to Launch Robotaxi in Las Vegas and Arizona Soon</title>
+      <link>https://www.notateslaapp.com/news/5149/tesla-to-launch-robotaxi-in-las-vegas-and-arizona-soon</link>
+      <guid isPermaLink="true">https://www.notateslaapp.com/news/5149/tesla-to-launch-robotaxi-in-las-vegas-and-arizona-soon</guid>
+      <pubDate>Mon, 07 Dec 2026 19:56:00 +0000</pubDate>
+      <category>tesla</category>
+      <description>Not a Tesla App - Dec 07, 02:56 PM ET</description>
+    </item>
+    <item>
+      <title>⚡ Tesla Doubles Miami Robotaxi Area, Now Covers Miami Beach</title>
+      <link>https://www.notateslaapp.com/news/5148/tesla-doubles-miami-robotaxi-area-now-covers-miami-beach</link>
+      <guid isPermaLink="true">https://www.notateslaapp.com/news/5148/tesla-doubles-miami-robotaxi-area-now-covers-miami-beach</guid>
+      <pubDate>Mon, 07 Dec 2026 19:25:00 +0000</pubDate>
+      <category>tesla</category>
+      <description>Not a Tesla App - Dec 07, 02:25 PM ET</description>
+    </item>
+    <item>
+      <title>🏀 The Sixers shouldn’t trade anyone right now</title>
+      <link>https://www.libertyballers.com/76ers-analysis/103412/sixers-trade-rumors-joel-embiid-anthony-davis-brook-lopez-kevin-love-jalen-smith</link>
+      <guid isPermaLink="true">https://www.libertyballers.com/76ers-analysis/103412/sixers-trade-rumors-joel-embiid-anthony-davis-brook-lopez-kevin-love-jalen-smith</guid>
+      <pubDate>Mon, 07 Dec 2026 18:20:08 +0000</pubDate>
+      <category>sports</category>
+      <description>Liberty Ballers - Dec 07, 01:20 PM ET</description>
+    </item>
   </channel>
 </rss>
