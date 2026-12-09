@@ -4,7 +4,7 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 23:49:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:06:37 +0000</lastBuildDate>
     <ttl>20</ttl>
     <item>
       <title>⚡ Tesla’s latest FSD release will ride-hail you ‘with superhuman safety’: Elon Musk</title>
@@ -20,7 +20,15 @@
       <guid isPermaLink="true">https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/</guid>
       <pubDate>Tue, 08 Dec 2026 19:45:07 +0000</pubDate>
       <category>ai</category>
-      <description>TechCrunch AI - Dec 08, 02:45 PM ET</description>
+      <description>Google News AI, TechCrunch AI - Dec 08, 02:45 PM ET</description>
+    </item>
+    <item>
+      <title>🌍 Senate turns down resolution to reject Trump's nuclear deal with Saudi Arabia</title>
+      <link>https://www.pbs.org/newshour/politics/senate-turns-down-resolution-to-reject-trumps-nuclear-deal-with-saudi-arabia</link>
+      <guid isPermaLink="true">https://www.pbs.org/newshour/politics/senate-turns-down-resolution-to-reject-trumps-nuclear-deal-with-saudi-arabia</guid>
+      <pubDate>Wed, 09 Dec 2026 00:29:17 +0000</pubDate>
+      <category>breaking</category>
+      <description>PBS NewsHour - Dec 08, 07:29 PM ET</description>
     </item>
     <item>
       <title>🏙️ NTSB to announced findings of investigation into SEPTA train fire in Ridley Park, Delaware County</title>
@@ -29,14 +37,6 @@
       <pubDate>Tue, 08 Dec 2026 11:41:43 +0000</pubDate>
       <category>local</category>
       <description>6abc Action News - Dec 08, 06:41 AM ET</description>
-    </item>
-    <item>
-      <title>🌍 LISTEN LIVE: Supreme Court considers 3rd-country deportations under Trump</title>
-      <link>https://www.pbs.org/newshour/politics/listen-live-supreme-court-considers-3rd-country-deportations-under-trump</link>
-      <guid isPermaLink="true">https://www.pbs.org/newshour/politics/listen-live-supreme-court-considers-3rd-country-deportations-under-trump</guid>
-      <pubDate>Tue, 08 Dec 2026 20:38:29 +0000</pubDate>
-      <category>breaking</category>
-      <description>CBS News, PBS NewsHour - Dec 08, 03:38 PM ET</description>
     </item>
   </channel>
 </rss>
