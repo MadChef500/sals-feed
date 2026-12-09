@@ -4,8 +4,32 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 08:06:37 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 23:27:36 +0000</lastBuildDate>
     <ttl>20</ttl>
+    <item>
+      <title>🏙️ Tensions between House and Senate Republicans could push government into shutdown</title>
+      <link>https://6abc.com/story/tensions-between-house-senate-republicans-could-push-government-shutdown/20138081/</link>
+      <guid isPermaLink="true">https://6abc.com/story/tensions-between-house-senate-republicans-could-push-government-shutdown/20138081/</guid>
+      <pubDate>Wed, 09 Dec 2026 22:49:55 +0000</pubDate>
+      <category>local</category>
+      <description>6abc Action News - Dec 09, 05:49 PM ET</description>
+    </item>
+    <item>
+      <title>🤖 Claude’s new explore page will let you find artifacts created by your colleagues</title>
+      <link>https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/</guid>
+      <pubDate>Wed, 09 Dec 2026 19:00:00 +0000</pubDate>
+      <category>ai</category>
+      <description>TechCrunch AI - Dec 09, 02:00 PM ET</description>
+    </item>
+    <item>
+      <title>🌍 Thunderstorm leaves 11 dead and 800,000 without drinking water in Paraguay</title>
+      <link>https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay?traffic_source=rss</link>
+      <guid isPermaLink="true">https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay?traffic_source=rss</guid>
+      <pubDate>Wed, 09 Dec 2026 17:57:24 +0000</pubDate>
+      <category>breaking</category>
+      <description>Al Jazeera - Dec 09, 12:57 PM ET</description>
+    </item>
     <item>
       <title>⚡ Tesla’s latest FSD release will ride-hail you ‘with superhuman safety’: Elon Musk</title>
       <link>https://www.teslarati.com/teslas-latest-fsd-release-will-ride-hail-you-superhuman-safety-elon-musk/</link>
@@ -13,30 +37,6 @@
       <pubDate>Tue, 08 Dec 2026 20:18:53 +0000</pubDate>
       <category>tesla</category>
       <description>Google News Tesla, Teslarati - Dec 08, 03:18 PM ET</description>
-    </item>
-    <item>
-      <title>🤖 Anthropic bans use of Claude to research vulnerabilities in widely used encryption</title>
-      <link>https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/</guid>
-      <pubDate>Tue, 08 Dec 2026 19:45:07 +0000</pubDate>
-      <category>ai</category>
-      <description>Google News AI, TechCrunch AI - Dec 08, 02:45 PM ET</description>
-    </item>
-    <item>
-      <title>🌍 Senate turns down resolution to reject Trump's nuclear deal with Saudi Arabia</title>
-      <link>https://www.pbs.org/newshour/politics/senate-turns-down-resolution-to-reject-trumps-nuclear-deal-with-saudi-arabia</link>
-      <guid isPermaLink="true">https://www.pbs.org/newshour/politics/senate-turns-down-resolution-to-reject-trumps-nuclear-deal-with-saudi-arabia</guid>
-      <pubDate>Wed, 09 Dec 2026 00:29:17 +0000</pubDate>
-      <category>breaking</category>
-      <description>PBS NewsHour - Dec 08, 07:29 PM ET</description>
-    </item>
-    <item>
-      <title>🏙️ NTSB to announced findings of investigation into SEPTA train fire in Ridley Park, Delaware County</title>
-      <link>https://6abc.com/post/ntsb-announced-findings-investigation-septa-train-fire-crum-lynne-station-ridley-park-delaware-county/20131264/</link>
-      <guid isPermaLink="true">https://6abc.com/post/ntsb-announced-findings-investigation-septa-train-fire-crum-lynne-station-ridley-park-delaware-county/20131264/</guid>
-      <pubDate>Tue, 08 Dec 2026 11:41:43 +0000</pubDate>
-      <category>local</category>
-      <description>6abc Action News - Dec 08, 06:41 AM ET</description>
     </item>
   </channel>
 </rss>
