@@ -4,31 +4,47 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 04:40:51 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:31:47 +0000</lastBuildDate>
     <ttl>20</ttl>
     <item>
-      <title>🦅 Eagles roster news: Mason Reiger promoted, 3 practice squad signings [UPDATE]</title>
-      <link>https://www.bleedinggreennation.com/news/193187/eagles-roster-news-mason-reiger-promoted-2-practice-squad-signings</link>
-      <guid isPermaLink="true">https://www.bleedinggreennation.com/news/193187/eagles-roster-news-mason-reiger-promoted-2-practice-squad-signings</guid>
-      <pubDate>Thu, 10 Dec 2026 18:14:41 +0000</pubDate>
+      <title>🌍 Kyiv car bomb kills a senior Ukrainian commander, 3 others; 20 killed in missile strike on bus</title>
+      <link>https://abc7.com/post/ukraine-russia-war-news-today-kyiv-car-bomb-kills-general-3-others-20-killed-missile-strike-bus/20147922/</link>
+      <guid isPermaLink="true">https://abc7.com/post/ukraine-russia-war-news-today-kyiv-car-bomb-kills-general-3-others-20-killed-missile-strike-bus/20147922/</guid>
+      <pubDate>Fri, 11 Dec 2026 18:35:42 +0000</pubDate>
+      <category>breaking</category>
+      <description>6abc Action News - Dec 11, 01:35 PM ET</description>
+    </item>
+    <item>
+      <title>⚡ Watch Tesla FSD v15 dodge a T-bone crash from a red light runner</title>
+      <link>https://www.teslarati.com/tesla-fsd-v15-t-bone-intersection-crash-safety/</link>
+      <guid isPermaLink="true">https://www.teslarati.com/tesla-fsd-v15-t-bone-intersection-crash-safety/</guid>
+      <pubDate>Fri, 11 Dec 2026 15:51:45 +0000</pubDate>
+      <category>tesla</category>
+      <description>Google News Tesla, Teslarati - Dec 11, 10:51 AM ET</description>
+    </item>
+    <item>
+      <title>🌍 Supreme Court agrees to look at Trump's acting U.S. attorney moves</title>
+      <link>https://www.cbsnews.com/news/supreme-court-trump-acting-us-attorney-appointments/</link>
+      <guid isPermaLink="true">https://www.cbsnews.com/news/supreme-court-trump-acting-us-attorney-appointments/</guid>
+      <pubDate>Fri, 11 Dec 2026 21:29:51 +0000</pubDate>
+      <category>breaking</category>
+      <description>ABC News, CBS News - Dec 11, 04:29 PM ET</description>
+    </item>
+    <item>
+      <title>🏙️ Senate tees up Friday test vote on funding bill to avoid government shutdown</title>
+      <link>https://6abc.com/story/senate-tees-friday-test-vote-funding-bill-avoid-government-shutdown/20147078/</link>
+      <guid isPermaLink="true">https://6abc.com/story/senate-tees-friday-test-vote-funding-bill-avoid-government-shutdown/20147078/</guid>
+      <pubDate>Fri, 11 Dec 2026 19:24:55 +0000</pubDate>
+      <category>local</category>
+      <description>6abc Action News - Dec 11, 02:24 PM ET</description>
+    </item>
+    <item>
+      <title>🏀 Is Jalen Smith a realistic trade target for the Sixers?</title>
+      <link>https://www.libertyballers.com/76ers-analysis/103594/jalen-smith-sixers-trade-rumors-joel-embiid-anfernee-simons-labaron-philon-bulls</link>
+      <guid isPermaLink="true">https://www.libertyballers.com/76ers-analysis/103594/jalen-smith-sixers-trade-rumors-joel-embiid-anfernee-simons-labaron-philon-bulls</guid>
+      <pubDate>Fri, 11 Dec 2026 16:20:37 +0000</pubDate>
       <category>sports</category>
-      <description>Bleeding Green Nation, Google News Philly Sports - Dec 10, 01:14 PM ET</description>
-    </item>
-    <item>
-      <title>⚡ Tesla FSD v15.1 With Reality View Spotted on Employee Cybertruck</title>
-      <link>https://news.google.com/rss/articles/CBMioAFBVV95cUxNcVRGcVAyYWJ4T2xsYnQwMjhHSlFsNmNhdGJWUi1GNkdRYUxDeDdDQThxcFdPdnZ2SzVQUnIxdWVLZmJyUzlTSy1aU21rc09sdzBZS21VMTl1NGlGNWFmS0tab1VHUHZjV2EzdndtdUgyM3lLNzFYYmh2dWp2Q1ZRYjhkMlJ1NWs0QmNUUUMtOEQweVBzVDhndklIQVQtSVlh?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMioAFBVV95cUxNcVRGcVAyYWJ4T2xsYnQwMjhHSlFsNmNhdGJWUi1GNkdRYUxDeDdDQThxcFdPdnZ2SzVQUnIxdWVLZmJyUzlTSy1aU21rc09sdzBZS21VMTl1NGlGNWFmS0tab1VHUHZjV2EzdndtdUgyM3lLNzFYYmh2dWp2Q1ZRYjhkMlJ1NWs0QmNUUUMtOEQweVBzVDhndklIQVQtSVlh?oc=5</guid>
-      <pubDate>Wed, 09 Dec 2026 18:52:59 +0000</pubDate>
-      <category>tesla</category>
-      <description>Google News Tesla, Teslarati - Dec 09, 01:52 PM ET</description>
-    </item>
-    <item>
-      <title>⚡ Rivian’s Point-to-Point autonomy is shockingly close to Tesla FSD</title>
-      <link>https://electrek.co/2026/12/09/rivians-point-to-point-autonomy-is-shockingly-close-to-tesla-fsd/</link>
-      <guid isPermaLink="true">https://electrek.co/2026/12/09/rivians-point-to-point-autonomy-is-shockingly-close-to-tesla-fsd/</guid>
-      <pubDate>Wed, 09 Dec 2026 16:48:51 +0000</pubDate>
-      <category>tesla</category>
-      <description>Electrek, Google News Tesla, Not a Tesla App - Dec 09, 11:48 AM ET</description>
+      <description>Liberty Ballers - Dec 11, 11:20 AM ET</description>
     </item>
   </channel>
 </rss>
