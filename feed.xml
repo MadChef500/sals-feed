@@ -4,31 +4,31 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 11:30:57 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 04:40:51 +0000</lastBuildDate>
     <ttl>20</ttl>
     <item>
-      <title>🌍 At least 12 dead as powerful storm hits Paraguay’s capital</title>
-      <link>https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_at-least-12-dead-as-powerful-storm-hits-paraguay-101226?traffic_source=rss</link>
-      <guid isPermaLink="true">https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_at-least-12-dead-as-powerful-storm-hits-paraguay-101226?traffic_source=rss</guid>
-      <pubDate>Thu, 10 Dec 2026 07:06:52 +0000</pubDate>
-      <category>breaking</category>
-      <description>Al Jazeera - Dec 10, 02:06 AM ET</description>
+      <title>🦅 Eagles roster news: Mason Reiger promoted, 3 practice squad signings [UPDATE]</title>
+      <link>https://www.bleedinggreennation.com/news/193187/eagles-roster-news-mason-reiger-promoted-2-practice-squad-signings</link>
+      <guid isPermaLink="true">https://www.bleedinggreennation.com/news/193187/eagles-roster-news-mason-reiger-promoted-2-practice-squad-signings</guid>
+      <pubDate>Thu, 10 Dec 2026 18:14:41 +0000</pubDate>
+      <category>sports</category>
+      <description>Bleeding Green Nation, Google News Philly Sports - Dec 10, 01:14 PM ET</description>
     </item>
     <item>
-      <title>🤖 Claude’s new explore page will let you find artifacts created by your colleagues</title>
-      <link>https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/</guid>
-      <pubDate>Wed, 09 Dec 2026 19:00:00 +0000</pubDate>
-      <category>ai</category>
-      <description>TechCrunch AI - Dec 09, 02:00 PM ET</description>
+      <title>⚡ Tesla FSD v15.1 With Reality View Spotted on Employee Cybertruck</title>
+      <link>https://news.google.com/rss/articles/CBMioAFBVV95cUxNcVRGcVAyYWJ4T2xsYnQwMjhHSlFsNmNhdGJWUi1GNkdRYUxDeDdDQThxcFdPdnZ2SzVQUnIxdWVLZmJyUzlTSy1aU21rc09sdzBZS21VMTl1NGlGNWFmS0tab1VHUHZjV2EzdndtdUgyM3lLNzFYYmh2dWp2Q1ZRYjhkMlJ1NWs0QmNUUUMtOEQweVBzVDhndklIQVQtSVlh?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMioAFBVV95cUxNcVRGcVAyYWJ4T2xsYnQwMjhHSlFsNmNhdGJWUi1GNkdRYUxDeDdDQThxcFdPdnZ2SzVQUnIxdWVLZmJyUzlTSy1aU21rc09sdzBZS21VMTl1NGlGNWFmS0tab1VHUHZjV2EzdndtdUgyM3lLNzFYYmh2dWp2Q1ZRYjhkMlJ1NWs0QmNUUUMtOEQweVBzVDhndklIQVQtSVlh?oc=5</guid>
+      <pubDate>Wed, 09 Dec 2026 18:52:59 +0000</pubDate>
+      <category>tesla</category>
+      <description>Google News Tesla, Teslarati - Dec 09, 01:52 PM ET</description>
     </item>
     <item>
-      <title>🏙️ Tensions between House and Senate Republicans could push government into shutdown</title>
-      <link>https://6abc.com/story/tensions-between-house-senate-republicans-could-push-government-shutdown/20138081/</link>
-      <guid isPermaLink="true">https://6abc.com/story/tensions-between-house-senate-republicans-could-push-government-shutdown/20138081/</guid>
-      <pubDate>Wed, 09 Dec 2026 22:49:55 +0000</pubDate>
-      <category>local</category>
-      <description>6abc Action News - Dec 09, 05:49 PM ET</description>
+      <title>⚡ Rivian’s Point-to-Point autonomy is shockingly close to Tesla FSD</title>
+      <link>https://electrek.co/2026/12/09/rivians-point-to-point-autonomy-is-shockingly-close-to-tesla-fsd/</link>
+      <guid isPermaLink="true">https://electrek.co/2026/12/09/rivians-point-to-point-autonomy-is-shockingly-close-to-tesla-fsd/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:48:51 +0000</pubDate>
+      <category>tesla</category>
+      <description>Electrek, Google News Tesla, Not a Tesla App - Dec 09, 11:48 AM ET</description>
     </item>
   </channel>
 </rss>
