@@ -4,8 +4,16 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 21:31:47 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 11:26:42 +0000</lastBuildDate>
     <ttl>20</ttl>
+    <item>
+      <title>⚡ Watch Tesla FSD v15 dodge a T-bone crash from a red light runner</title>
+      <link>https://www.teslarati.com/tesla-fsd-v15-t-bone-intersection-crash-safety/</link>
+      <guid isPermaLink="true">https://www.teslarati.com/tesla-fsd-v15-t-bone-intersection-crash-safety/</guid>
+      <pubDate>Fri, 11 Dec 2026 15:51:45 +0000</pubDate>
+      <category>tesla</category>
+      <description>Google News Tesla, Not a Tesla App, Teslarati - Dec 11, 10:51 AM ET</description>
+    </item>
     <item>
       <title>🌍 Kyiv car bomb kills a senior Ukrainian commander, 3 others; 20 killed in missile strike on bus</title>
       <link>https://abc7.com/post/ukraine-russia-war-news-today-kyiv-car-bomb-kills-general-3-others-20-killed-missile-strike-bus/20147922/</link>
@@ -15,36 +23,12 @@
       <description>6abc Action News - Dec 11, 01:35 PM ET</description>
     </item>
     <item>
-      <title>⚡ Watch Tesla FSD v15 dodge a T-bone crash from a red light runner</title>
-      <link>https://www.teslarati.com/tesla-fsd-v15-t-bone-intersection-crash-safety/</link>
-      <guid isPermaLink="true">https://www.teslarati.com/tesla-fsd-v15-t-bone-intersection-crash-safety/</guid>
-      <pubDate>Fri, 11 Dec 2026 15:51:45 +0000</pubDate>
-      <category>tesla</category>
-      <description>Google News Tesla, Teslarati - Dec 11, 10:51 AM ET</description>
-    </item>
-    <item>
-      <title>🌍 Supreme Court agrees to look at Trump's acting U.S. attorney moves</title>
-      <link>https://www.cbsnews.com/news/supreme-court-trump-acting-us-attorney-appointments/</link>
-      <guid isPermaLink="true">https://www.cbsnews.com/news/supreme-court-trump-acting-us-attorney-appointments/</guid>
-      <pubDate>Fri, 11 Dec 2026 21:29:51 +0000</pubDate>
+      <title>🌍 Ukrainian general among 4 people killed in Kyiv car explosion</title>
+      <link>https://www.cbsnews.com/news/kyiv-car-explosion-ukraine-russia-war-deaths/</link>
+      <guid isPermaLink="true">https://www.cbsnews.com/news/kyiv-car-explosion-ukraine-russia-war-deaths/</guid>
+      <pubDate>Sat, 12 Dec 2026 01:40:52 +0000</pubDate>
       <category>breaking</category>
-      <description>ABC News, CBS News - Dec 11, 04:29 PM ET</description>
-    </item>
-    <item>
-      <title>🏙️ Senate tees up Friday test vote on funding bill to avoid government shutdown</title>
-      <link>https://6abc.com/story/senate-tees-friday-test-vote-funding-bill-avoid-government-shutdown/20147078/</link>
-      <guid isPermaLink="true">https://6abc.com/story/senate-tees-friday-test-vote-funding-bill-avoid-government-shutdown/20147078/</guid>
-      <pubDate>Fri, 11 Dec 2026 19:24:55 +0000</pubDate>
-      <category>local</category>
-      <description>6abc Action News - Dec 11, 02:24 PM ET</description>
-    </item>
-    <item>
-      <title>🏀 Is Jalen Smith a realistic trade target for the Sixers?</title>
-      <link>https://www.libertyballers.com/76ers-analysis/103594/jalen-smith-sixers-trade-rumors-joel-embiid-anfernee-simons-labaron-philon-bulls</link>
-      <guid isPermaLink="true">https://www.libertyballers.com/76ers-analysis/103594/jalen-smith-sixers-trade-rumors-joel-embiid-anfernee-simons-labaron-philon-bulls</guid>
-      <pubDate>Fri, 11 Dec 2026 16:20:37 +0000</pubDate>
-      <category>sports</category>
-      <description>Liberty Ballers - Dec 11, 11:20 AM ET</description>
+      <description>CBS News - Dec 11, 08:40 PM ET</description>
     </item>
   </channel>
 </rss>
