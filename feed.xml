@@ -4,8 +4,16 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 03:13:02 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 17:43:06 +0000</lastBuildDate>
     <ttl>20</ttl>
+    <item>
+      <title>⚡ FSD V15’s Undocumented Features Tesla Didn’t Tell You About</title>
+      <link>https://www.notateslaapp.com/news/5181/tesla-fsd-v15-undocumented-features-you-didn</link>
+      <guid isPermaLink="true">https://www.notateslaapp.com/news/5181/tesla-fsd-v15-undocumented-features-you-didn</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 +0000</pubDate>
+      <category>tesla</category>
+      <description>Not a Tesla App - Dec 13, 10:00 AM ET</description>
+    </item>
     <item>
       <title>⚡ Tesla Update 2026.44.25 Release Notes (Holiday Update)</title>
       <link>https://www.notateslaapp.com/software-updates/version/2026.44.25/release-notes</link>
@@ -13,14 +21,6 @@
       <pubDate>Sat, 12 Dec 2026 17:30:35 +0000</pubDate>
       <category>tesla</category>
       <description>Google News Tesla, Not a Tesla App - Dec 12, 12:30 PM ET</description>
-    </item>
-    <item>
-      <title>⚡ Watch Tesla FSD v15 dodge a T-bone crash from a red light runner</title>
-      <link>https://www.teslarati.com/tesla-fsd-v15-t-bone-intersection-crash-safety/</link>
-      <guid isPermaLink="true">https://www.teslarati.com/tesla-fsd-v15-t-bone-intersection-crash-safety/</guid>
-      <pubDate>Fri, 11 Dec 2026 15:51:45 +0000</pubDate>
-      <category>tesla</category>
-      <description>Google News Tesla, Not a Tesla App, Teslarati - Dec 11, 10:51 AM ET</description>
     </item>
   </channel>
 </rss>
