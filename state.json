@@ -1,91 +1,5 @@
 {
  "stories": {
-  "s1797131582_27": {
-   "title": "Tesla Update 2026.44.25 Release Notes (Holiday Update)",
-   "link": "https://www.notateslaapp.com/software-updates/version/2026.44.25/release-notes",
-   "sources": [
-    "Google News Tesla",
-    "Not a Tesla App"
-   ],
-   "cat": "tesla",
-   "base": 110,
-   "pub": "2026-12-12T17:30:35+00:00",
-   "first_seen": "2026-12-13T03:13:02.926422+00:00",
-   "last_seen": "2026-12-15T23:45:15.210001+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 0,
-   "cas": 0,
-   "changelog": true
-  },
-  "s1797131582_34": {
-   "title": "Turo Tesla FSD Rental: Oct. 28 Launch, 1-Month Trial",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOVd1dFFBbnBwWEpUQlo2WmlHYjNsbXdZcWNuR19lTXlrUmFQSXUwSkhVMkxwYkZiVUxNRGtGa2ZRQU4wVzV3cXludndDa200aWwxRm0ySmFDVVFLRnBiTE5VUE50M1ZFaXh4UzhQcWsxbUxNTE9zWVljRFpiV1lFTzEwRl9JRzQ5WFc4YjFqYVpFOWc?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-12-13T00:18:53+00:00",
-   "first_seen": "2026-12-13T03:13:02.926422+00:00",
-   "last_seen": "2026-12-13T03:13:02.926422+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797131582_38": {
-   "title": "ALL TESLA Investors Need to Understand the Widescale Robotaxi Rollout",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTFpjTUVBdzZ6M1pZQlVMZndUOFlHeWc1czZraWdENmZWclAyQ2tHUWFKQU1rRnRlenZHcTN5Y0tWWk9RZjNSSy1ZQm9vNl95N2g5WjR6ZVpiWTZOVHJFaGxQdEJjdUluaGQ3cUZaYVhJUVpaOUtVV01teWJHVGE3OWJkdTBpM2M1WHY2QUhTMWFEWXBvWEdRZER1VFg4cnV5T3prcWl1VkxKY3ljVjZzQUJR?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-12-12T20:08:04+00:00",
-   "first_seen": "2026-12-13T03:13:02.926422+00:00",
-   "last_seen": "2026-12-13T03:13:02.926422+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797183786_8": {
-   "title": "Joe Milton Makes Fifth Eagles Start vs. Colts With Jalen Hurts Still on Injured Reserve",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS1NmeTJzUEtwV1RiNUVQSXZQYUI2TnJLTTdGV0pBdXp1SWtlbGdDb1JMeE9UU21nUEpjWDhxN3h4b3k4czVkUWJteDBjVE1qOUVOTnZEa3ZMYWszcnVYbGZ4dWdqSnVQTEdDODRib2FyZnZybVJoenB6N2hva3VUUG1wSTJLLU8tWFE?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 110,
-   "pub": "2026-12-13T17:18:41+00:00",
-   "first_seen": "2026-12-13T17:43:06.112674+00:00",
-   "last_seen": "2026-12-13T17:43:06.112674+00:00",
-   "team": "eagles",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797183786_9": {
-   "title": "Joel Embiid\u2019s terrible numbers are starting to become real problem for 76ers as losing streak continues",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObktrNmUyWWkxYjFaTVlhajI2blZpYnpJaGxGV2s4M0txNFlpc2g5bFd0NXdLME1uajcyUHhnVXROZDdqRGFqTW41dTBTTHppc1RFeEtXRkE4eDBsWlRoNG82Z1RNR2pGWWxXZmNOYnFvSFcxcUkwNXZuWGJuajVTS0x0b3pQeXVTdHg0VWxrRV9LR0Zq?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-13T16:28:05+00:00",
-   "first_seen": "2026-12-13T17:43:06.112674+00:00",
-   "last_seen": "2026-12-13T17:43:06.112674+00:00",
-   "team": "sixers",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1797183786_11": {
    "title": "FSD V15\u2019s Undocumented Features Tesla Didn\u2019t Tell You About",
    "link": "https://www.notateslaapp.com/news/5181/tesla-fsd-v15-undocumented-features-you-didn",
@@ -97,7 +11,7 @@
    "base": 80,
    "pub": "2026-12-13T15:00:00+00:00",
    "first_seen": "2026-12-13T17:43:06.112674+00:00",
-   "last_seen": "2026-12-15T23:45:15.210001+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -223,162 +137,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1797232455_0": {
-   "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-   "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    "6abc Action News",
-    "BBC News",
-    "NPR News"
-   ],
-   "cat": "breaking",
-   "base": 60,
-   "pub": "2026-12-14T05:33:36+00:00",
-   "first_seen": "2026-12-14T07:14:15.220719+00:00",
-   "last_seen": "2026-12-15T03:38:06.180308+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 60,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797232455_3": {
-   "title": "Earthquake in northwest China kills at least 61, damages thousands of houses",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2c5MFV1QzhIektpejJhSUhwNEdXUjdfcDJqaDNLcHZvbkNKczR1Q3hzbWRyUGI3SFM3THpsczZiamt4QXdVUGJPbXBEeUVkclBZaHFLdUJjMFR0d3BSRlItdkdHNFVjUEtUZVdCajFCbm5IMnAzV3htRVEzLVVIVGRqTVFueF9xSksyc3BJeXJIWHFYcVNDYkRNeGg5MWdiSU9jMnNrSlNjWlZSdVdWZ2F3?oc=5",
-   "sources": [
-    "Al Jazeera",
-    "Google News Top Stories"
-   ],
-   "cat": "breaking",
-   "base": 60,
-   "pub": "2026-12-14T05:34:19+00:00",
-   "first_seen": "2026-12-14T07:14:15.220719+00:00",
-   "last_seen": "2026-12-14T07:14:15.220719+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 60,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797232455_4": {
-   "title": "At least 61 killed in strong earthquake in China",
-   "link": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/",
-   "sources": [
-    "CBS News"
-   ],
-   "cat": "breaking",
-   "base": 155,
-   "pub": "2026-12-14T05:52:11+00:00",
-   "first_seen": "2026-12-14T07:14:15.220719+00:00",
-   "last_seen": "2026-12-15T03:38:06.180308+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 60,
-   "cas": 62,
-   "changelog": false
-  },
-  "s1797232455_6": {
-   "title": "Latest developments after deadly factory explosions in Serbia",
-   "link": "https://www.cbsnews.com/video/latest-developments-deadly-factory-explosions-serbia/",
-   "sources": [
-    "CBS News"
-   ],
-   "cat": "breaking",
-   "base": 75,
-   "pub": "2026-12-14T02:01:00+00:00",
-   "first_seen": "2026-12-14T07:14:15.220719+00:00",
-   "last_seen": "2026-12-14T07:14:15.220719+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 60,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797232455_7": {
-   "title": "Strong earthquake in China kills dozens, injures more than 100, state media reports",
-   "link": "https://abcnews.com/International/54-magnitude-earthquake-china-leaves-37-dead-88/story?id=138896237",
-   "sources": [
-    "ABC News"
-   ],
-   "cat": "breaking",
-   "base": 60,
-   "pub": "2026-12-14T07:01:02+00:00",
-   "first_seen": "2026-12-14T07:14:15.220719+00:00",
-   "last_seen": "2026-12-14T07:14:15.220719+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 60,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797232455_8": {
-   "title": "Death tolls rises after earthquake hits northwest China",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "cat": "breaking",
-   "base": 60,
-   "pub": "2026-12-14T05:17:33+00:00",
-   "first_seen": "2026-12-14T07:14:15.220719+00:00",
-   "last_seen": "2026-12-14T07:14:15.220719+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 60,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797232455_10": {
-   "title": "Two killed, dozens trapped after Indian coal mine explosion",
-   "link": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "cat": "breaking",
-   "base": 75,
-   "pub": "2026-12-14T02:15:28+00:00",
-   "first_seen": "2026-12-14T07:14:15.220719+00:00",
-   "last_seen": "2026-12-14T07:14:15.220719+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 60,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797232455_11": {
-   "title": "Australia remembers Bondi Beach mass shooting a year after tragedy",
-   "link": "https://www.aljazeera.com/news/2026/12/14/australia-remembers-bondi-beach-mass-shooting-a-year-after-tragedy?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "cat": "breaking",
-   "base": 60,
-   "pub": "2026-12-14T00:38:55+00:00",
-   "first_seen": "2026-12-14T07:14:15.220719+00:00",
-   "last_seen": "2026-12-14T07:14:15.220719+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 60,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797232455_15": {
-   "title": "Rain, flash floods, strong winds slamming South before heading up East Coast",
-   "link": "https://6abc.com/story/rain-flash-floods-strong-winds-slamming-south-before-heading-east-coast/20158236/",
-   "sources": [
-    "6abc Action News"
-   ],
-   "cat": "local",
-   "base": 80,
-   "pub": "2026-12-13T20:59:21+00:00",
-   "first_seen": "2026-12-14T07:14:15.220719+00:00",
-   "last_seen": "2026-12-14T07:14:15.220719+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1797232455_16": {
    "title": "\u2018Bull****\u2019: Eagles stars fire back at calls for Nick Sirianni to be fired",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb1l3dnVKVkxxY3lvS2pBZnJhS1V5enk1S3BUaUs1MWJhYXJhZzlLSEdxWG4wcFZnQWg5d3NOdmFvZ0ZVai1KNTkxTHA0UlloSUdoMjFxdmluNEZuVnJ4MnJ0R3QzUXlRTnoyU1RPLU9sbERSb3RoOXFSOGdoakQ4aVJ1TWZNR2lRRVZMYmtvVGpCZ0hIUzB4N2RVX0RxUDcyS1JpaGtPaUxocFlscmpWM3ZwUkkwZ0IwM3E3U2F0NkE?oc=5",
@@ -391,23 +149,6 @@
    "first_seen": "2026-12-14T07:14:15.220719+00:00",
    "last_seen": "2026-12-14T07:14:15.220719+00:00",
    "team": "eagles",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797232455_17": {
-   "title": "Flyers Trade Talk: Top Kraken Prospect Generating Online Buzz",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYXVPVU9kU2x4Q3R3bnduUnNSX2xLaFdNRDZDai0wNkxYWFUyTldHLVdleFBGQzlFWWlYM2pKNEtqMkxlSXJzMm10aUI4aWpDTndvQXZsYUhtZ0ZwV3VscXByZmtlOFVIbkdOb2JOZ2NSd2o2bDZadmNOQWpQN19kSWdsNzloZWYz?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-13T21:47:20+00:00",
-   "first_seen": "2026-12-14T07:14:15.220719+00:00",
-   "last_seen": "2026-12-14T07:14:15.220719+00:00",
-   "team": "flyers",
    "trust": 2,
    "gate": 0,
    "cas": 0,
@@ -441,7 +182,7 @@
    "base": 80,
    "pub": "2026-12-14T06:38:17+00:00",
    "first_seen": "2026-12-14T07:14:15.220719+00:00",
-   "last_seen": "2026-12-15T23:45:15.210001+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -459,7 +200,7 @@
    "base": 80,
    "pub": "2026-12-14T02:16:35+00:00",
    "first_seen": "2026-12-14T07:14:15.220719+00:00",
-   "last_seen": "2026-12-15T23:45:15.210001+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -544,7 +285,7 @@
    "base": 80,
    "pub": "2026-12-13T19:33:17+00:00",
    "first_seen": "2026-12-14T07:14:15.220719+00:00",
-   "last_seen": "2026-12-15T23:45:15.210001+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -598,25 +339,7 @@
    "base": 60,
    "pub": "2026-12-14T22:01:23+00:00",
    "first_seen": "2026-12-15T03:38:06.180308+00:00",
-   "last_seen": "2026-12-15T23:45:15.210001+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 60,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797305886_2": {
-   "title": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
-   "link": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
-   "sources": [
-    "Google News Top Stories",
-    "NPR News"
-   ],
-   "cat": "breaking",
-   "base": 60,
-   "pub": "2026-12-14T06:46:24+00:00",
-   "first_seen": "2026-12-15T03:38:06.180308+00:00",
-   "last_seen": "2026-12-15T03:38:06.180308+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
    "team": null,
    "trust": 3,
    "gate": 60,
@@ -737,7 +460,7 @@
    "base": 80,
    "pub": "2026-12-15T02:01:07+00:00",
    "first_seen": "2026-12-15T03:38:06.180308+00:00",
-   "last_seen": "2026-12-15T23:45:15.210001+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -771,7 +494,7 @@
    "base": 80,
    "pub": "2026-12-14T20:46:28+00:00",
    "first_seen": "2026-12-15T03:38:06.180308+00:00",
-   "last_seen": "2026-12-15T23:45:15.210001+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -788,7 +511,7 @@
    "base": 80,
    "pub": "2026-12-14T13:00:12+00:00",
    "first_seen": "2026-12-15T03:38:06.180308+00:00",
-   "last_seen": "2026-12-15T23:45:15.210001+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
    "team": "sixers",
    "trust": 3,
    "gate": 0,
@@ -851,18 +574,19 @@
    "link": "https://www.teslarati.com/tesla-rolls-out-2026-holiday-update-new-fsd-features-christmas-theming-roadster-game/",
    "sources": [
     "Google News Tesla",
+    "Not a Tesla App",
     "Teslarati"
    ],
    "cat": "tesla",
    "base": 110,
    "pub": "2026-12-14T20:07:17+00:00",
    "first_seen": "2026-12-15T03:38:06.180308+00:00",
-   "last_seen": "2026-12-15T23:45:15.210001+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
    "cas": 0,
-   "changelog": false
+   "changelog": true
   },
   "s1797305886_31": {
    "title": "Elon Musk says when Tesla Full Self-Driving v15.1 will release wide",
@@ -875,7 +599,7 @@
    "base": 80,
    "pub": "2026-12-14T14:31:13+00:00",
    "first_seen": "2026-12-15T03:38:06.180308+00:00",
-   "last_seen": "2026-12-15T23:45:15.210001+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -894,7 +618,7 @@
    "base": 80,
    "pub": "2026-12-14T14:20:09+00:00",
    "first_seen": "2026-12-15T03:38:06.180308+00:00",
-   "last_seen": "2026-12-15T23:45:15.210001+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -912,30 +636,12 @@
    "base": 110,
    "pub": "2026-12-14T19:19:00+00:00",
    "first_seen": "2026-12-15T03:38:06.180308+00:00",
-   "last_seen": "2026-12-15T23:45:15.210001+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
    "cas": 0,
    "changelog": true
-  },
-  "s1797305886_39": {
-   "title": "Tesla Announces Its Launching FSD in Four South American Countries",
-   "link": "https://www.notateslaapp.com/news/5179/tesla-announces-its-launching-fsd-in-four-south-american-countries",
-   "sources": [
-    "Google News Tesla",
-    "Not a Tesla App"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-12-12T14:59:00+00:00",
-   "first_seen": "2026-12-15T03:38:06.180308+00:00",
-   "last_seen": "2026-12-15T03:38:06.180308+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
   },
   "s1797305886_40": {
    "title": "Rivian takes $8,000 off the R1 Quad and throws in its Tesla FSD rival",
@@ -999,7 +705,7 @@
    "base": 110,
    "pub": "2026-12-14T08:10:50+00:00",
    "first_seen": "2026-12-15T03:38:06.180308+00:00",
-   "last_seen": "2026-12-15T23:45:15.210001+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1170,7 +876,7 @@
    "base": 60,
    "pub": "2026-12-15T11:32:52+00:00",
    "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-15T23:45:15.210001+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
    "team": null,
    "trust": 2,
    "gate": 60,
@@ -1188,7 +894,7 @@
    "base": 80,
    "pub": "2026-12-15T22:42:05+00:00",
    "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-15T23:45:15.210001+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
    "team": "phillies",
    "trust": 2,
    "gate": 0,
@@ -1205,7 +911,7 @@
    "base": 60,
    "pub": "2026-12-15T17:11:32+00:00",
    "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-15T23:45:15.210001+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
    "team": null,
    "trust": 2,
    "gate": 60,
@@ -1223,7 +929,7 @@
    "base": 110,
    "pub": "2026-12-15T22:17:01+00:00",
    "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-15T23:45:15.210001+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -1240,7 +946,7 @@
    "base": 80,
    "pub": "2026-12-15T14:38:39+00:00",
    "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-15T23:45:15.210001+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -1258,7 +964,7 @@
    "base": 80,
    "pub": "2026-12-15T13:15:07+00:00",
    "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-15T23:45:15.210001+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -1275,7 +981,7 @@
    "base": 80,
    "pub": "2026-12-15T05:01:00+00:00",
    "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-15T23:45:15.210001+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -1292,7 +998,7 @@
    "base": 80,
    "pub": "2026-12-15T10:00:00+00:00",
    "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-15T23:45:15.210001+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -1310,7 +1016,7 @@
    "base": 110,
    "pub": "2026-12-15T22:15:14+00:00",
    "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-15T23:45:15.210001+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
    "team": "eagles",
    "trust": 3,
    "gate": 0,
@@ -1327,7 +1033,7 @@
    "base": 80,
    "pub": "2026-12-15T16:20:27+00:00",
    "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-15T23:45:15.210001+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
    "team": "sixers",
    "trust": 3,
    "gate": 0,
@@ -1338,13 +1044,14 @@
    "title": "Philadelphia 76ers\u2019 Joel Embiid For Anthony Davis Trade Gets Strong Reaction From NBA Champ",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPLU5hZnluYTk4TDlzSkhOTl9MWUtuME12a1Q5Xzl3Y2tPaXY3cUxSY0sydFNhcnJxcnBOLW1CSVktR3hPbWc3aFhLcWwySjhFUTFNU0d2V3NKMk5YS2QyNEpqVlRKd25iLWo1SnEzOG1rV25XaXdnMUowcVFxa1NxcFJtM0JJZlpFZnNIWFBxNktrYTJtSXc?oc=5",
    "sources": [
+    "Google News Philadelphia",
     "Google News Philly Sports"
    ],
    "cat": "sports",
    "base": 80,
    "pub": "2026-12-15T21:29:18+00:00",
    "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-15T23:45:15.210001+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -1361,7 +1068,7 @@
    "base": 80,
    "pub": "2026-12-15T22:28:00+00:00",
    "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-15T23:45:15.210001+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
    "team": "phillies",
    "trust": 2,
    "gate": 0,
@@ -1372,13 +1079,14 @@
    "title": "QB CHAOS: Jalen Hurts IS DONE with Philadelphia Eagles & Dak Prescott TRADE TALKS for Dallas Cowboys",
    "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNdERRdTlNemhBWUppazE5TXdZb1FFamZlMGZRcGRSbVEyRTB4RFhKRFVZdFNLclNONmlsVzlmakM5eXdjYXVSV3B5MERSSHFvQ3hXb0phYmR0QUsxaWVvT0VOZi14a2F0RnduTk1yMktudkNaVHRtTkVERmF1aHNRdEZhUlE3Y2NESWpZdzQ0al9Pam9tVkxOQ1hOYkVQLXphN1kxWUc5UnF0SDAwWlEzQWFIejVLSHJzUUhtRlMzUl8ydllRcV9DMGFQRFRlaHVsR0NVQV96NGJmS2d0V09fbkpnLXlJa3c3WGIxcW9JRUl3YzFzN3VXV0oxZ2N6VUJOaGJ0UWpLUHE0c3FwTWQ2czNFQ2dfblBlcnZWWndreTVaaEs0M0xOQ25LR1I1bC0tOVE?oc=5",
    "sources": [
+    "Google News Philadelphia",
     "Google News Philly Sports"
    ],
    "cat": "sports",
    "base": 80,
    "pub": "2026-12-15T23:21:00+00:00",
    "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-15T23:45:15.210001+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -1396,7 +1104,7 @@
    "base": 80,
    "pub": "2026-12-15T21:42:00+00:00",
    "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-15T23:45:15.210001+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1414,7 +1122,7 @@
    "base": 80,
    "pub": "2026-12-15T20:35:00+00:00",
    "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-15T23:45:15.210001+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1432,7 +1140,7 @@
    "base": 80,
    "pub": "2026-12-15T15:10:36+00:00",
    "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-15T23:45:15.210001+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1450,7 +1158,7 @@
    "base": 80,
    "pub": "2026-12-15T12:42:18+00:00",
    "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-15T23:45:15.210001+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1467,7 +1175,7 @@
    "base": 80,
    "pub": "2026-12-15T10:33:00+00:00",
    "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-15T23:45:15.210001+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1484,7 +1192,7 @@
    "base": 80,
    "pub": "2026-12-15T18:48:00+00:00",
    "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-15T23:45:15.210001+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1586,7 +1294,163 @@
    "base": 80,
    "pub": "2026-12-15T12:24:20+00:00",
    "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-15T23:45:15.210001+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
+   "team": null,
+   "trust": 3,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797416596_0": {
+   "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
+   "link": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
+   "sources": [
+    "6abc Action News",
+    "NPR News",
+    "PBS NewsHour"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2026-12-16T02:03:40+00:00",
+   "first_seen": "2026-12-16T10:23:16.665535+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
+   "team": null,
+   "trust": 3,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797416596_2": {
+   "title": "Several arrested in Hollywood home invasion as Los Angeles police note increase in burglaries",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcDN5WVM3dEFQeTBjQnZlME5tX0k4N3pSdlhJYl9rMlM5VjZCUzNaRGliamJEWUdQOW9ZVVFscWE1amdZWU41RFJRV01NN29xS2dYcjQySWFCSm1XWmtGMUVxZVZQWEhGOWtfQ2lGZjY2SmZIY3dLWVBYbkU1N2c1dDhQTFJJTWN4TnZCOFBqc2xYOTFjbktJSWpqbWllWjZxMDVtVE9ZNXdsd21meHQyeC1la3I?oc=5",
+   "sources": [
+    "Google News Breaking"
+   ],
+   "cat": "breaking",
+   "base": 120,
+   "pub": "2026-12-16T06:08:27+00:00",
+   "first_seen": "2026-12-16T10:23:16.665535+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 120,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797416596_4": {
+   "title": "Supreme Court won't intervene in fight over transgender athlete policy",
+   "link": "https://www.cbsnews.com/news/supreme-court-declines-intervene-washington-transgender-athlete-policy/",
+   "sources": [
+    "CBS News"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2026-12-16T00:42:00+00:00",
+   "first_seen": "2026-12-16T10:23:16.665535+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797416596_6": {
+   "title": "India coal mine blast death toll rises to 18",
+   "link": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "cat": "breaking",
+   "base": 80,
+   "pub": "2026-12-16T06:55:11+00:00",
+   "first_seen": "2026-12-16T10:23:16.665535+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 18,
+   "changelog": false
+  },
+  "s1797416596_13": {
+   "title": "Eagles\u2019 $98 Million Free-Agent Bust Will Undergo Season-Ending Surgery",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNjRwLXV6TWpUMFFUeFdyczJRUGlHeG0xYlVtUXAxLWZTaGpjdVRKWHphRW1WOUdOOVRBRWZYWWVjamI1Mjk3R08zd0NCbTk5WlpOdjc1MW1fS1VyQUZpZW9BdE9DM3c0akExOGdxb1dVNkVJbG5QZEhvTnNiRUR0VWFDdndUazVw?oc=5",
+   "sources": [
+    "Google News Philadelphia",
+    "Google News Philly Sports"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-12-16T01:04:00+00:00",
+   "first_seen": "2026-12-16T10:23:16.665535+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
+   "team": "eagles",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797416596_14": {
+   "title": "2 dead, 2 injured in shooting at Charleston, South Carolina shopping mall",
+   "link": "https://6abc.com/story/1-dead-shooting-charleston-shopping-mall/20166162/",
+   "sources": [
+    "6abc Action News"
+   ],
+   "cat": "local",
+   "base": 35,
+   "pub": "2026-12-16T04:37:41+00:00",
+   "first_seen": "2026-12-16T10:23:16.665535+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
+   "team": null,
+   "trust": 3,
+   "gate": 0,
+   "cas": 2,
+   "changelog": false
+  },
+  "s1797416596_49": {
+   "title": "Tesla FSD 15.1.2 Is a Getting Great Reviews",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcG84cUF5TmNCVDRDX2xldTRnWXZSeWxrOFJkOWR0cnNuX2xhY1EtTkNFVjNUdmt5YUdsWkxURVR0RlZOSG9uZmF0NUJ3TUstQ1NtdEgtVllVa2NMc0JheFVKNVgyenp5VkpZd2pIWU9mZVQzZHBoclhOdEl3ZWdqNTVrVEVYenZiLWdMVlBmRQ?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-12-15T21:09:21+00:00",
+   "first_seen": "2026-12-16T10:23:16.665535+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797416596_55": {
+   "title": "Elon Musk Reacts As Tesla Secures Major EU Driving Tech Boost With FSD Approval: 'Years Of Intense Effort",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNclExTGVqQmRqc0ljTlQyZmJzNUthbVJuXzBtTFhIbmNXUUN4WHo1MVZGNVFaWmVqOFVlVGt5ekNDNF96bHBPNDZpd1N3U3dkOGZ3Y1A0RlZnMk9xNHdjZVJfWWVwMTZaWm1seWhhWTlmNHFSOWFaYm11ZkM5cEFOOHl5RG5POE9Eck56TlFxeHlZelRpaWNDakxrMHgxM2hBTXV5VXFmQUlOTkx2UmZITmVxdWg1TmE3bVlQLWlXM1FsYlBhclhEdVZqZ3RLeWU5WG9LOENCWUE2YlRpYzFzQUpmQ0FpS05IREVrTA?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-12-16T03:58:46+00:00",
+   "first_seen": "2026-12-16T10:23:16.665535+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797416596_68": {
+   "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+   "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+   "sources": [
+    "TechCrunch AI"
+   ],
+   "cat": "ai",
+   "base": 80,
+   "pub": "2026-12-15T23:48:41+00:00",
+   "first_seen": "2026-12-16T10:23:16.665535+00:00",
+   "last_seen": "2026-12-16T10:23:16.665535+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1604,8 +1468,8 @@
    "modified": ""
   },
   "https://www.pbs.org/newshour/feeds/rss/headlines": {
-   "etag": "W/\"3330b3ee7e5bc44200b2e3ecd2725d1f\"",
-   "modified": "Tue, 15 Dec 2026 23:36:56 GMT"
+   "etag": "W/\"f16304c7edd2789377d3ba0966076ae4\"",
+   "modified": "Wed, 16 Dec 2026 10:17:01 GMT"
   },
   "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1617,15 +1481,15 @@
   },
   "https://www.cbsnews.com/latest/rss/main": {
    "etag": "",
-   "modified": "Tue, 15 Dec 2026 23:40:52 GMT"
+   "modified": "Wed, 16 Dec 2026 10:19:24 GMT"
   },
   "https://abcnews.go.com/abcnews/topstories": {
    "etag": "",
    "modified": ""
   },
   "https://www.aljazeera.com/xml/rss/all.xml": {
-   "etag": "W/\"931e814189dd7e3b2b89a4f7a438c880\"",
-   "modified": "Tue, 15 Dec 2026 23:38:09 GMT"
+   "etag": "W/\"e2db97c078677be0159e049590a94a97\"",
+   "modified": "Wed, 16 Dec 2026 10:17:24 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1633,18 +1497,18 @@
   },
   "https://6abc.com/feed/": {
    "etag": "",
-   "modified": "Tue, 15 Dec 2026 23:45:27 GMT"
+   "modified": "Wed, 16 Dec 2026 10:23:24 GMT"
   },
   "https://whyy.org/feed/": {
-   "etag": "\"4192e4a782966239b5b693d0efb05c96\"",
-   "modified": "Tue, 15 Dec 2026 23:25:27 GMT"
+   "etag": "\"94da04d304115a103e946203cee02cef\"",
+   "modified": "Wed, 16 Dec 2026 00:10:25 GMT"
   },
   "https://www.phillyvoice.com/feed/": {
    "etag": "",
-   "modified": "Tue, 15 Dec 2026 22:48:21 GMT"
+   "modified": "Wed, 16 Dec 2026 01:30:54 GMT"
   },
   "https://www.bleedinggreennation.com/rss/index.xml": {
-   "etag": "W/\"423acd5243e869e6d2d75ac72a116fcc\"",
+   "etag": "W/\"451001d3813f92d61b5e4af588bf7ce1\"",
    "modified": ""
   },
   "https://www.broadstreethockey.com/rss/index.xml": {
@@ -1656,7 +1520,7 @@
    "modified": ""
   },
   "https://www.libertyballers.com/rss/index.xml": {
-   "etag": "W/\"eb06e2cbe1ea623bfdafac9ebabc1a03\"",
+   "etag": "W/\"d3f7cb46e8ab24d423a6ff787876dac4\"",
    "modified": ""
   },
   "https://www.crossingbroad.com/feed/": {
@@ -1668,12 +1532,12 @@
    "modified": ""
   },
   "https://www.teslarati.com/feed/": {
-   "etag": "\"c01d6d6d8ac2c54cd8aac34270c019fa\"",
-   "modified": "Tue, 15 Dec 2026 18:21:48 GMT"
+   "etag": "\"bf6cba25d9ec2104b184f747a51b3cf0\"",
+   "modified": "Wed, 16 Dec 2026 07:13:39 GMT"
   },
   "https://www.notateslaapp.com/rss": {
    "etag": "",
-   "modified": "Tue, 15 Dec 2026 22:45:04 GMT"
+   "modified": "Wed, 16 Dec 2026 00:31:31 GMT"
   },
   "https://electrek.co/feed/": {
    "etag": "W/\"55d1c0483aa2399a934edd6fc5438091\"",
@@ -1688,8 +1552,8 @@
    "modified": ""
   },
   "https://techcrunch.com/category/artificial-intelligence/feed/": {
-   "etag": "W/\"f084d189ad258c0215767dc96533b187\"",
-   "modified": "Tue, 15 Dec 2026 23:35:06 GMT"
+   "etag": "W/\"d4ab6aa4c89863a7d41bc866d5d31dc3\"",
+   "modified": "Wed, 16 Dec 2026 06:50:23 GMT"
   },
   "https://news.google.com/rss/search?q=artificial%20intelligence%20OR%20ChatGPT%20OR%20Claude&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",

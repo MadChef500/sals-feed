@@ -4,7 +4,7 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 23:45:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 10:23:16 +0000</lastBuildDate>
     <ttl>20</ttl>
     <item>
       <title>🦅 Eagles place Jonathan Greenard and Jalyx Hunt on injured reserve</title>
@@ -31,28 +31,20 @@
       <description>Google News Tesla, Not a Tesla App - Dec 15, 03:35 PM ET</description>
     </item>
     <item>
-      <title>🏀 Report: Sixers are a 'team to watch' in Anthony Davis trade talks</title>
-      <link>https://www.phillyvoice.com/sixers-news-76ers-analysis-joel-embiid-anthony-davis-lebron-james-nba-trade-rumors-draft-picks-jaylen-brown/?utm_source=pv-rss&amp;utm_medium=rss&amp;utm_campaign=pv-site</link>
-      <guid isPermaLink="true">https://www.phillyvoice.com/sixers-news-76ers-analysis-joel-embiid-anthony-davis-lebron-james-nba-trade-rumors-draft-picks-jaylen-brown/?utm_source=pv-rss&amp;utm_medium=rss&amp;utm_campaign=pv-site</guid>
-      <pubDate>Tue, 15 Dec 2026 13:15:07 +0000</pubDate>
-      <category>sports</category>
-      <description>Liberty Ballers, PhillyVoice - Dec 15, 08:15 AM ET</description>
-    </item>
-    <item>
-      <title>🤖 Claude now lets you create widgets on iOS and Android</title>
-      <link>https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/</guid>
-      <pubDate>Tue, 15 Dec 2026 12:24:20 +0000</pubDate>
+      <title>🤖 Allstate finally admits massive tech outage was caused by AI-driven cyberattacks</title>
+      <link>https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/</guid>
+      <pubDate>Tue, 15 Dec 2026 23:48:41 +0000</pubDate>
       <category>ai</category>
-      <description>TechCrunch AI - Dec 15, 07:24 AM ET</description>
+      <description>TechCrunch AI - Dec 15, 06:48 PM ET</description>
     </item>
     <item>
-      <title>🏀 Where the Sixers stand heading into the start of NBA trade season</title>
-      <link>https://www.libertyballers.com/76ers-analysis/103839/2026-nba-trade-deadline-sixers-lebron-james-backup-center-joel-embiid-anthony-davis-jalen-smith</link>
-      <guid isPermaLink="true">https://www.libertyballers.com/76ers-analysis/103839/2026-nba-trade-deadline-sixers-lebron-james-backup-center-joel-embiid-anthony-davis-jalen-smith</guid>
-      <pubDate>Tue, 15 Dec 2026 16:20:27 +0000</pubDate>
-      <category>sports</category>
-      <description>Liberty Ballers - Dec 15, 11:20 AM ET</description>
+      <title>🌍 India coal mine blast death toll rises to 18</title>
+      <link>https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss</link>
+      <guid isPermaLink="true">https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss</guid>
+      <pubDate>Wed, 16 Dec 2026 06:55:11 +0000</pubDate>
+      <category>breaking</category>
+      <description>Al Jazeera - Dec 16, 01:55 AM ET</description>
     </item>
   </channel>
 </rss>
