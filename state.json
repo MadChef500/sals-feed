@@ -1,40 +1,5 @@
 {
  "stories": {
-  "s1797232455_19": {
-   "title": "Every Tesla owner with AI4 just got big Robotaxi news from Elon Musk",
-   "link": "https://www.teslarati.com/every-tesla-owner-with-ai4-just-got-big-robotaxi-news-from-elon-musk/",
-   "sources": [
-    "Google News Tesla",
-    "Teslarati"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-12-14T06:38:17+00:00",
-   "first_seen": "2026-12-14T07:14:15.220719+00:00",
-   "last_seen": "2026-12-16T10:23:16.665535+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797305886_29": {
-   "title": "76ers unsurprisingly searching for a backup center on trade market",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUmh3NngzMTZqeksxdEZaTVl1YkFxZW5WSWphWXB4TUJpZEV0NVZxUDVCNDVpUGhnMHN2MDdWTm9qRkNMQkVWT1JGckhpckRrajFpdko5a0lwV1BUQThkQ2YyblJqSlNKN0RKSzhMczEyYWZyMExqWm9OdUVBU0kxTmVXRy1sd0VtM2RqODByOFU1VGluTElyajNuU0ZVZw?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-15T02:42:00+00:00",
-   "first_seen": "2026-12-15T03:38:06.180308+00:00",
-   "last_seen": "2026-12-15T03:38:06.180308+00:00",
-   "team": "sixers",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1797305886_30": {
    "title": "Tesla rolls out 2026 Holiday Update: new FSD features, Christmas theming, Roadster game",
    "link": "https://www.teslarati.com/tesla-rolls-out-2026-holiday-update-new-fsd-features-christmas-theming-roadster-game/",
@@ -47,7 +12,7 @@
    "base": 110,
    "pub": "2026-12-14T20:07:17+00:00",
    "first_seen": "2026-12-15T03:38:06.180308+00:00",
-   "last_seen": "2026-12-17T14:41:32.206961+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -66,7 +31,7 @@
    "base": 110,
    "pub": "2026-12-14T14:31:13+00:00",
    "first_seen": "2026-12-15T03:38:06.180308+00:00",
-   "last_seen": "2026-12-17T14:41:32.206961+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -85,7 +50,7 @@
    "base": 110,
    "pub": "2026-12-14T14:20:09+00:00",
    "first_seen": "2026-12-15T03:38:06.180308+00:00",
-   "last_seen": "2026-12-17T14:41:32.206961+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -326,27 +291,10 @@
    "base": 80,
    "pub": "2026-12-15T22:42:05+00:00",
    "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-17T14:41:32.206961+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
    "team": "phillies",
    "trust": 2,
    "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797378315_9": {
-   "title": "Philadelphia president judge announces candidacy for state Supreme Court - Pennsylvania Capital-Star",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSHEzTTBSeTV2ekktTHdZZHlXQXZLcFJnSWNhbHhqemxvRzBySHlKTF9Md1JPU1FkYnJMb21TZHAzV19nR3pCcGI3cFJrbER6LVpRcG9QVm90dnNQaHNHbDQ2NDZ4V1VJSTlaeEcwOU12WXJSZDNxandaNUQ2Zm5hNElaRTVIbm9kUTgzLUxLYWRKejRta2JXV01aZWFmZS1Ob0c1MVh4U0h0TzFsTE1mZmRHRk5SRFZEekpjY1F5VQ?oc=5",
-   "sources": [
-    "Google News Philadelphia"
-   ],
-   "cat": "breaking",
-   "base": 60,
-   "pub": "2026-12-15T17:11:32+00:00",
-   "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-16T20:00:35.356291+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 60,
    "cas": 0,
    "changelog": false
   },
@@ -396,24 +344,7 @@
    "base": 80,
    "pub": "2026-12-15T13:15:07+00:00",
    "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-17T01:25:14.609347+00:00",
-   "team": "sixers",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797378315_13": {
-   "title": "Every member of the 2026-27 Sixers is now eligible to be traded",
-   "link": "https://www.phillyvoice.com/sixers-news-76ers-analysis-nba-trade-rumors-rules-december-15-ariel-hukporti-anfernee-simons-lebron-james/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "sources": [
-    "PhillyVoice"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-15T05:01:00+00:00",
-   "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-17T01:25:14.609347+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -448,7 +379,7 @@
    "base": 110,
    "pub": "2026-12-15T22:15:14+00:00",
    "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-17T01:25:14.609347+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
    "team": "eagles",
    "trust": 3,
    "gate": 0,
@@ -536,7 +467,7 @@
    "base": 80,
    "pub": "2026-12-15T21:42:00+00:00",
    "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-17T14:41:32.206961+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -554,7 +485,7 @@
    "base": 80,
    "pub": "2026-12-15T20:35:00+00:00",
    "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-17T14:41:32.206961+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -572,7 +503,7 @@
    "base": 80,
    "pub": "2026-12-15T15:10:36+00:00",
    "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-17T14:41:32.206961+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -590,7 +521,7 @@
    "base": 80,
    "pub": "2026-12-15T12:42:18+00:00",
    "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-17T14:41:32.206961+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -608,7 +539,7 @@
    "base": 80,
    "pub": "2026-12-15T10:33:00+00:00",
    "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-17T14:41:32.206961+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -694,7 +625,7 @@
    "base": 80,
    "pub": "2026-12-15T17:23:57+00:00",
    "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-17T14:41:32.206961+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -941,7 +872,7 @@
    "base": 60,
    "pub": "2026-12-16T18:36:37+00:00",
    "first_seen": "2026-12-16T20:00:35.356291+00:00",
-   "last_seen": "2026-12-17T14:41:32.206961+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
    "team": null,
    "trust": 2,
    "gate": 60,
@@ -1011,7 +942,7 @@
    "base": 50,
    "pub": "2026-12-16T16:31:34+00:00",
    "first_seen": "2026-12-16T20:00:35.356291+00:00",
-   "last_seen": "2026-12-17T14:41:32.206961+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1166,7 +1097,7 @@
    "base": 80,
    "pub": "2026-12-16T17:49:08+00:00",
    "first_seen": "2026-12-16T20:00:35.356291+00:00",
-   "last_seen": "2026-12-17T14:41:32.206961+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1184,7 +1115,7 @@
    "base": 80,
    "pub": "2026-12-16T18:58:31+00:00",
    "first_seen": "2026-12-16T20:00:35.356291+00:00",
-   "last_seen": "2026-12-17T14:41:32.206961+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1297,13 +1228,14 @@
    "title": "Tesla Gets Orlando Permit for 88,000-Square-Foot Robotaxi Hub",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMnFDQ1I0RDlDejdmY1RmQUNrM21sQ0FpZjZBNHI3Q3hFb3FuUWw0cVNnZkVoSXBIUllFbUlfV1lWZXowQUg1bFE2ZzAtbk1LbndxTWczZTR5S1JENldiWFpjclVKU19xSVlZbmRrbEduZjg4SDdUR2ZmNEhvRlc3TXZMNGdWY2tEX1dINkEtTHN3NkQ5NnY0MlpyRXo?oc=5",
    "sources": [
-    "Google News Tesla"
+    "Google News Tesla",
+    "Teslarati"
    ],
    "cat": "tesla",
    "base": 80,
    "pub": "2026-12-16T14:16:00+00:00",
    "first_seen": "2026-12-16T20:00:35.356291+00:00",
-   "last_seen": "2026-12-17T14:41:32.206961+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1389,7 +1321,7 @@
    "base": 80,
    "pub": "2026-12-16T21:30:52+00:00",
    "first_seen": "2026-12-17T01:25:14.609347+00:00",
-   "last_seen": "2026-12-17T01:25:14.609347+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -1407,7 +1339,7 @@
    "base": 80,
    "pub": "2026-12-16T23:10:24+00:00",
    "first_seen": "2026-12-17T01:25:14.609347+00:00",
-   "last_seen": "2026-12-17T14:41:32.206961+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1424,7 +1356,7 @@
    "base": 80,
    "pub": "2026-12-16T22:30:49+00:00",
    "first_seen": "2026-12-17T01:25:14.609347+00:00",
-   "last_seen": "2026-12-17T14:41:32.206961+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1560,7 +1492,7 @@
    "base": 80,
    "pub": "2026-12-17T04:38:05+00:00",
    "first_seen": "2026-12-17T07:42:53.741267+00:00",
-   "last_seen": "2026-12-17T14:41:32.206961+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1577,7 +1509,7 @@
    "base": 80,
    "pub": "2026-12-17T05:23:38+00:00",
    "first_seen": "2026-12-17T07:42:53.741267+00:00",
-   "last_seen": "2026-12-17T14:41:32.206961+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1612,7 +1544,7 @@
    "base": 115,
    "pub": "2026-12-17T12:01:58+00:00",
    "first_seen": "2026-12-17T14:41:32.206961+00:00",
-   "last_seen": "2026-12-17T14:41:32.206961+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1648,7 +1580,7 @@
    "base": 80,
    "pub": "2026-12-17T13:30:14+00:00",
    "first_seen": "2026-12-17T14:41:32.206961+00:00",
-   "last_seen": "2026-12-17T14:41:32.206961+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -1665,7 +1597,7 @@
    "base": 80,
    "pub": "2026-12-17T10:30:17+00:00",
    "first_seen": "2026-12-17T14:41:32.206961+00:00",
-   "last_seen": "2026-12-17T14:41:32.206961+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1683,7 +1615,7 @@
    "base": 80,
    "pub": "2026-12-17T14:00:00+00:00",
    "first_seen": "2026-12-17T14:41:32.206961+00:00",
-   "last_seen": "2026-12-17T14:41:32.206961+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
    "team": "phillies",
    "trust": 3,
    "gate": 0,
@@ -1700,7 +1632,7 @@
    "base": 80,
    "pub": "2026-12-17T11:00:00+00:00",
    "first_seen": "2026-12-17T14:41:32.206961+00:00",
-   "last_seen": "2026-12-17T14:41:32.206961+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
    "team": "flyers",
    "trust": 2,
    "gate": 0,
@@ -1734,7 +1666,7 @@
    "base": 80,
    "pub": "2026-12-17T09:22:25+00:00",
    "first_seen": "2026-12-17T14:41:32.206961+00:00",
-   "last_seen": "2026-12-17T14:41:32.206961+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1751,7 +1683,7 @@
    "base": 80,
    "pub": "2026-12-17T13:30:06+00:00",
    "first_seen": "2026-12-17T14:41:32.206961+00:00",
-   "last_seen": "2026-12-17T14:41:32.206961+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1768,7 +1700,7 @@
    "base": 80,
    "pub": "2026-12-17T11:15:22+00:00",
    "first_seen": "2026-12-17T14:41:32.206961+00:00",
-   "last_seen": "2026-12-17T14:41:32.206961+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1785,7 +1717,7 @@
    "base": 80,
    "pub": "2026-12-17T14:28:01+00:00",
    "first_seen": "2026-12-17T14:41:32.206961+00:00",
-   "last_seen": "2026-12-17T14:41:32.206961+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1819,7 +1751,7 @@
    "base": 80,
    "pub": "2026-12-17T08:26:50+00:00",
    "first_seen": "2026-12-17T14:41:32.206961+00:00",
-   "last_seen": "2026-12-17T14:41:32.206961+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1836,7 +1768,7 @@
    "base": 80,
    "pub": "2026-12-15T14:57:35+00:00",
    "first_seen": "2026-12-17T14:41:32.206961+00:00",
-   "last_seen": "2026-12-17T14:41:32.206961+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1853,9 +1785,215 @@
    "base": 80,
    "pub": "2026-12-17T11:48:15+00:00",
    "first_seen": "2026-12-17T14:41:32.206961+00:00",
-   "last_seen": "2026-12-17T14:41:32.206961+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
    "team": null,
    "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797535550_0": {
+   "title": "How MI5 stopped an Iran 'assassination' plot in London",
+   "link": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    "BBC News"
+   ],
+   "cat": "breaking",
+   "base": 120,
+   "pub": "2026-12-17T18:28:09+00:00",
+   "first_seen": "2026-12-17T19:25:50.242855+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
+   "team": null,
+   "trust": 3,
+   "gate": 120,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797535550_9": {
+   "title": "The Temple Owls Have Joined the Philadelphia Flyers in Crafting Their Own Three-Game Win Streak",
+   "link": "https://www.crossingbroad.com/news/temple/the-temple-owls-have-joined-the-philadelphia-flyers-in-crafting-their-own-three-game-win-streak/",
+   "sources": [
+    "Crossing Broad",
+    "Google News Philly Sports"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-12-17T16:56:50+00:00",
+   "first_seen": "2026-12-17T19:25:50.242855+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
+   "team": "flyers",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797535550_14": {
+   "title": "Phillies Should Definitely Avoid This $155 Million Trade",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNTdZc0NiZkVneGNNZ1hodDJBVmlLN1BsRENGOV9feGdJcndISEE4NS1FZTBEc3FFSzdFRlBjdml0Q2xRTlluaXdWcHV2S0RSQW44T040TGVoOU02cEljMm1KN1ctN1lqZ0JlQTVaNE9SczVlQllEOHZURGUwZlo1MlEyaWplTHM4ZEJDNVJCV0dEUWZB?oc=5",
+   "sources": [
+    "Google News Philly Sports"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-12-17T12:00:35+00:00",
+   "first_seen": "2026-12-17T19:25:50.242855+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
+   "team": "phillies",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797535550_20": {
+   "title": "Musk Teases Optimus Will Clean and Charge Tesla Robotaxis by End of 2027",
+   "link": "https://www.notateslaapp.com/news/5214/musk-teases-optimus-will-clean-and-charge-tesla-robotaxis-by-end-of-2027",
+   "sources": [
+    "Not a Tesla App"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-12-17T17:59:00+00:00",
+   "first_seen": "2026-12-17T19:25:50.242855+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
+   "team": null,
+   "trust": 3,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797535550_21": {
+   "title": "Tesla Pulls Robotaxis From 45+ MPH Roads After Cybercab Crash, Dividing Service Areas",
+   "link": "https://www.notateslaapp.com/news/5213/tesla-pulls-robotaxis-from-45-mph-roads-after-cybercab-crash-dividing-service-areas",
+   "sources": [
+    "Google News Tesla",
+    "Not a Tesla App"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-12-17T17:20:00+00:00",
+   "first_seen": "2026-12-17T19:25:50.242855+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
+   "team": null,
+   "trust": 3,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797535550_38": {
+   "title": "Tesla robotaxi school-zone speeding claims concern survey respondents - Austin American-Statesman",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQXzI0b092SmstZUhpNUROQkk4SERSdU9DcXl4NDhSUVRmSEJydnpVMVVqU29aVkdIdnVjNHVqTHAySWtaMFR3aU1fYUtKT3JvZnlkdmczdGlickNGQl9wSHRvWHdDWk1Ebm9qbURtMEYxOTFPMWswXzd4Z2l4QUpJUFZVTWcyeE1fNmc?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-12-17T11:46:30+00:00",
+   "first_seen": "2026-12-17T19:25:50.242855+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797535550_41": {
+   "title": "Tesla's FSD Can See Through Thick Fog Now. Is It Enough to Eliminate Human Drivers?",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ28tMFpGYjRYOXd2YVlJeER0bzZENTdMMW9lUmpZaXktN2liZG4wNWhJZjltRC16R2V0eU5qUDhSa2J5TjZOZWpaQVYtZnROX19HanlYZjRBNEFxSWFhTWJweUp2bVhRQjVWZnJzcnpCZ0V0WktfaENVN2NMTnBmeTY3cTVXQ1Z3OWVpeWQwM24zbUhhaEE?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-12-17T17:46:48+00:00",
+   "first_seen": "2026-12-17T19:25:50.242855+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797535550_45": {
+   "title": "Tesla Moves to Build Robotaxi Lot in San Antonio With Permit Filing",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM1hFRmo4Ti04MGtwdExGQjR5c2FJQnIwVlBpZTR2bEt5NHhybVctYk5JVjduR2NQNmZkZnpTRDNwVFJXVXNZZkJveFR2bF95b2VoeVU4X2k3TGZBYWI1WEhiM0kxc1hjMWg5ejFCZzltcS1CY2V0eXdYSHo0NzlRdVZOWlBTTEhVdmxfTWhqc09YOW15Zll4cVRNTmZpdWhENWpVTzhB?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-12-17T15:25:00+00:00",
+   "first_seen": "2026-12-17T19:25:50.242855+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797535550_51": {
+   "title": "Hyundai adds Tesla Superchargers to European charging service",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV25kUEN6ZkZSX0lWSFNTV001Y3NRTG5XRnNHbFB1aVMtcmdaOWV3OUhJSzU0UVN4dElMZW5wd3BjWlhyUDR6dnMyQ0E5SUZjY3lxZnlTTEtZSGpnejJLNi1BMTJhNko3bUpldk42dTJTaTRKNENhOUk5c2VLTnJCVmxHc0dNNnUyem4yNktLRFVIdldvcjV2VkNvV0dKc3Bl?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 110,
+   "pub": "2026-12-17T16:00:00+00:00",
+   "first_seen": "2026-12-17T19:25:50.242855+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797535550_52": {
+   "title": "How Much Robotaxi Priced Into Tesla",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOY2N0RlNheEE2dldJM3lyNVpmV2NadlNYMld0dmlFMGhhVVNMb0tTNEJsalFxZXlQb0h3RzNtWDNYd1lBUzdBdUN4MjktTG9oaWtRcktzUDI1RlZmVUN4Mk0tOTVWX0MzLWw3d0xzZFhCaXc5Q2RRVXBjNkdOQ1hjQmZmZlo?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-12-17T16:34:22+00:00",
+   "first_seen": "2026-12-17T19:25:50.242855+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797535550_59": {
+   "title": "Mistral takes aim at China\u2019s open AI dominance with two new models",
+   "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "sources": [
+    "TechCrunch AI"
+   ],
+   "cat": "ai",
+   "base": 80,
+   "pub": "2026-12-17T18:29:37+00:00",
+   "first_seen": "2026-12-17T19:25:50.242855+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
+   "team": null,
+   "trust": 3,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797535550_60": {
+   "title": "Claude will now let you trigger tasks and write emails by voice",
+   "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+   "sources": [
+    "TechCrunch AI"
+   ],
+   "cat": "ai",
+   "base": 80,
+   "pub": "2026-12-17T18:00:08+00:00",
+   "first_seen": "2026-12-17T19:25:50.242855+00:00",
+   "last_seen": "2026-12-17T19:25:50.242855+00:00",
+   "team": null,
+   "trust": 3,
    "gate": 0,
    "cas": 0,
    "changelog": false
@@ -1871,8 +2009,8 @@
    "modified": ""
   },
   "https://www.pbs.org/newshour/feeds/rss/headlines": {
-   "etag": "W/\"2885dbfb7f3d6fcdd375c4499c55328b\"",
-   "modified": "Thu, 17 Dec 2026 14:32:53 GMT"
+   "etag": "W/\"1b92fc717939bb65bc69ab13af907cb6\"",
+   "modified": "Thu, 17 Dec 2026 19:18:06 GMT"
   },
   "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1884,15 +2022,15 @@
   },
   "https://www.cbsnews.com/latest/rss/main": {
    "etag": "",
-   "modified": "Thu, 17 Dec 2026 14:36:55 GMT"
+   "modified": "Thu, 17 Dec 2026 19:25:37 GMT"
   },
   "https://abcnews.go.com/abcnews/topstories": {
    "etag": "",
    "modified": ""
   },
   "https://www.aljazeera.com/xml/rss/all.xml": {
-   "etag": "W/\"80e3ac12303a4670c25446f1d80273a6\"",
-   "modified": "Thu, 17 Dec 2026 14:05:30 GMT"
+   "etag": "W/\"10ff54c493531624705bb3ba8825fae1\"",
+   "modified": "Thu, 17 Dec 2026 18:48:23 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1900,18 +2038,18 @@
   },
   "https://6abc.com/feed/": {
    "etag": "",
-   "modified": "Thu, 17 Dec 2026 14:41:56 GMT"
+   "modified": "Thu, 17 Dec 2026 19:26:39 GMT"
   },
   "https://whyy.org/feed/": {
-   "etag": "\"cd95ff7be3916b250d69caabc18c7513\"",
-   "modified": "Thu, 17 Dec 2026 14:24:37 GMT"
+   "etag": "\"87b708b94c4f5e2e2ed55ced942ede48\"",
+   "modified": "Thu, 17 Dec 2026 19:13:20 GMT"
   },
   "https://www.phillyvoice.com/feed/": {
    "etag": "",
-   "modified": "Thu, 17 Dec 2026 14:14:13 GMT"
+   "modified": "Thu, 17 Dec 2026 18:48:52 GMT"
   },
   "https://www.bleedinggreennation.com/rss/index.xml": {
-   "etag": "W/\"f4f4938a7b58e40e78421b917b0e826c\"",
+   "etag": "W/\"d9536f85db599828c3c369aef37078d6\"",
    "modified": ""
   },
   "https://www.broadstreethockey.com/rss/index.xml": {
@@ -1919,32 +2057,32 @@
    "modified": ""
   },
   "https://www.thegoodphight.com/rss/index.xml": {
-   "etag": "W/\"edc516d6a40a2f27a3877ef44af41750\"",
+   "etag": "W/\"affbca29edb5e7949f848e2b32cd2c02\"",
    "modified": ""
   },
   "https://www.libertyballers.com/rss/index.xml": {
-   "etag": "W/\"9455e514982d2696824b88f4ac49cbb4\"",
+   "etag": "W/\"7d9e1a792a3b7e4f2041674994918250\"",
    "modified": ""
   },
   "https://www.crossingbroad.com/feed/": {
-   "etag": "\"6b9f533e046f7beab563769a9de84fcc\"",
-   "modified": "Thu, 17 Dec 2026 14:11:00 GMT"
+   "etag": "\"7c4ef7922b9524354180f54a8847fd11\"",
+   "modified": "Thu, 17 Dec 2026 17:21:37 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia%20Eagles%20OR%20Flyers%20OR%20Phillies%20OR%2076ers&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
    "modified": ""
   },
   "https://www.teslarati.com/feed/": {
-   "etag": "\"17c7ce037e65095b15f8fd92586fa3cb\"",
-   "modified": "Thu, 17 Dec 2026 07:06:39 GMT"
+   "etag": "\"890c6b0a0da8f8052c30e5d4e8be0ff5\"",
+   "modified": "Thu, 17 Dec 2026 19:21:32 GMT"
   },
   "https://www.notateslaapp.com/rss": {
    "etag": "",
-   "modified": "Thu, 17 Dec 2026 14:01:24 GMT"
+   "modified": "Thu, 17 Dec 2026 18:00:05 GMT"
   },
   "https://electrek.co/feed/": {
-   "etag": "W/\"e8d7292d017a2142df3da37529b9a078\"",
-   "modified": "Thu, 17 Dec 2026 14:09:38 GMT"
+   "etag": "W/\"d07fbe14fb74ae4369d3741aeafd08a7\"",
+   "modified": "Thu, 17 Dec 2026 19:00:10 GMT"
   },
   "https://insideevs.com/feed/": {
    "etag": "",
@@ -1955,8 +2093,8 @@
    "modified": ""
   },
   "https://techcrunch.com/category/artificial-intelligence/feed/": {
-   "etag": "W/\"39ba97fb867812428356fe820c2c930d\"",
-   "modified": "Thu, 17 Dec 2026 14:30:30 GMT"
+   "etag": "W/\"cda0dd1c3cf3c25f45f3269df59d1b1f\"",
+   "modified": "Thu, 17 Dec 2026 19:10:46 GMT"
   },
   "https://news.google.com/rss/search?q=artificial%20intelligence%20OR%20ChatGPT%20OR%20Claude&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
