@@ -4,7 +4,7 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 19:25:50 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 23:00:16 +0000</lastBuildDate>
     <ttl>20</ttl>
     <item>
       <title>🌍 How MI5 stopped an Iran 'assassination' plot in London</title>
@@ -15,12 +15,28 @@
       <description>BBC News - Dec 17, 01:28 PM ET</description>
     </item>
     <item>
+      <title>⚡ Musk Teases Optimus Will Clean and Charge Tesla Robotaxis by End of 2027</title>
+      <link>https://www.notateslaapp.com/news/5214/musk-teases-optimus-will-clean-and-charge-tesla-robotaxis-by-end-of-2027</link>
+      <guid isPermaLink="true">https://www.notateslaapp.com/news/5214/musk-teases-optimus-will-clean-and-charge-tesla-robotaxis-by-end-of-2027</guid>
+      <pubDate>Thu, 17 Dec 2026 17:59:00 +0000</pubDate>
+      <category>tesla</category>
+      <description>Google News Tesla, Not a Tesla App - Dec 17, 12:59 PM ET</description>
+    </item>
+    <item>
       <title>⚡ Tesla Pulls Robotaxis From 45+ MPH Roads After Cybercab Crash, Dividing Service Areas</title>
       <link>https://www.notateslaapp.com/news/5213/tesla-pulls-robotaxis-from-45-mph-roads-after-cybercab-crash-dividing-service-areas</link>
       <guid isPermaLink="true">https://www.notateslaapp.com/news/5213/tesla-pulls-robotaxis-from-45-mph-roads-after-cybercab-crash-dividing-service-areas</guid>
       <pubDate>Thu, 17 Dec 2026 17:20:00 +0000</pubDate>
       <category>tesla</category>
       <description>Google News Tesla, Not a Tesla App - Dec 17, 12:20 PM ET</description>
+    </item>
+    <item>
+      <title>🏙️ Threat forces evacuations at Nemours Children's Hospital in Wilmington, Del.</title>
+      <link>https://6abc.com/post/threat-forces-evacuations-nemours-childrens-hospital-wilmington-del/20172841/</link>
+      <guid isPermaLink="true">https://6abc.com/post/threat-forces-evacuations-nemours-childrens-hospital-wilmington-del/20172841/</guid>
+      <pubDate>Thu, 17 Dec 2026 21:40:15 +0000</pubDate>
+      <category>local</category>
+      <description>6abc Action News - Dec 17, 04:40 PM ET</description>
     </item>
     <item>
       <title>🤖 Mistral takes aim at China’s open AI dominance with two new models</title>
@@ -31,12 +47,12 @@
       <description>TechCrunch AI - Dec 17, 01:29 PM ET</description>
     </item>
     <item>
-      <title>⚡ Musk Teases Optimus Will Clean and Charge Tesla Robotaxis by End of 2027</title>
-      <link>https://www.notateslaapp.com/news/5214/musk-teases-optimus-will-clean-and-charge-tesla-robotaxis-by-end-of-2027</link>
-      <guid isPermaLink="true">https://www.notateslaapp.com/news/5214/musk-teases-optimus-will-clean-and-charge-tesla-robotaxis-by-end-of-2027</guid>
-      <pubDate>Thu, 17 Dec 2026 17:59:00 +0000</pubDate>
-      <category>tesla</category>
-      <description>Not a Tesla App - Dec 17, 12:59 PM ET</description>
+      <title>🏀 Report: Haywood Highsmith expected to be traded to Delaware for reunion with Blue Coats</title>
+      <link>https://www.libertyballers.com/76ers-news/103929/report-haywood-highsmith-expected-traded-delaware-for-reunion-with-blue-coats-nba-g-league</link>
+      <guid isPermaLink="true">https://www.libertyballers.com/76ers-news/103929/report-haywood-highsmith-expected-traded-delaware-for-reunion-with-blue-coats-nba-g-league</guid>
+      <pubDate>Thu, 17 Dec 2026 19:43:32 +0000</pubDate>
+      <category>sports</category>
+      <description>Liberty Ballers - Dec 17, 02:43 PM ET</description>
     </item>
     <item>
       <title>⚾ What was one trade that you wish the Phillies made?</title>
