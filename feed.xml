@@ -4,8 +4,16 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 08:27:49 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:15:42 +0000</lastBuildDate>
     <ttl>20</ttl>
+    <item>
+      <title>🌍 At least 14 migrants dead as dinghy hits rocks off Italian island</title>
+      <link>https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&amp;at_campaign=rss</guid>
+      <pubDate>Fri, 18 Dec 2026 11:57:00 +0000</pubDate>
+      <category>breaking</category>
+      <description>BBC News, CBS News - Dec 18, 06:57 AM ET</description>
+    </item>
     <item>
       <title>⚡ Musk Teases Optimus Will Clean and Charge Tesla Robotaxis by End of 2027</title>
       <link>https://www.notateslaapp.com/news/5214/musk-teases-optimus-will-clean-and-charge-tesla-robotaxis-by-end-of-2027</link>
@@ -29,30 +37,6 @@
       <pubDate>Thu, 17 Dec 2026 18:29:37 +0000</pubDate>
       <category>ai</category>
       <description>TechCrunch AI - Dec 17, 01:29 PM ET</description>
-    </item>
-    <item>
-      <title>🏙️ Threat forces evacuations at Nemours Children's Hospital in Wilmington, Del.</title>
-      <link>https://6abc.com/post/threat-forces-evacuations-nemours-childrens-hospital-wilmington-del/20172841/</link>
-      <guid isPermaLink="true">https://6abc.com/post/threat-forces-evacuations-nemours-childrens-hospital-wilmington-del/20172841/</guid>
-      <pubDate>Thu, 17 Dec 2026 21:40:15 +0000</pubDate>
-      <category>local</category>
-      <description>6abc Action News - Dec 17, 04:40 PM ET</description>
-    </item>
-    <item>
-      <title>🏀 Report: Haywood Highsmith expected to be traded to Delaware for reunion with Blue Coats</title>
-      <link>https://www.libertyballers.com/76ers-news/103929/report-haywood-highsmith-expected-traded-delaware-for-reunion-with-blue-coats-nba-g-league</link>
-      <guid isPermaLink="true">https://www.libertyballers.com/76ers-news/103929/report-haywood-highsmith-expected-traded-delaware-for-reunion-with-blue-coats-nba-g-league</guid>
-      <pubDate>Thu, 17 Dec 2026 19:43:32 +0000</pubDate>
-      <category>sports</category>
-      <description>Liberty Ballers - Dec 17, 02:43 PM ET</description>
-    </item>
-    <item>
-      <title>⚾ What was one trade that you wish the Phillies made?</title>
-      <link>https://www.thegoodphight.com/phillies-discussion/90196/what-was-one-trade-that-you-wish-the-phillies-made</link>
-      <guid isPermaLink="true">https://www.thegoodphight.com/phillies-discussion/90196/what-was-one-trade-that-you-wish-the-phillies-made</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
-      <category>sports</category>
-      <description>Google News Philly Sports, The Good Phight - Dec 17, 09:00 AM ET</description>
     </item>
   </channel>
 </rss>
