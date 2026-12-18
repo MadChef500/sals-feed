@@ -4,16 +4,8 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 23:00:16 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 02:19:51 +0000</lastBuildDate>
     <ttl>20</ttl>
-    <item>
-      <title>🌍 How MI5 stopped an Iran 'assassination' plot in London</title>
-      <link>https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&amp;at_campaign=rss</guid>
-      <pubDate>Thu, 17 Dec 2026 18:28:09 +0000</pubDate>
-      <category>breaking</category>
-      <description>BBC News - Dec 17, 01:28 PM ET</description>
-    </item>
     <item>
       <title>⚡ Musk Teases Optimus Will Clean and Charge Tesla Robotaxis by End of 2027</title>
       <link>https://www.notateslaapp.com/news/5214/musk-teases-optimus-will-clean-and-charge-tesla-robotaxis-by-end-of-2027</link>
@@ -31,12 +23,12 @@
       <description>Google News Tesla, Not a Tesla App - Dec 17, 12:20 PM ET</description>
     </item>
     <item>
-      <title>🏙️ Threat forces evacuations at Nemours Children's Hospital in Wilmington, Del.</title>
-      <link>https://6abc.com/post/threat-forces-evacuations-nemours-childrens-hospital-wilmington-del/20172841/</link>
-      <guid isPermaLink="true">https://6abc.com/post/threat-forces-evacuations-nemours-childrens-hospital-wilmington-del/20172841/</guid>
-      <pubDate>Thu, 17 Dec 2026 21:40:15 +0000</pubDate>
-      <category>local</category>
-      <description>6abc Action News - Dec 17, 04:40 PM ET</description>
+      <title>🌍 How MI5 stopped an Iran 'assassination' plot in London</title>
+      <link>https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&amp;at_campaign=rss</guid>
+      <pubDate>Thu, 17 Dec 2026 18:28:09 +0000</pubDate>
+      <category>breaking</category>
+      <description>BBC News - Dec 17, 01:28 PM ET</description>
     </item>
     <item>
       <title>🤖 Mistral takes aim at China’s open AI dominance with two new models</title>
@@ -45,6 +37,14 @@
       <pubDate>Thu, 17 Dec 2026 18:29:37 +0000</pubDate>
       <category>ai</category>
       <description>TechCrunch AI - Dec 17, 01:29 PM ET</description>
+    </item>
+    <item>
+      <title>🏙️ Threat forces evacuations at Nemours Children's Hospital in Wilmington, Del.</title>
+      <link>https://6abc.com/post/threat-forces-evacuations-nemours-childrens-hospital-wilmington-del/20172841/</link>
+      <guid isPermaLink="true">https://6abc.com/post/threat-forces-evacuations-nemours-childrens-hospital-wilmington-del/20172841/</guid>
+      <pubDate>Thu, 17 Dec 2026 21:40:15 +0000</pubDate>
+      <category>local</category>
+      <description>6abc Action News - Dec 17, 04:40 PM ET</description>
     </item>
     <item>
       <title>🏀 Report: Haywood Highsmith expected to be traded to Delaware for reunion with Blue Coats</title>
@@ -63,12 +63,12 @@
       <description>Google News Philly Sports, The Good Phight - Dec 17, 09:00 AM ET</description>
     </item>
     <item>
-      <title>🏙️ After years of hospital closures and service cuts, Redeemer Health bankruptcy stirs fresh fears among Philly-area patients</title>
-      <link>https://whyy.org/articles/redeemer-health-bankruptcy-hospital-abington-twp/</link>
-      <guid isPermaLink="true">https://whyy.org/articles/redeemer-health-bankruptcy-hospital-abington-twp/</guid>
-      <pubDate>Thu, 17 Dec 2026 10:30:17 +0000</pubDate>
-      <category>local</category>
-      <description>WHYY - Dec 17, 05:30 AM ET</description>
+      <title>🌍 Keith Richards' urged Tony Blair to 'stick to your guns' over Iraq invasion</title>
+      <link>https://www.bbc.co.uk/news/articles/crn80qvw9dneo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/crn80qvw9dneo?at_medium=RSS&amp;at_campaign=rss</guid>
+      <pubDate>Thu, 17 Dec 2026 16:05:04 +0000</pubDate>
+      <category>breaking</category>
+      <description>BBC News - Dec 17, 11:05 AM ET</description>
     </item>
   </channel>
 </rss>
