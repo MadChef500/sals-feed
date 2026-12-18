@@ -11,7 +11,7 @@
    "base": 80,
    "pub": "2026-12-15T21:42:00+00:00",
    "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-17T23:00:16.323714+00:00",
+   "last_seen": "2026-12-18T19:46:10.847982+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -30,7 +30,7 @@
    "base": 80,
    "pub": "2026-12-15T20:35:00+00:00",
    "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-18T15:15:42.110120+00:00",
+   "last_seen": "2026-12-18T19:46:10.847982+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -170,7 +170,7 @@
    "base": 80,
    "pub": "2026-12-15T17:23:57+00:00",
    "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-17T23:00:16.323714+00:00",
+   "last_seen": "2026-12-18T19:46:10.847982+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -209,23 +209,6 @@
    "trust": 3,
    "gate": 0,
    "cas": 0,
-   "changelog": false
-  },
-  "s1797416596_14": {
-   "title": "2 dead, 2 injured in shooting at Charleston, South Carolina shopping mall",
-   "link": "https://6abc.com/story/1-dead-shooting-charleston-shopping-mall/20166162/",
-   "sources": [
-    "6abc Action News"
-   ],
-   "cat": "local",
-   "base": 35,
-   "pub": "2026-12-16T04:37:41+00:00",
-   "first_seen": "2026-12-16T10:23:16.665535+00:00",
-   "last_seen": "2026-12-16T10:23:16.665535+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 0,
-   "cas": 2,
    "changelog": false
   },
   "s1797416596_49": {
@@ -277,118 +260,6 @@
    "trust": 3,
    "gate": 0,
    "cas": 0,
-   "changelog": false
-  },
-  "s1797451235_0": {
-   "title": "Man who plotted terror attacks jailed for 20 years",
-   "link": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    "BBC News"
-   ],
-   "cat": "breaking",
-   "base": 120,
-   "pub": "2026-12-16T18:44:57+00:00",
-   "first_seen": "2026-12-16T20:00:35.356291+00:00",
-   "last_seen": "2026-12-17T01:25:14.609347+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 120,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797451235_1": {
-   "title": "Breaking News: The Supreme Court will hear an appeal of an $83.3 million jury award against President Trump for defaming E. Jean Carroll. https://nyti.ms/3YagFYo",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNDNfbV9UTlZvTURZZEhBX2JndDYyQmJvTHFwbTRlcmh3ZHJDZWVvZWRsa1dzbWlKVk1qcTVUM0FPTUtXTm5RSEY5U2JmY29HYUQwY3A0dk9Ya0Y1ekk2YmVMV2cxMUdOejh4VEFGT0dSNllqS09jcm5nTVZ3dEJPQmtDeTBpSkFDLUo2OFl2REhLbThKenA2eHJ4c09ZQjl1djJDb2RrVDRLMXdjeV9od0xsemNDcTNQOVoxNzdZcGdjdlFOaUNtOENhVWZqdF93Y3R3?oc=5",
-   "sources": [
-    "6abc Action News",
-    "CBS News",
-    "Google News Breaking",
-    "Google News Top Stories",
-    "NPR News",
-    "PBS NewsHour"
-   ],
-   "cat": "breaking",
-   "base": 75,
-   "pub": "2026-12-16T15:16:31+00:00",
-   "first_seen": "2026-12-16T20:00:35.356291+00:00",
-   "last_seen": "2026-12-17T14:41:32.206961+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 60,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797451235_5": {
-   "title": "Arkansas Supreme Court Justice Rhonda Wood is resigning",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSTBFb0RkZ3YwZ1M4RmdaVXlsNDk5RFJIVlV3eW1OUEJ3S1VYdGN2SmFZWUxFcXV6d2ZVR3FxUWlhbDBsc2tWZkVkUlZXZGNRM3NkRHhUWVkxcXJQdXd6a3JlTUhBaGo5Si1zSEpqdzdTZDNJc1FuckJtZUFOR3VoN0JLdk9jc044YkNPNWdaekM1Y2ta?oc=5",
-   "sources": [
-    "Google News Breaking",
-    "Google News Top Stories",
-    "PBS NewsHour"
-   ],
-   "cat": "breaking",
-   "base": 60,
-   "pub": "2026-12-16T18:36:37+00:00",
-   "first_seen": "2026-12-16T20:00:35.356291+00:00",
-   "last_seen": "2026-12-18T15:15:42.110120+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 60,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797451235_6": {
-   "title": "Supreme Court will weigh state bans on large-capacity magazines in the latest major gun case",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYkNtR0pjaDZPQ21xXzlfejl1Mm05LVV0T0dtTXJIS3lIYWxfTWpXX3ZqN2lHMlhENGR4azhpWjJhTTZoUTlDak9Ga0xvLXM2aEw4NUZSazBwSktraHhBSDh5M0lBUWx6NlM4c09xTEtRRmNaT3owd1FXUnpjdlVSUXBrNGdxV1U5LVNWTURramdpVGZ1SUFpN0d5b2NXX1B1SV9zX0V5WGhBS3prbkptM3lLa0tPYnNCeWJ2bFZkWWgtbFA3ampxdW1YVDRMbkJkMEdldWpwejVVajA?oc=5",
-   "sources": [
-    "CBS News",
-    "Google News Breaking"
-   ],
-   "cat": "breaking",
-   "base": 60,
-   "pub": "2026-12-16T15:34:44+00:00",
-   "first_seen": "2026-12-16T20:00:35.356291+00:00",
-   "last_seen": "2026-12-17T01:25:14.609347+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 60,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797451235_10": {
-   "title": "Supreme Court tosses finding that Alabama map was discriminatory",
-   "link": "https://www.cbsnews.com/news/supreme-court-alabama-congressional-maps-redistricting/",
-   "sources": [
-    "ABC News",
-    "CBS News",
-    "PBS NewsHour"
-   ],
-   "cat": "breaking",
-   "base": 60,
-   "pub": "2026-12-16T17:05:29+00:00",
-   "first_seen": "2026-12-16T20:00:35.356291+00:00",
-   "last_seen": "2026-12-17T23:00:16.323714+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 60,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797451235_15": {
-   "title": "WATCH:  Poor diets linked to over 7 million deaths worldwide: Study",
-   "link": "https://abcnews.com/video/138969941/",
-   "sources": [
-    "ABC News"
-   ],
-   "cat": "breaking",
-   "base": 50,
-   "pub": "2026-12-16T16:31:34+00:00",
-   "first_seen": "2026-12-16T20:00:35.356291+00:00",
-   "last_seen": "2026-12-18T02:19:51.975167+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 7,
    "changelog": false
   },
   "s1797451235_17": {
@@ -539,7 +410,7 @@
    "base": 80,
    "pub": "2026-12-16T17:49:08+00:00",
    "first_seen": "2026-12-16T20:00:35.356291+00:00",
-   "last_seen": "2026-12-18T08:27:49.914341+00:00",
+   "last_seen": "2026-12-18T19:46:10.847982+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -557,7 +428,7 @@
    "base": 80,
    "pub": "2026-12-16T18:58:31+00:00",
    "first_seen": "2026-12-16T20:00:35.356291+00:00",
-   "last_seen": "2026-12-18T15:15:42.110120+00:00",
+   "last_seen": "2026-12-18T19:46:10.847982+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -677,7 +548,7 @@
    "base": 110,
    "pub": "2026-12-16T14:16:00+00:00",
    "first_seen": "2026-12-16T20:00:35.356291+00:00",
-   "last_seen": "2026-12-18T15:15:42.110120+00:00",
+   "last_seen": "2026-12-18T19:46:10.847982+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -781,7 +652,7 @@
    "base": 80,
    "pub": "2026-12-16T23:10:24+00:00",
    "first_seen": "2026-12-17T01:25:14.609347+00:00",
-   "last_seen": "2026-12-18T15:15:42.110120+00:00",
+   "last_seen": "2026-12-18T19:46:10.847982+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -928,18 +799,19 @@
    "title": "tesla-fsd-v15-1-2-release-notes-landscape",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQlhjU3RkX3htUExCbDMtME9NYnpMekotZnB2T280TXlJUHNmbFVkRGlBODNBZWVzeVB0VWllSG41eUYxWjA2djFiNHJWUmVRdUpjWldzT1FNcUMzc0xTTkt3RGt6Z2pBWGxRRFRENC16RGFTWXM4ZV9Ha1ZjQ0pKUE1Xa2ZZVWNPeHByaG5kXzFYQjZmS1dkVjdqNWJFdWhJUmRVSmw0NlVsaEVOQmRZa2J6VTZySE9GSVJVNFh5dEVJR1J4?oc=5",
    "sources": [
-    "Google News Tesla"
+    "Google News Tesla",
+    "Not a Tesla App"
    ],
    "cat": "tesla",
    "base": 80,
    "pub": "2026-12-17T04:38:05+00:00",
    "first_seen": "2026-12-17T07:42:53.741267+00:00",
-   "last_seen": "2026-12-17T19:25:50.242855+00:00",
+   "last_seen": "2026-12-18T19:46:10.847982+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
    "cas": 0,
-   "changelog": false
+   "changelog": true
   },
   "s1797493373_40": {
    "title": "\u2018No Demand\u2026 No Awareness\u2019: Gary Black Has a Blunt Warning for Tesla Bulls Betting on Robotaxi",
@@ -1057,7 +929,7 @@
    "base": 80,
    "pub": "2026-12-17T14:00:00+00:00",
    "first_seen": "2026-12-17T14:41:32.206961+00:00",
-   "last_seen": "2026-12-18T15:15:42.110120+00:00",
+   "last_seen": "2026-12-18T19:46:10.847982+00:00",
    "team": "phillies",
    "trust": 3,
    "gate": 0,
@@ -1262,7 +1134,7 @@
    "base": 80,
    "pub": "2026-12-17T16:56:50+00:00",
    "first_seen": "2026-12-17T19:25:50.242855+00:00",
-   "last_seen": "2026-12-18T15:15:42.110120+00:00",
+   "last_seen": "2026-12-18T19:46:10.847982+00:00",
    "team": "flyers",
    "trust": 2,
    "gate": 0,
@@ -1297,7 +1169,7 @@
    "base": 80,
    "pub": "2026-12-17T17:59:00+00:00",
    "first_seen": "2026-12-17T19:25:50.242855+00:00",
-   "last_seen": "2026-12-18T08:27:49.914341+00:00",
+   "last_seen": "2026-12-18T19:46:10.847982+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1315,7 +1187,7 @@
    "base": 80,
    "pub": "2026-12-17T17:20:00+00:00",
    "first_seen": "2026-12-17T19:25:50.242855+00:00",
-   "last_seen": "2026-12-18T15:15:42.110120+00:00",
+   "last_seen": "2026-12-18T19:46:10.847982+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1417,7 +1289,7 @@
    "base": 80,
    "pub": "2026-12-17T18:29:37+00:00",
    "first_seen": "2026-12-17T19:25:50.242855+00:00",
-   "last_seen": "2026-12-18T15:15:42.110120+00:00",
+   "last_seen": "2026-12-18T19:46:10.847982+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1434,7 +1306,7 @@
    "base": 80,
    "pub": "2026-12-17T18:00:08+00:00",
    "first_seen": "2026-12-17T19:25:50.242855+00:00",
-   "last_seen": "2026-12-18T15:15:42.110120+00:00",
+   "last_seen": "2026-12-18T19:46:10.847982+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1468,7 +1340,7 @@
    "base": 80,
    "pub": "2026-12-17T19:43:32+00:00",
    "first_seen": "2026-12-17T23:00:16.323714+00:00",
-   "last_seen": "2026-12-18T15:15:42.110120+00:00",
+   "last_seen": "2026-12-18T19:46:10.847982+00:00",
    "team": "sixers",
    "trust": 3,
    "gate": 0,
@@ -1503,7 +1375,7 @@
    "base": 80,
    "pub": "2026-12-17T19:27:56+00:00",
    "first_seen": "2026-12-17T23:00:16.323714+00:00",
-   "last_seen": "2026-12-18T15:15:42.110120+00:00",
+   "last_seen": "2026-12-18T19:46:10.847982+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1514,13 +1386,14 @@
    "title": "Tesla Rolls Out FSD v14 Lite to Older Model 3 and Y in Australia and NZ",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWXdoVWtsM3U3bWRGMnU5SjZveTB6b1J3dmJkVlpUQVYyYW9hZFQzVkJvZXVGRVV2VWNaNk0zNFhJWVM3UlluVlhnUFdJS0s5eVZ6a0Z3SWJWYjFGNlc4U0lEcFloQzdWcVhsRDU4akNYcFdTRWVZWGFVVjlyMjZqVzJVV045Zw?oc=5",
    "sources": [
-    "Google News Tesla"
+    "Google News Tesla",
+    "Not a Tesla App"
    ],
    "cat": "tesla",
    "base": 110,
    "pub": "2026-12-17T20:48:00+00:00",
    "first_seen": "2026-12-17T23:00:16.323714+00:00",
-   "last_seen": "2026-12-18T15:15:42.110120+00:00",
+   "last_seen": "2026-12-18T19:46:10.847982+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1548,13 +1421,14 @@
    "title": "Tesla Robotaxi Trademark Filed in Switzerland",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xblp3RXEzUzAxbHdRd0NaWFZuOWNLVmJNbFUwSm9KXzNnS1VnMGtKMXVIVGRXeENaZ2s3NGRKQTZyRXV3eUxEX2V2WWxwa1Z4dzRTTFpWaTJBdUVfZkRSVWlGQ21oUC1BOXR6WkJGeWk3eUJERkhYR3BHUQ?oc=5",
    "sources": [
-    "Google News Tesla"
+    "Google News Tesla",
+    "Teslarati"
    ],
    "cat": "tesla",
    "base": 80,
    "pub": "2026-12-17T20:20:37+00:00",
    "first_seen": "2026-12-17T23:00:16.323714+00:00",
-   "last_seen": "2026-12-18T08:27:49.914341+00:00",
+   "last_seen": "2026-12-18T19:46:10.847982+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1588,7 +1462,7 @@
    "base": 120,
    "pub": "2026-12-18T01:18:41+00:00",
    "first_seen": "2026-12-18T02:19:51.975167+00:00",
-   "last_seen": "2026-12-18T15:15:42.110120+00:00",
+   "last_seen": "2026-12-18T19:46:10.847982+00:00",
    "team": null,
    "trust": 2,
    "gate": 120,
@@ -1760,7 +1634,7 @@
    "base": 80,
    "pub": "2026-12-18T04:07:16+00:00",
    "first_seen": "2026-12-18T08:27:49.914341+00:00",
-   "last_seen": "2026-12-18T15:15:42.110120+00:00",
+   "last_seen": "2026-12-18T19:46:10.847982+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -1796,7 +1670,7 @@
    "base": 110,
    "pub": "2026-12-16T19:39:04+00:00",
    "first_seen": "2026-12-18T08:27:49.914341+00:00",
-   "last_seen": "2026-12-18T15:15:42.110120+00:00",
+   "last_seen": "2026-12-18T19:46:10.847982+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1865,7 +1739,7 @@
    "base": 95,
    "pub": "2026-12-18T11:57:00+00:00",
    "first_seen": "2026-12-18T15:15:42.110120+00:00",
-   "last_seen": "2026-12-18T15:15:42.110120+00:00",
+   "last_seen": "2026-12-18T19:46:10.847982+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1950,7 +1824,7 @@
    "base": 80,
    "pub": "2026-12-17T16:13:02+00:00",
    "first_seen": "2026-12-18T15:15:42.110120+00:00",
-   "last_seen": "2026-12-18T15:15:42.110120+00:00",
+   "last_seen": "2026-12-18T19:46:10.847982+00:00",
    "team": "sixers",
    "trust": 3,
    "gate": 0,
@@ -1967,7 +1841,7 @@
    "base": 80,
    "pub": "2026-12-18T14:45:52+00:00",
    "first_seen": "2026-12-18T15:15:42.110120+00:00",
-   "last_seen": "2026-12-18T15:15:42.110120+00:00",
+   "last_seen": "2026-12-18T19:46:10.847982+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -1978,13 +1852,14 @@
    "title": "Eagles fans, watch these NFL draft prospects during the College Football Playoff first round",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcXN2MXlkdklBOG1nVFVfbUJkNzdvZkd1Qi02WGtFdVdtUU9WVElTRlVoMEttT2JLYVFhX3pILXhxUndzWkpjNzhiZUZJTlNCWm1NcmNad3lLaFhpQ2R0OEdlM0NDOHpiaWJhY2dseENSTEU5U2NuVjM3UGstS3NRZXJ3TXYwelR6N3gwc2hncXM1TU1OWUV4cHlTQmZTalY3cjRlWENBcF8ySTBMR0ZvNC13Y2UtWlVjc2hDeFVKTG5RdWV6bVZOQmdKeW9Cb3huajVTdXhpVXlFRndjRDB4TTlB?oc=5",
    "sources": [
+    "Bleeding Green Nation",
     "Google News Philly Sports"
    ],
    "cat": "sports",
    "base": 80,
    "pub": "2026-12-18T11:00:00+00:00",
    "first_seen": "2026-12-18T15:15:42.110120+00:00",
-   "last_seen": "2026-12-18T15:15:42.110120+00:00",
+   "last_seen": "2026-12-18T19:46:10.847982+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -2053,7 +1928,7 @@
    "base": 80,
    "pub": "2026-12-18T09:18:37+00:00",
    "first_seen": "2026-12-18T15:15:42.110120+00:00",
-   "last_seen": "2026-12-18T15:15:42.110120+00:00",
+   "last_seen": "2026-12-18T19:46:10.847982+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -2156,8 +2031,8 @@
    "modified": ""
   },
   "https://www.pbs.org/newshour/feeds/rss/headlines": {
-   "etag": "W/\"abb375e941ab495ff81e112206cb098f\"",
-   "modified": "Fri, 18 Dec 2026 15:08:34 GMT"
+   "etag": "W/\"5737faf20fae7f24aa8fe7759e4ed79a\"",
+   "modified": "Fri, 18 Dec 2026 19:38:39 GMT"
   },
   "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -2169,15 +2044,15 @@
   },
   "https://www.cbsnews.com/latest/rss/main": {
    "etag": "",
-   "modified": "Fri, 18 Dec 2026 15:14:01 GMT"
+   "modified": "Fri, 18 Dec 2026 19:44:42 GMT"
   },
   "https://abcnews.go.com/abcnews/topstories": {
    "etag": "",
    "modified": ""
   },
   "https://www.aljazeera.com/xml/rss/all.xml": {
-   "etag": "W/\"5c96b6ce362380e2a9a8d505524a09b5\"",
-   "modified": "Fri, 18 Dec 2026 15:07:10 GMT"
+   "etag": "W/\"fd0321ca63541791994d1ab8f41bb865\"",
+   "modified": "Fri, 18 Dec 2026 19:30:15 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -2185,18 +2060,18 @@
   },
   "https://6abc.com/feed/": {
    "etag": "",
-   "modified": "Fri, 18 Dec 2026 15:16:26 GMT"
+   "modified": "Fri, 18 Dec 2026 19:46:35 GMT"
   },
   "https://whyy.org/feed/": {
-   "etag": "\"540274a43845095f34dae9e32bbf0137\"",
-   "modified": "Fri, 18 Dec 2026 15:13:40 GMT"
+   "etag": "\"e52b91dbbbe287faddf1ca0873612726\"",
+   "modified": "Fri, 18 Dec 2026 19:14:53 GMT"
   },
   "https://www.phillyvoice.com/feed/": {
    "etag": "",
-   "modified": "Fri, 18 Dec 2026 14:48:27 GMT"
+   "modified": "Fri, 18 Dec 2026 18:41:08 GMT"
   },
   "https://www.bleedinggreennation.com/rss/index.xml": {
-   "etag": "W/\"5c8038f75a3b67119f5368a3c3e90aa3\"",
+   "etag": "W/\"49320cad635bebcbc52d06aeb854a0ac\"",
    "modified": ""
   },
   "https://www.broadstreethockey.com/rss/index.xml": {
@@ -2204,32 +2079,32 @@
    "modified": ""
   },
   "https://www.thegoodphight.com/rss/index.xml": {
-   "etag": "W/\"e267f55c8355040f099311befa2aa9b9\"",
+   "etag": "W/\"e9be7ce50dc28f9a775855be6b6dd19d\"",
    "modified": ""
   },
   "https://www.libertyballers.com/rss/index.xml": {
-   "etag": "W/\"6acb4d18a885ca0f210df39bb84a3ab1\"",
+   "etag": "W/\"601298ea17f30f86acbf5aeb31c9125b\"",
    "modified": ""
   },
   "https://www.crossingbroad.com/feed/": {
-   "etag": "\"d01b17c337143964ec3fcadb1de89830\"",
-   "modified": "Fri, 18 Dec 2026 14:45:54 GMT"
+   "etag": "\"6a8985a46587143150194a2766cacb4f\"",
+   "modified": "Fri, 18 Dec 2026 19:23:42 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia%20Eagles%20OR%20Flyers%20OR%20Phillies%20OR%2076ers&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
    "modified": ""
   },
   "https://www.teslarati.com/feed/": {
-   "etag": "\"87ce927da7975901adcf8b3435ae1854\"",
-   "modified": "Fri, 18 Dec 2026 07:00:21 GMT"
+   "etag": "\"629ebaf1713ed2c9142c0153083a7ba4\"",
+   "modified": "Fri, 18 Dec 2026 17:35:41 GMT"
   },
   "https://www.notateslaapp.com/rss": {
    "etag": "",
-   "modified": "Thu, 17 Dec 2026 18:00:54 GMT"
+   "modified": "Fri, 18 Dec 2026 18:13:01 GMT"
   },
   "https://electrek.co/feed/": {
-   "etag": "W/\"be3f7e5d3248682bec50a533f75acfd0\"",
-   "modified": "Fri, 18 Dec 2026 13:59:49 GMT"
+   "etag": "W/\"2ad4617ede27f2788a79b06c0c2b0542\"",
+   "modified": "Fri, 18 Dec 2026 19:29:03 GMT"
   },
   "https://insideevs.com/feed/": {
    "etag": "",
@@ -2240,8 +2115,8 @@
    "modified": ""
   },
   "https://techcrunch.com/category/artificial-intelligence/feed/": {
-   "etag": "W/\"d8b5c4259e7fa8430dd2087d292287fb\"",
-   "modified": "Fri, 18 Dec 2026 14:33:10 GMT"
+   "etag": "W/\"78e70757171b893b3d66b549761c226d\"",
+   "modified": "Fri, 18 Dec 2026 19:45:38 GMT"
   },
   "https://news.google.com/rss/search?q=artificial%20intelligence%20OR%20ChatGPT%20OR%20Claude&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
