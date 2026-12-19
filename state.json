@@ -12,7 +12,7 @@
    "base": 80,
    "pub": "2026-12-16T17:49:08+00:00",
    "first_seen": "2026-12-16T20:00:35.356291+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -168,7 +168,7 @@
    "base": 80,
    "pub": "2026-12-16T23:10:24+00:00",
    "first_seen": "2026-12-17T01:25:14.609347+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -288,7 +288,7 @@
    "base": 80,
    "pub": "2026-12-17T04:38:05+00:00",
    "first_seen": "2026-12-17T07:42:53.741267+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -383,23 +383,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1797518492_11": {
-   "title": "After years of hospital closures and service cuts, Redeemer Health bankruptcy stirs fresh fears among Philly-area patients",
-   "link": "https://whyy.org/articles/redeemer-health-bankruptcy-hospital-abington-twp/",
-   "sources": [
-    "WHYY"
-   ],
-   "cat": "local",
-   "base": 80,
-   "pub": "2026-12-17T10:30:17+00:00",
-   "first_seen": "2026-12-17T14:41:32.206961+00:00",
-   "last_seen": "2026-12-18T08:27:49.914341+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1797518492_12": {
    "title": "What was one trade that you wish the Phillies made?",
    "link": "https://www.thegoodphight.com/phillies-discussion/90196/what-was-one-trade-that-you-wish-the-phillies-made",
@@ -414,40 +397,6 @@
    "last_seen": "2026-12-19T13:39:22.574671+00:00",
    "team": "phillies",
    "trust": 3,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797518492_16": {
-   "title": "Flyers News: Porter Martone, Matvei Michkov powering wins, Coach fired soon?",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWWhQQnVRc29jWWdxcjNiNm0zTVZfNWo1QTM0emtDaVlUdFgyQ1NncC1xRHZWLU9CaFhSUjhBWFBHNVhHcVc5S3c5NWV5dm0yY284VjE2VHNpaU13TWl1aUtwcllUMkNkTk5Hem9CSUFCZHNHcW5Jek1oYzVfU0RoNHlBRC02RlE?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-17T11:00:00+00:00",
-   "first_seen": "2026-12-17T14:41:32.206961+00:00",
-   "last_seen": "2026-12-17T19:25:50.242855+00:00",
-   "team": "flyers",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797518492_17": {
-   "title": "Texans-Eagles Christmas Eve could be a rare prime time game with no playoff implications",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSnhFcUJFV0pWQkNmR1lCT21kdnQwUGRNb0Yxenh1OVF1a0RCeFlVcENweU5YLWVES2dWRVBrUHcwZjNxelM1RVNMam9pRkpxZTJDcVJJR0JIZjhjYjF2YkFEQ0JnV2dxRXVIRUJHQVd2UkdnQ0dKNkNGRDBObWt1QUZwMWRyMnRoRURjYXJTRzc2VXk5YkszcWpQbUtmd2Mxdm9qcEN2TnJIZFM1Y0NSUm5vU3lPT1d3ME5YdEJtMjBfM1pIeWptVS1pT0ZPdEF0SzluQldMMzRpWHlHZWRBNzNCLUY?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-17T11:06:55+00:00",
-   "first_seen": "2026-12-17T14:41:32.206961+00:00",
-   "last_seen": "2026-12-17T14:41:32.206961+00:00",
-   "team": "eagles",
-   "trust": 2,
    "gate": 0,
    "cas": 0,
    "changelog": false
@@ -617,7 +566,7 @@
    "base": 80,
    "pub": "2026-12-17T17:59:00+00:00",
    "first_seen": "2026-12-17T19:25:50.242855+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -635,7 +584,7 @@
    "base": 80,
    "pub": "2026-12-17T17:20:00+00:00",
    "first_seen": "2026-12-17T19:25:50.242855+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -737,7 +686,7 @@
    "base": 80,
    "pub": "2026-12-17T18:29:37+00:00",
    "first_seen": "2026-12-17T19:25:50.242855+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -754,7 +703,7 @@
    "base": 80,
    "pub": "2026-12-17T18:00:08+00:00",
    "first_seen": "2026-12-17T19:25:50.242855+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -841,7 +790,7 @@
    "base": 110,
    "pub": "2026-12-17T20:48:00+00:00",
    "first_seen": "2026-12-17T23:00:16.323714+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -858,7 +807,7 @@
    "base": 110,
    "pub": "2026-12-17T19:30:46+00:00",
    "first_seen": "2026-12-17T23:00:16.323714+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -876,7 +825,7 @@
    "base": 80,
    "pub": "2026-12-17T20:20:37+00:00",
    "first_seen": "2026-12-17T23:00:16.323714+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -893,7 +842,7 @@
    "base": 120,
    "pub": "2026-12-18T01:18:41+00:00",
    "first_seen": "2026-12-18T02:19:51.975167+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
    "team": null,
    "trust": 2,
    "gate": 120,
@@ -961,7 +910,7 @@
    "base": 80,
    "pub": "2026-12-17T22:55:45+00:00",
    "first_seen": "2026-12-18T02:19:51.975167+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -978,7 +927,7 @@
    "base": 80,
    "pub": "2026-12-18T02:00:00+00:00",
    "first_seen": "2026-12-18T02:19:51.975167+00:00",
-   "last_seen": "2026-12-18T23:11:56.135009+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1065,7 +1014,7 @@
    "base": 80,
    "pub": "2026-12-18T04:07:16+00:00",
    "first_seen": "2026-12-18T08:27:49.914341+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -1171,7 +1120,7 @@
    "base": 95,
    "pub": "2026-12-18T11:57:00+00:00",
    "first_seen": "2026-12-18T15:15:42.110120+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1273,7 +1222,7 @@
    "base": 80,
    "pub": "2026-12-18T14:45:52+00:00",
    "first_seen": "2026-12-18T15:15:42.110120+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -1309,7 +1258,7 @@
    "base": 80,
    "pub": "2026-12-18T02:46:00+00:00",
    "first_seen": "2026-12-18T15:15:42.110120+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
    "team": "phillies",
    "trust": 2,
    "gate": 0,
@@ -1344,7 +1293,7 @@
    "base": 80,
    "pub": "2026-12-18T09:10:34+00:00",
    "first_seen": "2026-12-18T15:15:42.110120+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
    "team": "flyers",
    "trust": 2,
    "gate": 0,
@@ -1362,7 +1311,7 @@
    "base": 80,
    "pub": "2026-12-18T09:18:37+00:00",
    "first_seen": "2026-12-18T15:15:42.110120+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1413,7 +1362,7 @@
    "base": 80,
    "pub": "2026-12-18T14:03:28+00:00",
    "first_seen": "2026-12-18T15:15:42.110120+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1517,7 +1466,7 @@
    "base": 80,
    "pub": "2026-12-18T22:52:24+00:00",
    "first_seen": "2026-12-18T23:11:56.135009+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1586,7 +1535,7 @@
    "base": 110,
    "pub": "2026-12-18T07:04:51+00:00",
    "first_seen": "2026-12-18T23:11:56.135009+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1603,7 +1552,7 @@
    "base": 80,
    "pub": "2026-12-18T15:38:00+00:00",
    "first_seen": "2026-12-18T23:11:56.135009+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1741,7 +1690,7 @@
    "base": 80,
    "pub": "2026-12-19T06:18:40+00:00",
    "first_seen": "2026-12-19T07:55:06.870295+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
    "team": "flyers",
    "trust": 2,
    "gate": 0,
@@ -1826,7 +1775,7 @@
    "base": 60,
    "pub": "2026-12-19T10:00:59+00:00",
    "first_seen": "2026-12-19T13:39:22.574671+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
    "team": null,
    "trust": 2,
    "gate": 60,
@@ -1877,7 +1826,7 @@
    "base": 110,
    "pub": "2026-12-19T10:33:24+00:00",
    "first_seen": "2026-12-19T13:39:22.574671+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1895,7 +1844,7 @@
    "base": 80,
    "pub": "2026-12-18T07:00:45+00:00",
    "first_seen": "2026-12-19T13:39:22.574671+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1929,7 +1878,7 @@
    "base": 60,
    "pub": "2026-12-19T17:22:24+00:00",
    "first_seen": "2026-12-19T17:52:41.507765+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
    "team": null,
    "trust": 2,
    "gate": 60,
@@ -1946,7 +1895,7 @@
    "base": 80,
    "pub": "2026-12-19T16:55:21+00:00",
    "first_seen": "2026-12-19T17:52:41.507765+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
    "team": "flyers",
    "trust": 2,
    "gate": 0,
@@ -1964,7 +1913,7 @@
    "base": 80,
    "pub": "2026-12-19T16:22:00+00:00",
    "first_seen": "2026-12-19T17:52:41.507765+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1981,7 +1930,7 @@
    "base": 80,
    "pub": "2026-12-19T16:02:00+00:00",
    "first_seen": "2026-12-19T17:52:41.507765+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1998,7 +1947,7 @@
    "base": 80,
    "pub": "2026-12-19T15:17:20+00:00",
    "first_seen": "2026-12-19T17:52:41.507765+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -2015,7 +1964,7 @@
    "base": 75,
    "pub": "2026-12-19T17:12:11+00:00",
    "first_seen": "2026-12-19T20:37:54.760289+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
    "team": null,
    "trust": 2,
    "gate": 60,
@@ -2032,7 +1981,75 @@
    "base": 80,
    "pub": "2026-12-19T13:50:51+00:00",
    "first_seen": "2026-12-19T20:37:54.760289+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797722853_0": {
+   "title": "Ohio Supreme Court upholds state ban on hormone therapy, puberty blockers for trans youth",
+   "link": "https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth",
+   "sources": [
+    "PBS NewsHour"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2026-12-19T22:46:45+00:00",
+   "first_seen": "2026-12-19T23:27:33.601873+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
+   "team": null,
+   "trust": 3,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797722853_3": {
+   "title": "5 killed, scores hurt after Bangladesh security forces clash with supporters of ex-leader Hasina",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTzl1ODhIVTh1cE9aMW5QbmxseWpKM3pMZE4tcU9rUVhHWnkxbDh2ZkhsaWVrcG1semJyQWNpRmo3MF9MOGEtLWR2dFVNN2NXaGF5dURqLUd3SjRDb0htdUV2Sk5FTDJyZnEtX2UzSGhLQnA5RWUyeXQ3S0xPa2ktWTFMVmFJUUJrVHVodEkzQmswd3J0NUNLNEZnQQ?oc=5",
+   "sources": [
+    "Google News Top Stories"
+   ],
+   "cat": "breaking",
+   "base": 65,
+   "pub": "2026-12-19T16:15:00+00:00",
+   "first_seen": "2026-12-19T23:27:33.601873+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 5,
+   "changelog": false
+  },
+  "s1797722853_13": {
+   "title": "The Flyers could circle back on a Mason McTavish trade",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYVVNaVV0Tmk0ZnkxaXJMOXhFejVwSkRYOUFTcnVSTzE1WnI3NXM2RWJmSF9BX0ZwVFlWeXZjQXZOZVlGS3RXTHdFZEJxZHJfVTNfX1V5R2NsdVZ0TnpIWEs4RGpsM3hyUzhrbTB1YlVUR0cwTjEzMzBtWTdLdE1acEgzbGZuX1FaYTVvR1dQUWJKalE5Y29SVzNR?oc=5",
+   "sources": [
+    "Google News Philly Sports"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-12-19T13:42:42+00:00",
+   "first_seen": "2026-12-19T23:27:33.601873+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
+   "team": "flyers",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797722853_35": {
+   "title": "Tesla's 'Full Self-Driving' still expects you to watch the road the whole time",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb1JuTVNnaVJDY2Z4ejN4bDIxRnVaV3pnTjJCVzV4NklZUlJJZjBYNzFtek1NY2hqbFY1ZUhEVkFuRVIyVGdZNGwxNHdWdTlGejdKN2I4M2ZMdVIxM0FmSGN5M3Q5RDN1RDRDd1pXbEp3X2pCZXlIUUozaTZBR0RNWU85YldTaGxIcjNBcTNsWnA?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-12-19T20:52:32+00:00",
+   "first_seen": "2026-12-19T23:27:33.601873+00:00",
+   "last_seen": "2026-12-19T23:27:33.601873+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -2050,8 +2067,8 @@
    "modified": ""
   },
   "https://www.pbs.org/newshour/feeds/rss/headlines": {
-   "etag": "W/\"06a6a1763c5353a1e45423181d1168c4\"",
-   "modified": "Sat, 19 Dec 2026 20:28:51 GMT"
+   "etag": "W/\"e71c39ddebe164e201309fad1a001d12\"",
+   "modified": "Sat, 19 Dec 2026 23:13:35 GMT"
   },
   "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -2063,15 +2080,15 @@
   },
   "https://www.cbsnews.com/latest/rss/main": {
    "etag": "",
-   "modified": "Sat, 19 Dec 2026 20:35:15 GMT"
+   "modified": "Sat, 19 Dec 2026 23:23:40 GMT"
   },
   "https://abcnews.go.com/abcnews/topstories": {
    "etag": "",
    "modified": ""
   },
   "https://www.aljazeera.com/xml/rss/all.xml": {
-   "etag": "W/\"64fc9a98802a375ca733f7325385b4f2\"",
-   "modified": "Sat, 19 Dec 2026 20:13:56 GMT"
+   "etag": "W/\"9a71d72c34d3872ec6e416293761efbb\"",
+   "modified": "Sat, 19 Dec 2026 22:50:07 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -2079,7 +2096,7 @@
   },
   "https://6abc.com/feed/": {
    "etag": "",
-   "modified": "Sat, 19 Dec 2026 20:38:08 GMT"
+   "modified": "Sat, 19 Dec 2026 23:27:39 GMT"
   },
   "https://whyy.org/feed/": {
    "etag": "\"c86c8ca60eddee450b3ad204bb89e971\"",
@@ -2087,10 +2104,10 @@
   },
   "https://www.phillyvoice.com/feed/": {
    "etag": "",
-   "modified": "Sat, 19 Dec 2026 18:54:27 GMT"
+   "modified": "Sat, 19 Dec 2026 22:49:01 GMT"
   },
   "https://www.bleedinggreennation.com/rss/index.xml": {
-   "etag": "W/\"5f1935b3273b141b38978ff28783e220\"",
+   "etag": "W/\"b3efbf9286948faa43798d29b64d2b2a\"",
    "modified": ""
   },
   "https://www.broadstreethockey.com/rss/index.xml": {
@@ -2102,12 +2119,12 @@
    "modified": ""
   },
   "https://www.libertyballers.com/rss/index.xml": {
-   "etag": "W/\"601298ea17f30f86acbf5aeb31c9125b\"",
+   "etag": "W/\"3aa0ee88037bc4ef071744092c248c28\"",
    "modified": ""
   },
   "https://www.crossingbroad.com/feed/": {
-   "etag": "\"547511ce9f96fcb1c41d852130358ab4\"",
-   "modified": "Sat, 19 Dec 2026 20:00:00 GMT"
+   "etag": "\"585ed06a16b61daa6a520582cfde7091\"",
+   "modified": "Sat, 19 Dec 2026 21:56:50 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia%20Eagles%20OR%20Flyers%20OR%20Phillies%20OR%2076ers&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -2119,7 +2136,7 @@
   },
   "https://www.notateslaapp.com/rss": {
    "etag": "",
-   "modified": "Sat, 19 Dec 2026 18:46:12 GMT"
+   "modified": "Sat, 19 Dec 2026 19:01:07 GMT"
   },
   "https://electrek.co/feed/": {
    "etag": "W/\"72d497ccd6b643f4b9629a2aa71c1cba\"",
@@ -2134,8 +2151,8 @@
    "modified": ""
   },
   "https://techcrunch.com/category/artificial-intelligence/feed/": {
-   "etag": "W/\"317479171c7a6d27b53570c92566f6dd\"",
-   "modified": "Sat, 19 Dec 2026 20:10:30 GMT"
+   "etag": "W/\"a4a995d04b8d5b42c583961c9fbfcb9f\"",
+   "modified": "Sat, 19 Dec 2026 22:35:20 GMT"
   },
   "https://news.google.com/rss/search?q=artificial%20intelligence%20OR%20ChatGPT%20OR%20Claude&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
