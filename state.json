@@ -30,65 +30,12 @@
    "base": 80,
    "pub": "2026-12-15T20:35:00+00:00",
    "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-19T02:11:16.525370+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
    "cas": 0,
    "changelog": true
-  },
-  "s1797378315_41": {
-   "title": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
-   "link": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/",
-   "sources": [
-    "Electrek",
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-12-15T15:10:36+00:00",
-   "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-18T08:27:49.914341+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797378315_47": {
-   "title": "Tesla Receives Crucial Approval to Launch FSD Tech in Europe After Changing Name to \u2018TAD\u2019",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ0JTMTNmN2pCSzNqVHNjbnFjYV9rWkNUbHUxYW91WThVUTRRUU9uUGg3WGxnbUN5WWpVR2V2dlp3TUJrY0luOTF3OFFaMURhWVFoZTdyRzkxWE5aako3NTFiel9XYklINmNWV2d0Ri1jdmFfM0pfSmRmZFVWQzh6cThUN3VyZ0s0dnhXeC1WTjR6Zw?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-12-15T18:48:00+00:00",
-   "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-16T10:23:16.665535+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797378315_63": {
-   "title": "Elon Musk Responds After Tesla\u2019s FSD Trial Starts on Old Software",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcHpKbnZtY0pxejZ6MWZnX2p5eEdQaENuX194MHA4bjlfM0dOSXk3TkllTnZ6MHpQbEpuVDlVUzNXcjdneWFKOHdDRVFLcUUwaEdOX2hLb04ySTZYeVhtV2VQREw0ZW81V2pYQWZuMF9kWllsNG5LdUlEeWUwQ2ZjQWo0Yy1nQQ?oc=5",
-   "sources": [
-    "Google News Tesla",
-    "Not a Tesla App"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-12-15T17:23:57+00:00",
-   "first_seen": "2026-12-15T23:45:15.210001+00:00",
-   "last_seen": "2026-12-18T23:11:56.135009+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
   },
   "s1797416596_49": {
    "title": "Tesla FSD 15.1.2 Is a Getting Great Reviews",
@@ -141,91 +88,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1797451235_17": {
-   "title": "Person killed after being struck by SEPTA Broad Street Line train at Lombard-South station in Philadelphia",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSV9aY1NjbzVyTXJpS1JGaUpQWlJBVkJBWEM5RklhYzctNE9PSlJma3k2dlNnUWk2eUVTRTdLTWhBQTVaQWJkdzh1Q3FCNFh0c3BrZWZPbGV3a193ZnBORGs4bDA3NExvNi1Md3pxRjc2c0U4SHRRa2w5enlxenJtTllkNDBHbElteXJiM2U3OThHWW5hdHhlTWt1SzlSRFJzRV9FajNNZjVvSXE4Y21PR0NodjByZXpXTW1tSUM0Vm7SAcYBQVVfeXFMTmYybnlXenRlUDdzU0FHRldtYkN3TUc1NjFvV2pUcllWWW9mOVY2RUhwZ2FpQUpzLU92R2tSbi1HSGQ5NG05Tm1kTnA2ZDZCSWFaQjJfOTlTY0VvM3FKYUZNU08zRXNwTFVBRnNTZVk1cGdNT0ZHSXJxQmtwVk9UN2xfU2VNdFpmTjRBaHlJYkxHaWJUNldPd0lzbEVEeDlDY0ZIX2ZLTlZBQ0hkdzZmekNIMVM0MkQzX1phdXRneWlYanZtckdB?oc=5",
-   "sources": [
-    "Google News Philadelphia"
-   ],
-   "cat": "local",
-   "base": 80,
-   "pub": "2026-12-16T15:35:57+00:00",
-   "first_seen": "2026-12-16T20:00:35.356291+00:00",
-   "last_seen": "2026-12-17T14:41:32.206961+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797451235_34": {
-   "title": "Phillies Hit a Home Run With Francisco Renteria Signing",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY1RSeDdtMUkzOUxzRHRkcENYNzNRdktaT2hfRXc4cmpNSWwyTnlIM2xQa0k3eEM3NTlrczVKek5DV2xSRE1vbk9nS25uOUdxWmpfLWduTEU0WlNvREgwbnZOR3NnbUtRZWlfRWtfMDFnenJmdkpZVlRKM0phcEx5S24xbTdNRG1qZXVHeg?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-16T15:00:05+00:00",
-   "first_seen": "2026-12-16T20:00:35.356291+00:00",
-   "last_seen": "2026-12-16T20:00:35.356291+00:00",
-   "team": "phillies",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797451235_36": {
-   "title": "The 76ers need Jaylen Brown back just to quiet the trade drama",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeEU5MG1DT0h2RHRnNURicWpJbk8tV0RHQUhiOGVRWnQ1TmNGd3RWVzhoWTlLR2h6dmlYQVdiQXc4YnBYRlBZalBlQ0NXY2gzbVAycVZaQUh4Q1NJSV9DNFhOOGRhSDY5VEJRNlp5YThJcWRkSG9rQ0drYndKNlBoVlE2dkRmelJ5LUlPTTNiaURIUQ?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-16T15:00:00+00:00",
-   "first_seen": "2026-12-16T20:00:35.356291+00:00",
-   "last_seen": "2026-12-16T20:00:35.356291+00:00",
-   "team": "sixers",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797451235_39": {
-   "title": "Can anything save the Sixers from their losing streak?",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaVJ1bTFmTnZNaTZkQWZEU0dFMWZXMWoxY3dmQkVQVDR1bUhSZkVBZ2V1WnUySTlZamRWdkU2NHFQbS1RSXNsX2ZoOTBGVVdzU3JkVEowODhHZmpad05za3FET2NyQ2cxODhncnNPT1RtNVAxYjFNaHNpSHMtQm5IbnVTNHR2eUZfNUZ3Rmk1Y2FkSWZzcWc3QVJIQ3c5Rk1iTGRUODJWZWZ1b1hZeEZEbnRTN0ZESUFnbVkteWlCb0NHSmNmSWJXTHI4SlBZRWxfWHZCYmwtTTdtZ9IB4gFBVV95cUxQOE9zZ3Z6cVF2Z0R2R09PUHk2aVItajRIeHp6eWlrMXVocVNwb29Jbmdadm51UjNTZEJkZndnWXRNQU4zM0hWNUJsRmFPTUE2WVBQVmFSMVVhNV9JeHFHNS0tZzNkUVduMXBnZVJlYkV6MFkwc2dPZEdaS1JiaE1SeEdlem1zaWVkanl0NDNUOHhfV3paeXJLaHdWcXJySVFPeGJQR3FKMkkwd25ETXA0SzZSS2FsRWgtUnhqOTNwSEpaZmRJblF4bkdRclQ1Qlk4dXRHQnBldWdmRU50c0xid3hR?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-16T15:32:19+00:00",
-   "first_seen": "2026-12-16T20:00:35.356291+00:00",
-   "last_seen": "2026-12-16T20:00:35.356291+00:00",
-   "team": "sixers",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797451235_40": {
-   "title": "A.J. Epenesa signs with Eagles",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUnVVRlBBd0RBY0Q2OHpBUE5Kbzl2dEtPanpFQkYtZjkwNFV6bGViLWxDbzd3YXFCbEJ0VTMtejN5QlVCYVhydUZ4VlBDWUtFRzNfeDFzSElLbXRTdTZhOWNNVmNVNlNvVzdkM01BdkxpWDA2anVHUXJhX0lfMW5tS2Fn0gGHAUFVX3lxTE1tU1NUM295aEptVEJxbWc4MnZxSGtvQ2NZbXFpT3R3bU9NNGFWeEpySExjYlZHZE5iUXhsc2IzeTRuZTZZSEU2RjVQN0VaOWxkX001cWJXcjlnVnlmaEYtU3BocU1PQ1I0MW5OZVZIOEpYN2E0QkV3ajgxdFVIZDVnemxzYXhyYw?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-16T16:36:47+00:00",
-   "first_seen": "2026-12-16T20:00:35.356291+00:00",
-   "last_seen": "2026-12-16T20:00:35.356291+00:00",
-   "team": "eagles",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1797451235_43": {
    "title": "Tesla looks to transition its ride-hailing service into a Robotaxi in California",
    "link": "https://www.teslarati.com/tesla-looks-transition-ride-hailing-service-into-robotaxi-california/",
@@ -256,7 +118,7 @@
    "base": 80,
    "pub": "2026-12-16T18:58:31+00:00",
    "first_seen": "2026-12-16T20:00:35.356291+00:00",
-   "last_seen": "2026-12-19T02:11:16.525370+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -290,7 +152,7 @@
    "base": 80,
    "pub": "2026-12-16T15:46:00+00:00",
    "first_seen": "2026-12-16T20:00:35.356291+00:00",
-   "last_seen": "2026-12-19T02:11:16.525370+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -428,7 +290,7 @@
    "base": 80,
    "pub": "2026-12-16T23:10:24+00:00",
    "first_seen": "2026-12-17T01:25:14.609347+00:00",
-   "last_seen": "2026-12-19T02:11:16.525370+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -445,7 +307,7 @@
    "base": 80,
    "pub": "2026-12-16T22:30:49+00:00",
    "first_seen": "2026-12-17T01:25:14.609347+00:00",
-   "last_seen": "2026-12-18T23:11:56.135009+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -582,7 +444,7 @@
    "base": 80,
    "pub": "2026-12-17T05:23:38+00:00",
    "first_seen": "2026-12-17T07:42:53.741267+00:00",
-   "last_seen": "2026-12-19T02:11:16.525370+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -617,7 +479,7 @@
    "base": 115,
    "pub": "2026-12-17T12:01:58+00:00",
    "first_seen": "2026-12-17T14:41:32.206961+00:00",
-   "last_seen": "2026-12-19T02:11:16.525370+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -653,7 +515,7 @@
    "base": 80,
    "pub": "2026-12-17T13:30:14+00:00",
    "first_seen": "2026-12-17T14:41:32.206961+00:00",
-   "last_seen": "2026-12-19T02:11:16.525370+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -824,24 +686,7 @@
    "base": 80,
    "pub": "2026-12-17T08:26:50+00:00",
    "first_seen": "2026-12-17T14:41:32.206961+00:00",
-   "last_seen": "2026-12-19T02:11:16.525370+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797518492_60": {
-   "title": "Tesla gets the green light for FSD rollout in Europe",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWGF0ZFdSMnA4Qko2MjV3ei1QUkFyRzFHTnlmNE44WjZQSDZaOEw2TkY1M3NVdjFQLXBYUXJCWFJYa2xneDhVWUNrbl9QZy1oeDN1U3N5YzVDZWphQlJvWVZVX1JSdVRhQklGRDl1UERfd0lFcjNUUWMyUWs0c0R2YzVjZkh5STBzdEJxVDJiZGN0WmRNYzlaOHBn?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-12-15T14:57:35+00:00",
-   "first_seen": "2026-12-17T14:41:32.206961+00:00",
-   "last_seen": "2026-12-17T19:25:50.242855+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -893,7 +738,7 @@
    "base": 80,
    "pub": "2026-12-17T16:56:50+00:00",
    "first_seen": "2026-12-17T19:25:50.242855+00:00",
-   "last_seen": "2026-12-19T02:11:16.525370+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
    "team": "flyers",
    "trust": 2,
    "gate": 0,
@@ -946,7 +791,7 @@
    "base": 80,
    "pub": "2026-12-17T17:20:00+00:00",
    "first_seen": "2026-12-17T19:25:50.242855+00:00",
-   "last_seen": "2026-12-19T02:11:16.525370+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1048,7 +893,7 @@
    "base": 80,
    "pub": "2026-12-17T18:29:37+00:00",
    "first_seen": "2026-12-17T19:25:50.242855+00:00",
-   "last_seen": "2026-12-19T02:11:16.525370+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1065,7 +910,7 @@
    "base": 80,
    "pub": "2026-12-17T18:00:08+00:00",
    "first_seen": "2026-12-17T19:25:50.242855+00:00",
-   "last_seen": "2026-12-19T02:11:16.525370+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1152,7 +997,7 @@
    "base": 110,
    "pub": "2026-12-17T20:48:00+00:00",
    "first_seen": "2026-12-17T23:00:16.323714+00:00",
-   "last_seen": "2026-12-19T02:11:16.525370+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1169,7 +1014,7 @@
    "base": 110,
    "pub": "2026-12-17T19:30:46+00:00",
    "first_seen": "2026-12-17T23:00:16.323714+00:00",
-   "last_seen": "2026-12-19T02:11:16.525370+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1187,7 +1032,7 @@
    "base": 80,
    "pub": "2026-12-17T20:20:37+00:00",
    "first_seen": "2026-12-17T23:00:16.323714+00:00",
-   "last_seen": "2026-12-19T02:11:16.525370+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1221,7 +1066,7 @@
    "base": 120,
    "pub": "2026-12-18T01:18:41+00:00",
    "first_seen": "2026-12-18T02:19:51.975167+00:00",
-   "last_seen": "2026-12-19T02:11:16.525370+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
    "team": null,
    "trust": 2,
    "gate": 120,
@@ -1255,7 +1100,7 @@
    "base": 80,
    "pub": "2026-12-17T23:11:44+00:00",
    "first_seen": "2026-12-18T02:19:51.975167+00:00",
-   "last_seen": "2026-12-18T23:11:56.135009+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -1289,7 +1134,7 @@
    "base": 80,
    "pub": "2026-12-17T22:55:45+00:00",
    "first_seen": "2026-12-18T02:19:51.975167+00:00",
-   "last_seen": "2026-12-19T02:11:16.525370+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1359,7 +1204,7 @@
    "base": 35,
    "pub": "2026-12-18T04:38:45+00:00",
    "first_seen": "2026-12-18T08:27:49.914341+00:00",
-   "last_seen": "2026-12-19T02:11:16.525370+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1430,7 +1275,7 @@
    "base": 110,
    "pub": "2026-12-16T19:39:04+00:00",
    "first_seen": "2026-12-18T08:27:49.914341+00:00",
-   "last_seen": "2026-12-19T02:11:16.525370+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1619,7 +1464,7 @@
    "base": 80,
    "pub": "2026-12-18T11:00:00+00:00",
    "first_seen": "2026-12-18T15:15:42.110120+00:00",
-   "last_seen": "2026-12-19T02:11:16.525370+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -1630,13 +1475,14 @@
    "title": "Philadelphia Phillies Suddenly Signs 27-Year-Old Former Orioles Outfielder",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ0hfeGM0TnFrOE5GQmJpeHJrN1FScFh0TFdTSXNvR2tta1ZwR3MzQV8yLVdmakl2XzhNTS0wZjhEaGFLZTJVX3V3dXBXVXN6Zk9Bbkl1aDFMMHZtMDZfWUlyRzNJc21taGlVSll4RHVkaER4MHlLdVBYSWhKbVBNb3JjakRQeGRRdTZPZ2c2ZW11Y21tdXBV?oc=5",
    "sources": [
+    "Google News Philadelphia",
     "Google News Philly Sports"
    ],
    "cat": "sports",
    "base": 80,
    "pub": "2026-12-18T02:46:00+00:00",
    "first_seen": "2026-12-18T15:15:42.110120+00:00",
-   "last_seen": "2026-12-18T23:11:56.135009+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
    "team": "phillies",
    "trust": 2,
    "gate": 0,
@@ -1653,7 +1499,7 @@
    "base": 80,
    "pub": "2026-12-18T14:41:10+00:00",
    "first_seen": "2026-12-18T15:15:42.110120+00:00",
-   "last_seen": "2026-12-19T02:11:16.525370+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
    "team": "phillies",
    "trust": 2,
    "gate": 0,
@@ -1664,13 +1510,14 @@
    "title": "Flyers take on the Red Wings on 3-game winning streak",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR3lpMkFvREtSd2x5bFkyTF9sWmFZS25fb2FIZ0E5Tnc4QmsxTkZ5NkRmb1BoQUpCMnFkVUMwOWx6YzZlMXVLT2hoM0FjZnUwaFZBVXh6OTBlRXowZ0xRZmVyWHRUSUVKX05LU0tneHpOSEtxZ01GeDVTcFdXV0hwMTUtdlFkSWFwNEZvbVdPRkFJNWU3NlE?oc=5",
    "sources": [
+    "Google News Philadelphia",
     "Google News Philly Sports"
    ],
    "cat": "sports",
    "base": 80,
    "pub": "2026-12-18T09:10:34+00:00",
    "first_seen": "2026-12-18T15:15:42.110120+00:00",
-   "last_seen": "2026-12-18T15:15:42.110120+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
    "team": "flyers",
    "trust": 2,
    "gate": 0,
@@ -1688,7 +1535,7 @@
    "base": 80,
    "pub": "2026-12-18T09:18:37+00:00",
    "first_seen": "2026-12-18T15:15:42.110120+00:00",
-   "last_seen": "2026-12-19T02:11:16.525370+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1739,7 +1586,7 @@
    "base": 80,
    "pub": "2026-12-18T14:03:28+00:00",
    "first_seen": "2026-12-18T15:15:42.110120+00:00",
-   "last_seen": "2026-12-19T02:11:16.525370+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1791,7 +1638,7 @@
    "base": 60,
    "pub": "2026-12-18T22:43:46+00:00",
    "first_seen": "2026-12-18T23:11:56.135009+00:00",
-   "last_seen": "2026-12-19T02:11:16.525370+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
    "team": null,
    "trust": 3,
    "gate": 60,
@@ -1843,7 +1690,7 @@
    "base": 80,
    "pub": "2026-12-18T22:52:24+00:00",
    "first_seen": "2026-12-18T23:11:56.135009+00:00",
-   "last_seen": "2026-12-19T02:11:16.525370+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1860,7 +1707,7 @@
    "base": 80,
    "pub": "2026-12-18T22:00:01+00:00",
    "first_seen": "2026-12-18T23:11:56.135009+00:00",
-   "last_seen": "2026-12-19T02:11:16.525370+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
    "team": "phillies",
    "trust": 2,
    "gate": 0,
@@ -1877,7 +1724,7 @@
    "base": 80,
    "pub": "2026-12-18T14:37:00+00:00",
    "first_seen": "2026-12-18T23:11:56.135009+00:00",
-   "last_seen": "2026-12-19T02:11:16.525370+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -1928,7 +1775,7 @@
    "base": 80,
    "pub": "2026-12-18T15:38:00+00:00",
    "first_seen": "2026-12-18T23:11:56.135009+00:00",
-   "last_seen": "2026-12-19T02:11:16.525370+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1980,7 +1827,7 @@
    "base": 80,
    "pub": "2026-12-19T01:18:00+00:00",
    "first_seen": "2026-12-19T02:11:16.525370+00:00",
-   "last_seen": "2026-12-19T02:11:16.525370+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -1998,7 +1845,7 @@
    "base": 60,
    "pub": "2026-12-19T01:05:04+00:00",
    "first_seen": "2026-12-19T02:11:16.525370+00:00",
-   "last_seen": "2026-12-19T02:11:16.525370+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
    "team": null,
    "trust": 2,
    "gate": 60,
@@ -2015,7 +1862,7 @@
    "base": 80,
    "pub": "2026-12-18T23:55:53+00:00",
    "first_seen": "2026-12-19T02:11:16.525370+00:00",
-   "last_seen": "2026-12-19T02:11:16.525370+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -2038,6 +1885,108 @@
    "gate": 0,
    "cas": 0,
    "changelog": false
+  },
+  "s1797666906_1": {
+   "title": "Magnitude 7.2 earthquake strikes off northern Japan",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWllVSVp4RkNZRzE4cnozU1VNelVEZldlYkJvRkY4bnJVdTBQbUxiam8zd0w0SWFvdEozNThVbmdScnN2UmhBalN3YVFVWkJFR1Y0VG9MTnM0YXRUOWZpdXdiOTQ2MWNvblB5bjdHNXFoTXR1czc5eGNFWEJqY1hMSWpzMFMzYXVJVG1SemJ4WQ?oc=5",
+   "sources": [
+    "Google News Top Stories"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2026-12-18T14:50:55+00:00",
+   "first_seen": "2026-12-19T07:55:06.870295+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797666906_16": {
+   "title": "Barkey, Knuble each has career-high three points, Flyers top Red Wings",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNX1pTUjBOdGppSVl1RHdhRkxIQ1ZEd21tVnV2anI3QWpBa004TGZMUVA1T1J2UkVQMnU2a1ZBM3poLXNFNG5uZzcyTk1ocHVpY29LdG8yT05ucVZoYkUydFhnNXhGRUNBNFYxb2pkVkNDTkU4UjhFdDdjMkdTUUhMSlVScXFHNDdZRzhNZzQyWnFKOWtX?oc=5",
+   "sources": [
+    "Google News Philly Sports"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-12-19T06:18:40+00:00",
+   "first_seen": "2026-12-19T07:55:06.870295+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
+   "team": "flyers",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797666906_17": {
+   "title": "Ex-Eagles Star Says \u2018Nobody Interested\u2019 in Signing Him After Release by Bills",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZDg2clRoODFPS0diOUd2SHpZd3FTdEE5bWI4akFnNFp0bDI5NW9hVkZQQ1VsYll3a1ZjdU8tOWN2N2RPQXBOOWxDNGRWajV6Y3Z6OFNIMFpjZ1lTNVNZa09IaGk4MmlZN2E5djlvN2dyRlJyTU5aUFZuUjJhRFI3LWM1RjRoZw?oc=5",
+   "sources": [
+    "Google News Philly Sports"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-12-19T03:12:00+00:00",
+   "first_seen": "2026-12-19T07:55:06.870295+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
+   "team": "eagles",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797666906_19": {
+   "title": "NFL Week 15: Seattle Seahawks look to extend winning streak against struggling Philadelphia Eagles",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdnZoUGVZS1BOWUI5SWRzNHRBZEEySDQxWE5mcUtGZ2hSQnRtTGJzczhDbEdlbS16WU5ZSU50OGRhS0xObWQ5dXgxQk16OTlkYWNCMjNjMXpVVEhSQWhZWnZ4cFRIWTB0dmpnWVhUajhkWE5CMjJUbWJXUTAwWjV6cnJXZmEyeGUyTmtQUnpKaUp6bEs5U3NfLUxPUmtJcUt4VkVNVmZUNkZ3T094djNKNC1tbllHQnZPU2J2U0pRRTl1aXpPcy0yUjhxelBobEswS2hxcWpEVEZ4TTR40gHiAUFVX3lxTE9YdWZlSHJ4TUNOODE5TzFETjk2Smt6THg4aU1fVmQ1bHBldFBMS3VsQm1wTktjVGk5cnZvbkltRGFqMlBqMTZvOXRJREFCTWs2ZXFIaHRUT1hRSFlnbF9lVHdXdXQ2QzU0MWE4UlloTFZJV1hleENlbV83Tnc0TldsXzd1cWYyeU9aVVRaZHZxOEotOF9GckVJZE93X3hDSkRFOGp6bm1QYUViUUt6M2s1Q0RCQ1RGZWxtWkxnc2tJcmQyWWNQX3VwczJaSjdSNklxbW1UNlNKWVMyWXNWVTN6Nmc?oc=5",
+   "sources": [
+    "Google News Philly Sports"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-12-19T05:10:57+00:00",
+   "first_seen": "2026-12-19T07:55:06.870295+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
+   "team": "eagles",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797666906_21": {
+   "title": "10 observations: Barkey continues hot streak as Flyers extend winning streak to four games",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE43VGc1d1BsTkxUeGNGY2tXUDRmRGRJZm15TDMwWnhJTGdLamdWUHduT2VkVEoydVRCN3h3QkhzaGgtM1BVcFBzbkx2QVNIUXNONlhOTGY4UjZpaENnY0F0azZNZnBtTlBYQ3JEcm9DemVFM2x1ekhFOHdydVY?oc=5",
+   "sources": [
+    "Google News Philly Sports"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-12-19T07:08:58+00:00",
+   "first_seen": "2026-12-19T07:55:06.870295+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
+   "team": "flyers",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797666906_34": {
+   "title": "Not Robotaxis. Not Energy. The Business Elon Musk Says Will Be 80% of Tesla's Revenue Doesn't Have a Single Paying Customer Yet.",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcHdtNWlhMzZiZWYwdnZBQlJ6ZHFid2d4MjQxZW5vdVFUWTZtWUMzOVFrM2p2dUp4bFQydFdza0k2QnNGREdaVEpaa1YyUlhJWWhUNDAtOTlIUXBDdThvRXQzOXk1SkdfY21KSG9jOU1BWGZKVXhoSmxTZU5XWm5UXy05MW5QVHNtT2FpNE42Uy1kRnJuUkczLXgtTFJtQ1E3UU5VbkpyU1lMcFdDR29mVmN1d0dsaHozajNXYjRpQjJ5MWtBYThfeFJJdTJNWVAwaHpRcEozQWlwbXVWLU1KcGkwLTZWT3Y1c0xHN2dNVHpEUUsyYlNtWA?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-12-19T03:15:00+00:00",
+   "first_seen": "2026-12-19T07:55:06.870295+00:00",
+   "last_seen": "2026-12-19T07:55:06.870295+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
   }
  },
  "feeds": {
@@ -2050,8 +1999,8 @@
    "modified": ""
   },
   "https://www.pbs.org/newshour/feeds/rss/headlines": {
-   "etag": "W/\"cc494c80396d4a8e2d135d59d6b7fd2e\"",
-   "modified": "Sat, 19 Dec 2026 02:03:48 GMT"
+   "etag": "W/\"fea81ae1711726af77cb6c75e59ba655\"",
+   "modified": "Sat, 19 Dec 2026 07:49:10 GMT"
   },
   "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -2063,15 +2012,15 @@
   },
   "https://www.cbsnews.com/latest/rss/main": {
    "etag": "",
-   "modified": "Sat, 19 Dec 2026 02:09:06 GMT"
+   "modified": "Sat, 19 Dec 2026 07:50:19 GMT"
   },
   "https://abcnews.go.com/abcnews/topstories": {
    "etag": "",
    "modified": ""
   },
   "https://www.aljazeera.com/xml/rss/all.xml": {
-   "etag": "W/\"202004da85f7ab2c4eae376ccbbf9e1b\"",
-   "modified": "Sat, 19 Dec 2026 01:40:10 GMT"
+   "etag": "W/\"bcc2d437a2705817c3280eeb9c7f56bb\"",
+   "modified": "Sat, 19 Dec 2026 07:46:12 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -2079,7 +2028,7 @@
   },
   "https://6abc.com/feed/": {
    "etag": "",
-   "modified": "Sat, 19 Dec 2026 02:11:33 GMT"
+   "modified": "Sat, 19 Dec 2026 07:55:21 GMT"
   },
   "https://whyy.org/feed/": {
    "etag": "\"87e845c89cd3a06a18afb5a83f7f1663\"",
@@ -2134,8 +2083,8 @@
    "modified": ""
   },
   "https://techcrunch.com/category/artificial-intelligence/feed/": {
-   "etag": "W/\"5c02345dece1ffb0bfec87c4579d9b8e\"",
-   "modified": "Sat, 19 Dec 2026 01:15:11 GMT"
+   "etag": "W/\"27eac047047573f5cbe689c34d822579\"",
+   "modified": "Sat, 19 Dec 2026 05:16:44 GMT"
   },
   "https://news.google.com/rss/search?q=artificial%20intelligence%20OR%20ChatGPT%20OR%20Claude&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
