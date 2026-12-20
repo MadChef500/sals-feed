@@ -1,57 +1,5 @@
 {
  "stories": {
-  "s1797470714_36": {
-   "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
-   "link": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/",
-   "sources": [
-    "Electrek",
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-12-16T23:10:24+00:00",
-   "first_seen": "2026-12-17T01:25:14.609347+00:00",
-   "last_seen": "2026-12-20T08:14:14.686075+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797470714_42": {
-   "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVnUzdEVoaW1GbGJGVzdyZnd3emJXNTNWYURWZXZGTlAybDZNenBUSW1IRy1BZEp3TVhtaG16WlFlYTRSaVI4S0J2RmF3NWlvaEhSTWVnTmpTd1ZENnhaekU5b0E4aTFfLWtnenhRdkUxVHY3NDFXcjNmM3o2ZWFuYnhJWElPOUVGdEpseEd0VFhFSVRiZWR1WUNoSjFFN1ZjVUF2VExHQ3dKZw?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-12-16T22:30:49+00:00",
-   "first_seen": "2026-12-17T01:25:14.609347+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797470714_54": {
-   "title": "Musk Admits \u201cTraffic Will Get Much Worse With Autonomous Vehicles.\u201d Tesla\u2019s Robotaxi Collects on Every Extra Mile",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOajRvemc3Q09UZERjS216VkkxSlBpNHN0eW54NENEM2x5SVpfM0J3STB0NjhNVEJxekppMW52Zk55ME4tRURjcnh2ZHRxUkZlZXpMaGxMWEJkX0xXMkh0V3FrMF9peVR4TlNSRjJmMXJ6RVpYQnVFbW5UM0NGZ3hQNlM0QnNGeFRaWFlXZXBVVWY3d2F3bWdIYTlqSQ?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-12-16T21:58:33+00:00",
-   "first_seen": "2026-12-17T01:25:14.609347+00:00",
-   "last_seen": "2026-12-17T14:41:32.206961+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1797493373_33": {
    "title": "tesla-fsd-v15-1-2-release-notes-landscape",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQlhjU3RkX3htUExCbDMtME9NYnpMekotZnB2T280TXlJUHNmbFVkRGlBODNBZWVzeVB0VWllSG41eUYxWjA2djFiNHJWUmVRdUpjWldzT1FNcUMzc0xTTkt3RGt6Z2pBWGxRRFRENC16RGFTWXM4ZV9Ha1ZjQ0pKUE1Xa2ZZVWNPeHByaG5kXzFYQjZmS1dkVjdqNWJFdWhJUmRVSmw0NlVsaEVOQmRZa2J6VTZySE9GSVJVNFh5dEVJR1J4?oc=5",
@@ -235,7 +183,7 @@
    "base": 80,
    "pub": "2026-12-17T17:20:00+00:00",
    "first_seen": "2026-12-17T19:25:50.242855+00:00",
-   "last_seen": "2026-12-20T08:14:14.686075+00:00",
+   "last_seen": "2026-12-20T14:33:12.452753+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -361,40 +309,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1797548416_5": {
-   "title": "Threat forces evacuations at Nemours Children's Hospital in Wilmington, Del.",
-   "link": "https://6abc.com/post/threat-forces-evacuations-nemours-childrens-hospital-wilmington-del/20172841/",
-   "sources": [
-    "6abc Action News"
-   ],
-   "cat": "local",
-   "base": 80,
-   "pub": "2026-12-17T21:40:15+00:00",
-   "first_seen": "2026-12-17T23:00:16.323714+00:00",
-   "last_seen": "2026-12-18T08:27:49.914341+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797548416_15": {
-   "title": "Sixers Stumble: Edgecombe\u2019s Slump Threatens Playoff Hopes",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaXhVWkxFVzVnelJKcjNHaURvNF9IeE1hU0lSd2FfdXZITUQ5SzdFQXlXdjg0RWdIRG5mSmtkOWZ1UUpuZ0p5aW9PZWlBRmtfR19GejE5WTFPYTY5QUlHcndyQW1WS3RsNGxOTElLVlVveVNXbzNMdTBSX3M1dDVjN1M3aDFCSUpiSjd1M0U2TGc5UFlmSHRwQw?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-17T20:34:38+00:00",
-   "first_seen": "2026-12-17T23:00:16.323714+00:00",
-   "last_seen": "2026-12-17T23:00:16.323714+00:00",
-   "team": "sixers",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1797548416_24": {
    "title": "Tesla claims zero Robotaxi injuries, but Waymo\u2019s rules would count two",
    "link": "https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data/",
@@ -406,7 +320,7 @@
    "base": 80,
    "pub": "2026-12-17T19:27:56+00:00",
    "first_seen": "2026-12-17T23:00:16.323714+00:00",
-   "last_seen": "2026-12-20T08:14:14.686075+00:00",
+   "last_seen": "2026-12-20T14:33:12.452753+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -424,7 +338,7 @@
    "base": 110,
    "pub": "2026-12-17T20:48:00+00:00",
    "first_seen": "2026-12-17T23:00:16.323714+00:00",
-   "last_seen": "2026-12-20T08:14:14.686075+00:00",
+   "last_seen": "2026-12-20T14:33:12.452753+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -441,7 +355,7 @@
    "base": 110,
    "pub": "2026-12-17T19:30:46+00:00",
    "first_seen": "2026-12-17T23:00:16.323714+00:00",
-   "last_seen": "2026-12-20T08:14:14.686075+00:00",
+   "last_seen": "2026-12-20T14:33:12.452753+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -459,59 +373,8 @@
    "base": 80,
    "pub": "2026-12-17T20:20:37+00:00",
    "first_seen": "2026-12-17T23:00:16.323714+00:00",
-   "last_seen": "2026-12-20T08:14:14.686075+00:00",
+   "last_seen": "2026-12-20T14:33:12.452753+00:00",
    "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797560391_9": {
-   "title": "SEPTA's real-time tracker down for Regional Rail trains",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRUNZNXMzc0l4MS1MdV9hc2JBOWNTUnQ2c00zOWM5SDhxcldDR0dkdkZOb0VGVVJMc3BieXAzUlZIOHA1OGh5WDBuZGVMaTFUWlhza0RZVmFxYWFVaTEzekd0MUgxX0d3bDVLdVk4clZ6VzhEaHBOb0tjVlVCY3FBbDE1ZkZOR1MtS3BYaDh1NlJFU2ZaWjJ5ZXBVUENodV9XT2EzNU9n0gGuAUFVX3lxTFBvcUxHQ1RzNlJEeXp3c2tCSXYtQVdVTEJneDMzb2lIRURQajZtVVhSYnVZd2dOYnBMdHR5aG5xM0ZqZWxrbHJUaE9ya3JmUkx0bDZyOFZwa1ptanNOdFpPdm1SWmJFVHVNbERyTDdGZmZTNTJKMUdldEtnTUxYcWIxR2UxM1JGWDVSdThjZm44VVRLYjRuR0lwRkRXZVgxYVl5RDBoNFoxOTI5VE9qQQ?oc=5",
-   "sources": [
-    "Google News Philadelphia"
-   ],
-   "cat": "local",
-   "base": 80,
-   "pub": "2026-12-17T23:40:11+00:00",
-   "first_seen": "2026-12-18T02:19:51.975167+00:00",
-   "last_seen": "2026-12-18T02:19:51.975167+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797560391_16": {
-   "title": "\u2018Pulled Into The Garage\u2019: Nick Nurse Wants Philadelphia 76ers To Restart After Four-Game Losing Streak",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWGxudDM1ZTlyRHA2bXZ4MTZDRGREM1lMdkQwUHlaNVRPU1FJTFdUVk40M0lhbFpQN29NXzVZOV9JNkRZV2htMGhEVTdMVUFxcXhMQ3ByelhZZDVBMDhRSl9ZY1YwU1pFeHAzUFY3ZjlQcG1fMWZNOFpzVW12eDdGV3J6WFU?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-17T23:11:44+00:00",
-   "first_seen": "2026-12-18T02:19:51.975167+00:00",
-   "last_seen": "2026-12-19T07:55:06.870295+00:00",
-   "team": "sixers",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797560391_18": {
-   "title": "Defending Super Bowl champion Seahawks must keep playoff hopes alive with win against woeful Eagles",
-   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNb0NQZkdvX2ZjbkV6cnNYU2t2Zm5nM0U3NE1HY3hRZlZNWG4xOVdVVEpUOWlOeGc2c0U1aXIzSTdvVlZENXktdFlCdkNDM3VtR3c4TXdQRldVZzNJN3VHOTFtanB6NzRORkI0RmpxdzR0SlMyMEFVOWF1Rk9LeEpUeXlYTV9uRWlVaGdDX0tYRUFOWHZqTklzdDZjLVJFMHNwT0t0R0xud3EwSTlOZlNrd3hRUUtIanI5b3B2S19uWkIyek1KVDY3RmJJR3NmdTg3MURpdVZCbkhndC1Oel9SSUtONHJrT2xETFpWODFnSy0xX3FoV2pMdF9XZ002TWhoak9pQUUtZVFMN2JTM183MmVpMXNFb3RTZmpoVUduYUNnYlBvd1E?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-17T23:21:58+00:00",
-   "first_seen": "2026-12-18T02:19:51.975167+00:00",
-   "last_seen": "2026-12-18T02:19:51.975167+00:00",
-   "team": "eagles",
    "trust": 2,
    "gate": 0,
    "cas": 0,
@@ -544,7 +407,7 @@
    "base": 80,
    "pub": "2026-12-18T02:00:00+00:00",
    "first_seen": "2026-12-18T02:19:51.975167+00:00",
-   "last_seen": "2026-12-20T08:14:14.686075+00:00",
+   "last_seen": "2026-12-20T14:33:12.452753+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -671,58 +534,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1797606942_0": {
-   "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
-   "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    "BBC News",
-    "CBS News"
-   ],
-   "cat": "breaking",
-   "base": 95,
-   "pub": "2026-12-18T11:57:00+00:00",
-   "first_seen": "2026-12-18T15:15:42.110120+00:00",
-   "last_seen": "2026-12-20T08:14:14.686075+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 0,
-   "cas": 14,
-   "changelog": false
-  },
-  "s1797606942_2": {
-   "title": "BREAKING NEWS: Japan to decide \"comprehensively\" whether to obtain nuclear subs: PM",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rRWVXR2s2NGc1WHVVSkktZDl4V2pPU01kaGdJVzY1aHNNanZpbTN3dFc1UXpfTWxKZm9OTTR2T25GY0xPdk81X1dESmVWZzFxQUFiZTlxWTdJZw?oc=5",
-   "sources": [
-    "Google News Breaking"
-   ],
-   "cat": "breaking",
-   "base": 135,
-   "pub": "2026-12-18T10:01:00+00:00",
-   "first_seen": "2026-12-18T15:15:42.110120+00:00",
-   "last_seen": "2026-12-18T15:15:42.110120+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 120,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797606942_5": {
-   "title": "Inside Finland's underground city of nuclear bunkers",
-   "link": "https://www.cbsnews.com/video/inside-finlands-underground-city-of-nuclear-bunkers/",
-   "sources": [
-    "CBS News"
-   ],
-   "cat": "breaking",
-   "base": 120,
-   "pub": "2026-12-18T14:11:23+00:00",
-   "first_seen": "2026-12-18T15:15:42.110120+00:00",
-   "last_seen": "2026-12-18T15:15:42.110120+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 120,
-   "cas": 0,
-   "changelog": false
-  },
   "s1797606942_11": {
    "title": "Indiana reports 2 more measles deaths, including an infant",
    "link": "https://6abc.com/story/indiana-reports-2-more-measles-deaths-including-infant/20174888/",
@@ -740,23 +551,6 @@
    "cas": 2,
    "changelog": false
   },
-  "s1797606942_12": {
-   "title": "Pregnant woman who survived Brooklyn building collapse speaks out",
-   "link": "https://6abc.com/story/pregnant-woman-survived-brooklyn-building-collapse-speaks/20174804/",
-   "sources": [
-    "6abc Action News"
-   ],
-   "cat": "breaking",
-   "base": 60,
-   "pub": "2026-12-18T12:55:33+00:00",
-   "first_seen": "2026-12-18T15:15:42.110120+00:00",
-   "last_seen": "2026-12-18T15:15:42.110120+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 60,
-   "cas": 0,
-   "changelog": false
-  },
   "s1797606942_17": {
    "title": "Exploring Some Sixers Backup Center Options as NBA Trade Season Heats Up",
    "link": "https://www.crossingbroad.com/news/sixers/exploring-some-sixers-backup-center-options-as-nba-trade-season-heats-up/",
@@ -767,7 +561,7 @@
    "base": 80,
    "pub": "2026-12-18T14:45:52+00:00",
    "first_seen": "2026-12-18T15:15:42.110120+00:00",
-   "last_seen": "2026-12-19T23:27:33.601873+00:00",
+   "last_seen": "2026-12-20T14:33:12.452753+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -803,7 +597,7 @@
    "base": 80,
    "pub": "2026-12-18T02:46:00+00:00",
    "first_seen": "2026-12-18T15:15:42.110120+00:00",
-   "last_seen": "2026-12-20T08:14:14.686075+00:00",
+   "last_seen": "2026-12-20T14:33:12.452753+00:00",
    "team": "phillies",
    "trust": 2,
    "gate": 0,
@@ -838,7 +632,7 @@
    "base": 80,
    "pub": "2026-12-18T09:10:34+00:00",
    "first_seen": "2026-12-18T15:15:42.110120+00:00",
-   "last_seen": "2026-12-20T08:14:14.686075+00:00",
+   "last_seen": "2026-12-20T14:33:12.452753+00:00",
    "team": "flyers",
    "trust": 2,
    "gate": 0,
@@ -856,7 +650,7 @@
    "base": 80,
    "pub": "2026-12-18T09:18:37+00:00",
    "first_seen": "2026-12-18T15:15:42.110120+00:00",
-   "last_seen": "2026-12-20T08:14:14.686075+00:00",
+   "last_seen": "2026-12-20T14:33:12.452753+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1114,28 +908,11 @@
    "base": 80,
    "pub": "2026-12-18T15:06:53+00:00",
    "first_seen": "2026-12-18T23:11:56.135009+00:00",
-   "last_seen": "2026-12-20T08:14:14.686075+00:00",
+   "last_seen": "2026-12-20T14:33:12.452753+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
    "cas": 0,
-   "changelog": false
-  },
-  "s1797646276_1": {
-   "title": "16 migrants dead after boat sinks off Italian island: \"Small children lying lifeless on the beach\"",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTzhiYXYwdVRXQUtLdU9TcE9zTzYzclFYeWZSN09FcElVVTY2MDNpTzBwbE03ZXBVU2phV2xMY0p3My11ZjJsck1QUU8wMGpJNFVPdUVNLUFLU01Qc3dEejdWeFF1dUg4NFhHVGlqMXhPdDhXZklHcjc1YUlTY2tIQlVR?oc=5",
-   "sources": [
-    "Google News Top Stories"
-   ],
-   "cat": "breaking",
-   "base": 95,
-   "pub": "2026-12-18T12:04:00+00:00",
-   "first_seen": "2026-12-19T02:11:16.525370+00:00",
-   "last_seen": "2026-12-19T02:11:16.525370+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 16,
    "changelog": false
   },
   "s1797646276_7": {
@@ -1149,7 +926,7 @@
    "base": 80,
    "pub": "2026-12-19T01:18:00+00:00",
    "first_seen": "2026-12-19T02:11:16.525370+00:00",
-   "last_seen": "2026-12-20T02:16:47.899897+00:00",
+   "last_seen": "2026-12-20T14:33:12.452753+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -1270,7 +1047,7 @@
    "base": 80,
    "pub": "2026-12-19T05:10:57+00:00",
    "first_seen": "2026-12-19T07:55:06.870295+00:00",
-   "last_seen": "2026-12-20T08:14:14.686075+00:00",
+   "last_seen": "2026-12-20T14:33:12.452753+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -1304,7 +1081,7 @@
    "base": 80,
    "pub": "2026-12-19T03:15:00+00:00",
    "first_seen": "2026-12-19T07:55:06.870295+00:00",
-   "last_seen": "2026-12-20T08:14:14.686075+00:00",
+   "last_seen": "2026-12-20T14:33:12.452753+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1459,7 +1236,7 @@
    "base": 80,
    "pub": "2026-12-19T16:22:00+00:00",
    "first_seen": "2026-12-19T17:52:41.507765+00:00",
-   "last_seen": "2026-12-20T08:14:14.686075+00:00",
+   "last_seen": "2026-12-20T14:33:12.452753+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1545,7 +1322,7 @@
    "base": 60,
    "pub": "2026-12-19T22:46:45+00:00",
    "first_seen": "2026-12-19T23:27:33.601873+00:00",
-   "last_seen": "2026-12-20T08:14:14.686075+00:00",
+   "last_seen": "2026-12-20T14:33:12.452753+00:00",
    "team": null,
    "trust": 3,
    "gate": 60,
@@ -1613,7 +1390,7 @@
    "base": 60,
    "pub": "2026-12-20T02:00:53+00:00",
    "first_seen": "2026-12-20T02:16:47.899897+00:00",
-   "last_seen": "2026-12-20T08:14:14.686075+00:00",
+   "last_seen": "2026-12-20T14:33:12.452753+00:00",
    "team": null,
    "trust": 3,
    "gate": 60,
@@ -1683,7 +1460,7 @@
    "base": 80,
    "pub": "2026-12-20T01:23:00+00:00",
    "first_seen": "2026-12-20T02:16:47.899897+00:00",
-   "last_seen": "2026-12-20T08:14:14.686075+00:00",
+   "last_seen": "2026-12-20T14:33:12.452753+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -1718,7 +1495,7 @@
    "base": 80,
    "pub": "2026-12-19T20:00:37+00:00",
    "first_seen": "2026-12-20T02:16:47.899897+00:00",
-   "last_seen": "2026-12-20T02:16:47.899897+00:00",
+   "last_seen": "2026-12-20T14:33:12.452753+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -1729,13 +1506,14 @@
    "title": "Eagles eliminated from playoff contention for first time under Nick Sirianni",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS3hRTEVMRXlacW05akxmZ0cxWld0U20wMUkxQTZvdTJLTVBiYm5RUHZheTZiY1hDRjlkN3AwQzNEamhLQV8wZHpvZFJMWEdDcGwyOVlWVTJaY3ZNQm9SdGVEQ2M2ZnhYaVFKNFlQTFVTZDBXTzN5RmpKMWZCcmNjSTBSbTNmWjBtUlE0YldzcGlJYkJMVkM1eVhRNA?oc=5",
    "sources": [
-    "Google News Philadelphia"
+    "Google News Philadelphia",
+    "Google News Philly Sports"
    ],
    "cat": "sports",
    "base": 80,
    "pub": "2026-12-20T01:07:00+00:00",
    "first_seen": "2026-12-20T02:16:47.899897+00:00",
-   "last_seen": "2026-12-20T02:16:47.899897+00:00",
+   "last_seen": "2026-12-20T14:33:12.452753+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -1753,7 +1531,7 @@
    "base": 80,
    "pub": "2026-12-20T01:48:08+00:00",
    "first_seen": "2026-12-20T02:16:47.899897+00:00",
-   "last_seen": "2026-12-20T08:14:14.686075+00:00",
+   "last_seen": "2026-12-20T14:33:12.452753+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -1771,7 +1549,7 @@
    "base": 80,
    "pub": "2026-12-20T00:55:00+00:00",
    "first_seen": "2026-12-20T02:16:47.899897+00:00",
-   "last_seen": "2026-12-20T08:14:14.686075+00:00",
+   "last_seen": "2026-12-20T14:33:12.452753+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -1822,7 +1600,7 @@
    "base": 65,
    "pub": "2026-12-20T04:47:46+00:00",
    "first_seen": "2026-12-20T08:14:14.686075+00:00",
-   "last_seen": "2026-12-20T08:14:14.686075+00:00",
+   "last_seen": "2026-12-20T14:33:12.452753+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1874,7 +1652,7 @@
    "base": 110,
    "pub": "2026-12-20T03:20:36+00:00",
    "first_seen": "2026-12-20T08:14:14.686075+00:00",
-   "last_seen": "2026-12-20T08:14:14.686075+00:00",
+   "last_seen": "2026-12-20T14:33:12.452753+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -1892,7 +1670,7 @@
    "base": 80,
    "pub": "2026-12-20T01:33:02+00:00",
    "first_seen": "2026-12-20T08:14:14.686075+00:00",
-   "last_seen": "2026-12-20T08:14:14.686075+00:00",
+   "last_seen": "2026-12-20T14:33:12.452753+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -1920,13 +1698,14 @@
    "title": "NFL: Buffalo Bills clinch AFC East title with win over Chicago Bears as Seattle Seahawks beat Philadelphia Eagles",
    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZEQ2WThQcmozWGhnczFnTWNUdDVPUWZnZENKM3VxRU1MZ204aFdocjFLdXZSZHIzdDQtUVJsN21sVzk4aGdHZlNuRE1BSGhRbVdQUkZmZ2VXVDUzS2VzWHVLbjJDbWVpSkNuc0VLZjF2MVVUZ3hHaXhiMVZ1WUZqSTZSZTR2cElZWU12RXAxUzJpMi0yaGlyT2F2UGtHbDhSNzRSeVpSQ3ZBb0t2NGZYLUpfbklTN3prVnlBSjQyMVI1NGd6RFV6QmFmODl3TjBYSFBTMWtlVVhaRGlMNmFWSlpVRkM4akFUX2t1Qw?oc=5",
    "sources": [
+    "Google News Philadelphia",
     "Google News Philly Sports"
    ],
    "cat": "sports",
    "base": 80,
    "pub": "2026-12-20T07:43:45+00:00",
    "first_seen": "2026-12-20T08:14:14.686075+00:00",
-   "last_seen": "2026-12-20T08:14:14.686075+00:00",
+   "last_seen": "2026-12-20T14:33:12.452753+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -1943,7 +1722,7 @@
    "base": 80,
    "pub": "2026-12-20T06:15:57+00:00",
    "first_seen": "2026-12-20T08:14:14.686075+00:00",
-   "last_seen": "2026-12-20T08:14:14.686075+00:00",
+   "last_seen": "2026-12-20T14:33:12.452753+00:00",
    "team": "phillies",
    "trust": 2,
    "gate": 0,
@@ -2011,7 +1790,109 @@
    "base": 110,
    "pub": "2026-12-20T06:43:36+00:00",
    "first_seen": "2026-12-20T08:14:14.686075+00:00",
-   "last_seen": "2026-12-20T08:14:14.686075+00:00",
+   "last_seen": "2026-12-20T14:33:12.452753+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797777192_10": {
+   "title": "\u201cI Hate Losing\u201d: DeVonta Smith\u2019s Head Falls in His Hands as WR Doesn\u2019t Hold Back on Eagles\u2019 Playoff Elimination",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSEEwZTZmdDBsOXF2TjB5MjhyS1lkSEV6RnB5SU1wU3RqZmFzbUlCTjc4azluOVNUWFNRdk1rdDcwcE9GUklYSHBYcVBRTTBFSVpOWThmU19rYmhwNWJoWGF0MGs0VVJoTC1INGVzOWJ4OFdBTU8xbU4xR0N6NDBvMWt5MVp4N1h0TzZF?oc=5",
+   "sources": [
+    "Google News Philadelphia"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-12-20T10:30:00+00:00",
+   "first_seen": "2026-12-20T14:33:12.452753+00:00",
+   "last_seen": "2026-12-20T14:33:12.452753+00:00",
+   "team": "eagles",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797777192_11": {
+   "title": "Police investigate several hit and run crashes across the city that left 2 people dead",
+   "link": "https://6abc.com/post/police-investigate-several-hit-run-crashes-city-left-2-people-dead/20181642/",
+   "sources": [
+    "6abc Action News"
+   ],
+   "cat": "local",
+   "base": 35,
+   "pub": "2026-12-20T13:41:19+00:00",
+   "first_seen": "2026-12-20T14:33:12.452753+00:00",
+   "last_seen": "2026-12-20T14:33:12.452753+00:00",
+   "team": null,
+   "trust": 3,
+   "gate": 0,
+   "cas": 2,
+   "changelog": false
+  },
+  "s1797777192_25": {
+   "title": "3 Phillies Prospects It Should Be Willing to Trade for Immediate Help",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLW5xb3p1X0lSSnQ3ODExZ3lJakFWR0NwYjBXbkw2Y1d1TzZIUUVGTy1GR2EyQU1QS1VzeGlfMGpudFVvb2h5WW00bWFZSlBIRkdmVkJ4OHM5WElTZW03X2RTNmV1Rnc3ak9JTEZCaFMtVmFXeVl3ZUI1bmZyal9TaTBXU3VRX3ZJOEYzdVRhaUIzc2pZbDJUOF9GdUs3dTctd1pQTGlYOU1SZw?oc=5",
+   "sources": [
+    "Google News Philly Sports"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-12-20T12:00:00+00:00",
+   "first_seen": "2026-12-20T14:33:12.452753+00:00",
+   "last_seen": "2026-12-20T14:33:12.452753+00:00",
+   "team": "phillies",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797777192_30": {
+   "title": "Tesla faces Robotaxi setback with crash in Round Rock, Texas",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQajZjbmFOSHh3RDFsNFlNbEpCZ2ozQ0tvMUtGMVVNNzVYa29ZRjgtSXFwOGU3aGw4N3d1MXRyUm5rN3UtbEk4eXc2NWZGd2tBMjZpQ2VZeDY3ZlBKa0ZqM09ydWtRNHgyUlZSdHBURmhUSkEwMWFBWmtqU29mMTFmTEhGZVV3YmpNVGNuMFNaZzNsVWFLdllxbVJXYjM0d3I1d2I0b1QtRGFuYy1VdnNTNlYtTHUtVkptblkxME5zOWo?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-12-17T15:14:19+00:00",
+   "first_seen": "2026-12-20T14:33:12.452753+00:00",
+   "last_seen": "2026-12-20T14:33:12.452753+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797777192_34": {
+   "title": "Key facts: Tesla wins EU FSD approval; China sales fall 25.37%; used asking prices rise",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOem1EOElVVGJSMmdSR1hEdklXV243S1J3ME94QTdnSkh4WVRBQVc3eDVsU1NVZFlTVzA2YUZCUTA4b1Q1d2dDWTh3RndiU1Z6NGcya1o5UDZFLW9mLUdWdWQwSmRWWmExTFN0MVBpRG8wV1l6Sy1tcHFsWUVBdkZpTm9PdzEzRFdScW5pcEJSR0VKcTR4ZjdGN0FDOVNsc2R4cjJUNmxjV1lKcTltN1p3VkE3bFpvQUpGRGQtZWtFeUdjaVppaWR0MGt2T1JfZ0NQRGZoUEs4U1pwUzFIVlE?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-12-20T08:00:00+00:00",
+   "first_seen": "2026-12-20T14:33:12.452753+00:00",
+   "last_seen": "2026-12-20T14:33:12.452753+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797777192_36": {
+   "title": "Tesla To Hire Thousands As Berlin Factory Expands Robotaxi Production",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUE5pYlRITERZUTY5empreDk0YUtVQ0o0NnhRam41MGpSQ2cwclpab2RxQ1Y2LXpBcTljemd3SzRMd3V2cWItazE2NFJ2V3RvM2pvaDM1Q1VTSzNCdXozcWVCeHFBa2dVWWhya3NuUUdZa2c1d3pocVMtaWZHMno4Q0d1Ym9sRHA2ajJxdEtmLXVtbHdXVGt0VGJwY3pKTFlIUTdJ?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-12-20T09:14:34+00:00",
+   "first_seen": "2026-12-20T14:33:12.452753+00:00",
+   "last_seen": "2026-12-20T14:33:12.452753+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -2029,8 +1910,8 @@
    "modified": ""
   },
   "https://www.pbs.org/newshour/feeds/rss/headlines": {
-   "etag": "W/\"94227eb41d901f850c5e5954f9916995\"",
-   "modified": "Sun, 20 Dec 2026 08:09:08 GMT"
+   "etag": "W/\"431dc90ae9ea423ed4c4cdf5f519849d\"",
+   "modified": "Sun, 20 Dec 2026 14:24:27 GMT"
   },
   "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -2042,15 +1923,15 @@
   },
   "https://www.cbsnews.com/latest/rss/main": {
    "etag": "",
-   "modified": "Sun, 20 Dec 2026 08:09:24 GMT"
+   "modified": "Sun, 20 Dec 2026 14:30:24 GMT"
   },
   "https://abcnews.go.com/abcnews/topstories": {
    "etag": "",
    "modified": ""
   },
   "https://www.aljazeera.com/xml/rss/all.xml": {
-   "etag": "W/\"fb063abc2198d4024c3db22535801b7d\"",
-   "modified": "Sun, 20 Dec 2026 07:47:06 GMT"
+   "etag": "W/\"db4b1f015d3ac2caf979d6aea549d87c\"",
+   "modified": "Sun, 20 Dec 2026 14:19:10 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -2058,18 +1939,18 @@
   },
   "https://6abc.com/feed/": {
    "etag": "",
-   "modified": "Sun, 20 Dec 2026 08:14:26 GMT"
+   "modified": "Sun, 20 Dec 2026 14:33:23 GMT"
   },
   "https://whyy.org/feed/": {
-   "etag": "\"c86c8ca60eddee450b3ad204bb89e971\"",
-   "modified": "Sat, 19 Dec 2026 16:32:08 GMT"
+   "etag": "\"bd6cd9582fc70749a336b3085ef9b2e5\"",
+   "modified": "Sun, 20 Dec 2026 13:10:28 GMT"
   },
   "https://www.phillyvoice.com/feed/": {
    "etag": "",
-   "modified": "Sun, 20 Dec 2026 03:26:13 GMT"
+   "modified": "Sun, 20 Dec 2026 13:03:15 GMT"
   },
   "https://www.bleedinggreennation.com/rss/index.xml": {
-   "etag": "W/\"a9e6f4fe1d16e0db4e8462f3473682d2\"",
+   "etag": "W/\"aae96bfc47dbf3559a7affdd094cb850\"",
    "modified": ""
   },
   "https://www.broadstreethockey.com/rss/index.xml": {
@@ -2077,7 +1958,7 @@
    "modified": ""
   },
   "https://www.thegoodphight.com/rss/index.xml": {
-   "etag": "W/\"32bc14236cfebd4ec17137637974ef33\"",
+   "etag": "W/\"5a4356cc5d914347705fa1cbe0e26fa6\"",
    "modified": ""
   },
   "https://www.libertyballers.com/rss/index.xml": {
@@ -2085,8 +1966,8 @@
    "modified": ""
   },
   "https://www.crossingbroad.com/feed/": {
-   "etag": "\"585ed06a16b61daa6a520582cfde7091\"",
-   "modified": "Sat, 19 Dec 2026 21:56:50 GMT"
+   "etag": "\"377ba1e1bd26d81dde1d233f1733db8d\"",
+   "modified": "Sun, 20 Dec 2026 14:28:04 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia%20Eagles%20OR%20Flyers%20OR%20Phillies%20OR%2076ers&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -2101,8 +1982,8 @@
    "modified": "Sat, 19 Dec 2026 19:01:07 GMT"
   },
   "https://electrek.co/feed/": {
-   "etag": "W/\"9c25649474811f9f56bf23032dfc70f2\"",
-   "modified": "Sun, 20 Dec 2026 04:52:23 GMT"
+   "etag": "W/\"cc8b80559e1f9b1240a4d648d5ea7210\"",
+   "modified": "Sun, 20 Dec 2026 14:04:27 GMT"
   },
   "https://insideevs.com/feed/": {
    "etag": "",
