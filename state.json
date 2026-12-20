@@ -37,23 +37,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1797451235_62": {
-   "title": "Tesla's full self-driving system approval extended to all EU nations",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ3BUZVBsLTZnWTROYmFWR09MRWlLbms3RE5rX2I1TXdqSGt5RTR3WVAyVjJpSUw1b2ljUE85ZHJnVHZ5M19OR3VZTG5IU0c5ckgtQXZTWHQ0SFlTeU1SeXNtbzYwcTYyXzRDVTZMb2FKNzFGaVEtX0FscUxmVFg5TlFsZGMtMUlxS0U4SGg0ck0zYzJKd3ZLbkg4cWQxWHdLTXFfcEhIdDBoaVFBb0RFadIBtgFBVV95cUxOMFJRNk91d3JBbE1lbkZoLVhhLXIxb0VPQ3AtcU9EQXQ1RDdBS3lNWWhWVmNpcU9YU1NFbE5GNkV3ZlFiN29IUlNqR1BLZldWLU1KaWx3SlA0QTlXT0dwSXhQQjE3WjV1VWtJYlNfdERISTNjbUhaWGp1UWlOdlFNVkNuNG9UZ1JRMThTcEVsS0VSbmFybTl1NWRzeE5Kd09PZkRtdkFkQzdvVWdRQ0tBS3UzNWprdw?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-12-16T13:23:38+00:00",
-   "first_seen": "2026-12-16T20:00:35.356291+00:00",
-   "last_seen": "2026-12-17T07:42:53.741267+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1797451235_65": {
    "title": "Tesla Seeks California Permit to Test Robotaxis Without Drivers: Report",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWXFZYnVPUERBeVdCb0tJdUVpRDREUm9IRWxsMHRTMGtHaXprQzFPYW1XRmRJdUlRVy1OLWg2VU82TWU1Zm0tQ0xNUDlJZmZrUmgwWUNwc2w2bWpSdDg2VWI0NzgxTGhHLUcxOGM3VEI0RHJfd0pyeEMzQnBTdU45eHdFS2pqQXJwaFc4Z002ZllhMWQ0cklxZVdycXJ6VXBMblBocWRXOFR0dw?oc=5",
@@ -88,75 +71,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1797451235_67": {
-   "title": "Tesla FSD for China-Made Cars Must Pass Korean Road Tests, Ministry Says",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWkNoRDg2Q1hqSG15czdJNUszaEd3TU8wWkNGY3JGQ3VtQm5lRk9zV0NPMW5lNXg5M0lFRXVsQTlFcExiRzN0Z1NvUTNNaDVkVkVET1cyYW1QYWRwSGhhMDFIZWFqa1hXRXBlTEd1aUxzdlFaRW51NWFaYUM3ZWhVUDcyNC1OZ0k3aDZGamhabW9jeHIwYm9JeC01alZqWk0tREhtUVFJZ3ZNSjA?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-12-16T11:45:00+00:00",
-   "first_seen": "2026-12-16T20:00:35.356291+00:00",
-   "last_seen": "2026-12-17T07:42:53.741267+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797451235_71": {
-   "title": "Tesla's only Model Y L version quietly gets a $2,000 price increase as delivery estimates stretch into 2027",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EX2l0WnYxY0NlS1A1YWJ0QWdfY0pOQ2d6THVoUndQS2tLWnY0QlhWdUtuRlg5Z1h3eTd0VlAtQmZWUy10RkNWMTk1bHk1cWNRTmJXVmt0OTR2dlVCZW5KZHh1MXhrQlhkZUNQd1Jpb0IyTkQtOVE?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 110,
-   "pub": "2026-12-16T15:26:39+00:00",
-   "first_seen": "2026-12-16T20:00:35.356291+00:00",
-   "last_seen": "2026-12-17T01:25:14.609347+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797451235_72": {
-   "title": "Tesla FSD EU Vote Sheet Points to Romania as Lone Abstainer",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONmpINkpnc2wyNzgzOVpWZWlTZ0EwaHpwR29xUFVWZEZTUmtpcnJFTXN6ZjNWT3QxZ3RZWGVIYmdzMFBOcEwzemZMX0w2V2tvdjBITVdJbFd3cS1mcWc4MGpwM2JOWUF0RF84U1h4NG83MElJWHJxZURkWVJXYmx3dENlbHI5UXY2N001SGlQaS03QUZoZHZPc2lHcw?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-12-16T17:29:00+00:00",
-   "first_seen": "2026-12-16T20:00:35.356291+00:00",
-   "last_seen": "2026-12-17T01:25:14.609347+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797451235_73": {
-   "title": "tesla-robotaxi-charging-hub-orlando",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNkkyU05qRE56R3pEbExVczR0ZUloMFBkQzlZTFBaQlRhTlNTQVZJMWRBbzVZR3NtVUFCVWExZ1BlczNlcXVKWUFuTGt3ZHJBeWFRanhlTGtvUERtMVRyU0o4UWVSVlVVMEtEU2VLeWg4bVVna0c3TDhkOTRKUFdtN1BfRlJIdklCaGo4WHVpRjhtUERhREpHRVQ2Ym9MZ25HY0x6ZW9oQjNIV0swelFoT0F6VFlrMjFkdWdUbQ?oc=5",
-   "sources": [
-    "Google News Tesla",
-    "Teslarati"
-   ],
-   "cat": "tesla",
-   "base": 110,
-   "pub": "2026-12-16T14:16:00+00:00",
-   "first_seen": "2026-12-16T20:00:35.356291+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1797470714_36": {
    "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
    "link": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/",
@@ -168,7 +82,7 @@
    "base": 80,
    "pub": "2026-12-16T23:10:24+00:00",
    "first_seen": "2026-12-17T01:25:14.609347+00:00",
-   "last_seen": "2026-12-19T23:27:33.601873+00:00",
+   "last_seen": "2026-12-20T02:16:47.899897+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -260,23 +174,6 @@
    "cas": 0,
    "changelog": true
   },
-  "s1797470714_69": {
-   "title": "Driver Loses Cool Over Tesla Supercharger Spot, Grabs Stranger's Steering Wheel Before Police Are Called",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc21FTXB2WW9pRDdLQlZJdW9RZThqSWYwaHlJekthTmZsVHAzU2hmUnppRWxqaE1HUzQwZDNKZ2J2anpoY3gyWjNwc3JUbWNnN28xc1htNm82b1lJcGtyQ3JEaDRIamJENjZuU0xzX2pVV255eVMzRGUwdVRvdkpqcjJSdzZNTWIta08wdi00NnA2LTJUX0szYm9CTQ?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-12-16T22:29:24+00:00",
-   "first_seen": "2026-12-17T01:25:14.609347+00:00",
-   "last_seen": "2026-12-17T01:25:14.609347+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1797493373_33": {
    "title": "tesla-fsd-v15-1-2-release-notes-landscape",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQlhjU3RkX3htUExCbDMtME9NYnpMekotZnB2T280TXlJUHNmbFVkRGlBODNBZWVzeVB0VWllSG41eUYxWjA2djFiNHJWUmVRdUpjWldzT1FNcUMzc0xTTkt3RGt6Z2pBWGxRRFRENC16RGFTWXM4ZV9Ha1ZjQ0pKUE1Xa2ZZVWNPeHByaG5kXzFYQjZmS1dkVjdqNWJFdWhJUmRVSmw0NlVsaEVOQmRZa2J6VTZySE9GSVJVNFh5dEVJR1J4?oc=5",
@@ -325,78 +222,6 @@
    "last_seen": "2026-12-17T07:42:53.741267+00:00",
    "team": null,
    "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797518492_6": {
-   "title": "Water main break sends water shooting out of ground in Philadelphia's Germantown section",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5IVUQyX1ItN2lNOWQ3Nld3RS1CNmhLdkJOZVZUR3NKTlczaFpxdTdSbVFZUE9jQUpoSU1MZEVCZGwtTnpKNlBHTmpuQlc?oc=5",
-   "sources": [
-    "6abc Action News",
-    "Google News Philadelphia"
-   ],
-   "cat": "local",
-   "base": 115,
-   "pub": "2026-12-17T12:01:58+00:00",
-   "first_seen": "2026-12-17T14:41:32.206961+00:00",
-   "last_seen": "2026-12-19T07:55:06.870295+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797518492_8": {
-   "title": "Flyers extend their winning streak with victory over Rangers",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZSE85T0pUWmJFbEdDQjVkMHBDM2wwZldXX1hBclB3R21HODFUTWJNdEZ3cURfQkFKNFVybzVOQXItb1hTdWFQSGNlX2VPV3hMTE56Z1drMTQzSWItYXFjNGVycWhmUlg5MEJ5VVJKVUE1b0dDeFBFQw?oc=5",
-   "sources": [
-    "Google News Philadelphia",
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-17T13:37:58+00:00",
-   "first_seen": "2026-12-17T14:41:32.206961+00:00",
-   "last_seen": "2026-12-18T02:19:51.975167+00:00",
-   "team": "flyers",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797518492_9": {
-   "title": "3 things to watch as the Mavericks look to extend their win streak at the Philadelphia 76ers",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUVZGZDc3b2d2UngxNzFqRURYa2c3VmJycmhqczd0LXdWNGxqcWtaM1NtZUpzaEhfOVpWT2VTbDV2YS10cE1tRFBFemlIRm1HcF85b09hRVc1cEdSQ2VpcnNmLTRUWl9DWDNWcUx0T1VfY0hYU3F5SDdTbHRuSFl1cmxwbXE0eXR3RHFDRncwc1RmVzJUbVUyY1laRF9mbkJEWGx1aHotejdpc3dMa3pzSHU1cU4yaVBiaGFSMWVrS1phTGdHYXk3NWFtNjFvdF84aHNjOUdvMDQ4aGhkemc?oc=5",
-   "sources": [
-    "Google News Philadelphia",
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-17T13:30:14+00:00",
-   "first_seen": "2026-12-17T14:41:32.206961+00:00",
-   "last_seen": "2026-12-19T07:55:06.870295+00:00",
-   "team": "sixers",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797518492_12": {
-   "title": "What was one trade that you wish the Phillies made?",
-   "link": "https://www.thegoodphight.com/phillies-discussion/90196/what-was-one-trade-that-you-wish-the-phillies-made",
-   "sources": [
-    "Google News Philly Sports",
-    "The Good Phight"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-17T14:00:00+00:00",
-   "first_seen": "2026-12-17T14:41:32.206961+00:00",
-   "last_seen": "2026-12-19T13:39:22.574671+00:00",
-   "team": "phillies",
-   "trust": 3,
    "gate": 0,
    "cas": 0,
    "changelog": false
@@ -538,23 +363,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1797535550_14": {
-   "title": "Phillies Should Definitely Avoid This $155 Million Trade",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNTdZc0NiZkVneGNNZ1hodDJBVmlLN1BsRENGOV9feGdJcndISEE4NS1FZTBEc3FFSzdFRlBjdml0Q2xRTlluaXdWcHV2S0RSQW44T040TGVoOU02cEljMm1KN1ctN1lqZ0JlQTVaNE9SczVlQllEOHZURGUwZlo1MlEyaWplTHM4ZEJDNVJCV0dEUWZB?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-17T12:00:35+00:00",
-   "first_seen": "2026-12-17T19:25:50.242855+00:00",
-   "last_seen": "2026-12-17T19:25:50.242855+00:00",
-   "team": "phillies",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1797535550_20": {
    "title": "Musk Teases Optimus Will Clean and Charge Tesla Robotaxis by End of 2027",
    "link": "https://www.notateslaapp.com/news/5214/musk-teases-optimus-will-clean-and-charge-tesla-robotaxis-by-end-of-2027",
@@ -584,7 +392,7 @@
    "base": 80,
    "pub": "2026-12-17T17:20:00+00:00",
    "first_seen": "2026-12-17T19:25:50.242855+00:00",
-   "last_seen": "2026-12-19T23:27:33.601873+00:00",
+   "last_seen": "2026-12-20T02:16:47.899897+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -790,7 +598,7 @@
    "base": 110,
    "pub": "2026-12-17T20:48:00+00:00",
    "first_seen": "2026-12-17T23:00:16.323714+00:00",
-   "last_seen": "2026-12-19T23:27:33.601873+00:00",
+   "last_seen": "2026-12-20T02:16:47.899897+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -807,7 +615,7 @@
    "base": 110,
    "pub": "2026-12-17T19:30:46+00:00",
    "first_seen": "2026-12-17T23:00:16.323714+00:00",
-   "last_seen": "2026-12-19T23:27:33.601873+00:00",
+   "last_seen": "2026-12-20T02:16:47.899897+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -825,27 +633,10 @@
    "base": 80,
    "pub": "2026-12-17T20:20:37+00:00",
    "first_seen": "2026-12-17T23:00:16.323714+00:00",
-   "last_seen": "2026-12-19T23:27:33.601873+00:00",
+   "last_seen": "2026-12-20T02:16:47.899897+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797560391_5": {
-   "title": "WATCH:  Passenger jet nearly collides with van on runway in Australia",
-   "link": "https://abcnews.com/video/139022364/",
-   "sources": [
-    "ABC News"
-   ],
-   "cat": "breaking",
-   "base": 120,
-   "pub": "2026-12-18T01:18:41+00:00",
-   "first_seen": "2026-12-18T02:19:51.975167+00:00",
-   "last_seen": "2026-12-19T23:27:33.601873+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 120,
    "cas": 0,
    "changelog": false
   },
@@ -1014,7 +805,7 @@
    "base": 80,
    "pub": "2026-12-18T04:07:16+00:00",
    "first_seen": "2026-12-18T08:27:49.914341+00:00",
-   "last_seen": "2026-12-19T23:27:33.601873+00:00",
+   "last_seen": "2026-12-20T02:16:47.899897+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -1120,7 +911,7 @@
    "base": 95,
    "pub": "2026-12-18T11:57:00+00:00",
    "first_seen": "2026-12-18T15:15:42.110120+00:00",
-   "last_seen": "2026-12-19T23:27:33.601873+00:00",
+   "last_seen": "2026-12-20T02:16:47.899897+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1258,7 +1049,7 @@
    "base": 80,
    "pub": "2026-12-18T02:46:00+00:00",
    "first_seen": "2026-12-18T15:15:42.110120+00:00",
-   "last_seen": "2026-12-19T23:27:33.601873+00:00",
+   "last_seen": "2026-12-20T02:16:47.899897+00:00",
    "team": "phillies",
    "trust": 2,
    "gate": 0,
@@ -1293,7 +1084,7 @@
    "base": 80,
    "pub": "2026-12-18T09:10:34+00:00",
    "first_seen": "2026-12-18T15:15:42.110120+00:00",
-   "last_seen": "2026-12-19T23:27:33.601873+00:00",
+   "last_seen": "2026-12-20T02:16:47.899897+00:00",
    "team": "flyers",
    "trust": 2,
    "gate": 0,
@@ -1311,7 +1102,7 @@
    "base": 80,
    "pub": "2026-12-18T09:18:37+00:00",
    "first_seen": "2026-12-18T15:15:42.110120+00:00",
-   "last_seen": "2026-12-19T23:27:33.601873+00:00",
+   "last_seen": "2026-12-20T02:16:47.899897+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1362,7 +1153,7 @@
    "base": 80,
    "pub": "2026-12-18T14:03:28+00:00",
    "first_seen": "2026-12-18T15:15:42.110120+00:00",
-   "last_seen": "2026-12-19T23:27:33.601873+00:00",
+   "last_seen": "2026-12-20T02:16:47.899897+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1569,7 +1360,7 @@
    "base": 80,
    "pub": "2026-12-18T15:06:53+00:00",
    "first_seen": "2026-12-18T23:11:56.135009+00:00",
-   "last_seen": "2026-12-19T02:11:16.525370+00:00",
+   "last_seen": "2026-12-20T02:16:47.899897+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1604,7 +1395,7 @@
    "base": 80,
    "pub": "2026-12-19T01:18:00+00:00",
    "first_seen": "2026-12-19T02:11:16.525370+00:00",
-   "last_seen": "2026-12-19T20:37:54.760289+00:00",
+   "last_seen": "2026-12-20T02:16:47.899897+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -1718,13 +1509,14 @@
    "title": "NFL Week 15: Seattle Seahawks look to extend winning streak against struggling Philadelphia Eagles",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdnZoUGVZS1BOWUI5SWRzNHRBZEEySDQxWE5mcUtGZ2hSQnRtTGJzczhDbEdlbS16WU5ZSU50OGRhS0xObWQ5dXgxQk16OTlkYWNCMjNjMXpVVEhSQWhZWnZ4cFRIWTB0dmpnWVhUajhkWE5CMjJUbWJXUTAwWjV6cnJXZmEyeGUyTmtQUnpKaUp6bEs5U3NfLUxPUmtJcUt4VkVNVmZUNkZ3T094djNKNC1tbllHQnZPU2J2U0pRRTl1aXpPcy0yUjhxelBobEswS2hxcWpEVEZ4TTR40gHiAUFVX3lxTE9YdWZlSHJ4TUNOODE5TzFETjk2Smt6THg4aU1fVmQ1bHBldFBMS3VsQm1wTktjVGk5cnZvbkltRGFqMlBqMTZvOXRJREFCTWs2ZXFIaHRUT1hRSFlnbF9lVHdXdXQ2QzU0MWE4UlloTFZJV1hleENlbV83Tnc0TldsXzd1cWYyeU9aVVRaZHZxOEotOF9GckVJZE93X3hDSkRFOGp6bm1QYUViUUt6M2s1Q0RCQ1RGZWxtWkxnc2tJcmQyWWNQX3VwczJaSjdSNklxbW1UNlNKWVMyWXNWVTN6Nmc?oc=5",
    "sources": [
+    "Google News Philadelphia",
     "Google News Philly Sports"
    ],
    "cat": "sports",
    "base": 80,
    "pub": "2026-12-19T05:10:57+00:00",
    "first_seen": "2026-12-19T07:55:06.870295+00:00",
-   "last_seen": "2026-12-19T07:55:06.870295+00:00",
+   "last_seen": "2026-12-20T02:16:47.899897+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -1758,7 +1550,7 @@
    "base": 80,
    "pub": "2026-12-19T03:15:00+00:00",
    "first_seen": "2026-12-19T07:55:06.870295+00:00",
-   "last_seen": "2026-12-19T13:39:22.574671+00:00",
+   "last_seen": "2026-12-20T02:16:47.899897+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1775,7 +1567,7 @@
    "base": 60,
    "pub": "2026-12-19T10:00:59+00:00",
    "first_seen": "2026-12-19T13:39:22.574671+00:00",
-   "last_seen": "2026-12-19T23:27:33.601873+00:00",
+   "last_seen": "2026-12-20T02:16:47.899897+00:00",
    "team": null,
    "trust": 2,
    "gate": 60,
@@ -1826,7 +1618,7 @@
    "base": 110,
    "pub": "2026-12-19T10:33:24+00:00",
    "first_seen": "2026-12-19T13:39:22.574671+00:00",
-   "last_seen": "2026-12-19T23:27:33.601873+00:00",
+   "last_seen": "2026-12-20T02:16:47.899897+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1844,7 +1636,7 @@
    "base": 80,
    "pub": "2026-12-18T07:00:45+00:00",
    "first_seen": "2026-12-19T13:39:22.574671+00:00",
-   "last_seen": "2026-12-19T23:27:33.601873+00:00",
+   "last_seen": "2026-12-20T02:16:47.899897+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1913,7 +1705,7 @@
    "base": 80,
    "pub": "2026-12-19T16:22:00+00:00",
    "first_seen": "2026-12-19T17:52:41.507765+00:00",
-   "last_seen": "2026-12-19T23:27:33.601873+00:00",
+   "last_seen": "2026-12-20T02:16:47.899897+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1947,7 +1739,7 @@
    "base": 80,
    "pub": "2026-12-19T15:17:20+00:00",
    "first_seen": "2026-12-19T17:52:41.507765+00:00",
-   "last_seen": "2026-12-19T23:27:33.601873+00:00",
+   "last_seen": "2026-12-20T02:16:47.899897+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1964,7 +1756,7 @@
    "base": 75,
    "pub": "2026-12-19T17:12:11+00:00",
    "first_seen": "2026-12-19T20:37:54.760289+00:00",
-   "last_seen": "2026-12-19T23:27:33.601873+00:00",
+   "last_seen": "2026-12-20T02:16:47.899897+00:00",
    "team": null,
    "trust": 2,
    "gate": 60,
@@ -1981,7 +1773,7 @@
    "base": 80,
    "pub": "2026-12-19T13:50:51+00:00",
    "first_seen": "2026-12-19T20:37:54.760289+00:00",
-   "last_seen": "2026-12-19T23:27:33.601873+00:00",
+   "last_seen": "2026-12-20T02:16:47.899897+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1998,7 +1790,7 @@
    "base": 60,
    "pub": "2026-12-19T22:46:45+00:00",
    "first_seen": "2026-12-19T23:27:33.601873+00:00",
-   "last_seen": "2026-12-19T23:27:33.601873+00:00",
+   "last_seen": "2026-12-20T02:16:47.899897+00:00",
    "team": null,
    "trust": 3,
    "gate": 60,
@@ -2049,8 +1841,199 @@
    "base": 80,
    "pub": "2026-12-19T20:52:32+00:00",
    "first_seen": "2026-12-19T23:27:33.601873+00:00",
-   "last_seen": "2026-12-19T23:27:33.601873+00:00",
+   "last_seen": "2026-12-20T02:16:47.899897+00:00",
    "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797733007_0": {
+   "title": "Serbia seeks international help to investigate factory explosion",
+   "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    "BBC News"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2026-12-20T02:00:53+00:00",
+   "first_seen": "2026-12-20T02:16:47.899897+00:00",
+   "last_seen": "2026-12-20T02:16:47.899897+00:00",
+   "team": null,
+   "trust": 3,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797733007_4": {
+   "title": "Ohio school staff found 72 dead black vultures on the baseball fields. Tests confirmed bird flu, and scientists studying other die-offs watched black vultures eat their dead flockmates - A-Z Animals",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9fdkkyQy1oU2lVSGNHdm9JazlIWU9mbDZIalJXY2JlQlVhcmN4VVZqZTAzNXVMckFSWDhxZFJiaWxvVXJYdmhjd01WY3VwcTRqeHRYZk1WeFNVOW10MEM5OEZLVmhjQjBDR1Jfa3hpYURYRmlFYWM1aw?oc=5",
+   "sources": [
+    "Google News Top Stories"
+   ],
+   "cat": "breaking",
+   "base": 95,
+   "pub": "2026-12-19T19:28:02+00:00",
+   "first_seen": "2026-12-20T02:16:47.899897+00:00",
+   "last_seen": "2026-12-20T02:16:47.899897+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 72,
+   "changelog": false
+  },
+  "s1797733007_6": {
+   "title": "13 year old Iranian girl invades pitch to hug favourite player",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "cat": "breaking",
+   "base": 120,
+   "pub": "2026-12-20T01:41:09+00:00",
+   "first_seen": "2026-12-20T02:16:47.899897+00:00",
+   "last_seen": "2026-12-20T02:16:47.899897+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 120,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797733007_7": {
+   "title": "Cuban president warns of \u2018Hell on Earth\u2019 if US invades",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "cat": "breaking",
+   "base": 120,
+   "pub": "2026-12-20T00:05:33+00:00",
+   "first_seen": "2026-12-20T02:16:47.899897+00:00",
+   "last_seen": "2026-12-20T02:16:47.899897+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 120,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797733007_8": {
+   "title": "Eagles-Seahawks final score: Philadelphia eliminated from playoff contention in elegant tank loss",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZkdSMEZFQUxhQzJSeWhQRU96bmNSbkF1VTV6cE0yOUpDQzItazN3MnFkS2pMa0sxdkxVakxacTU5TENuaVBTQnJTNHZjdEhCLUZvcEJWV2VsdVFMaHJhOWp5TndKNjhwcmNuM3l2VnMwdXdjZFlMVk5VRTBMSFgtMk1wTmpmMjlxTGdXV2VWVTJORk1yOWRVUUF0M3RRc2xBSm56TGNwV1JVVmNCbUE0SENxQng2V0NmcnNMYm5kYnZXSFpFX0tRbUxPMFNyUmpwWmRROQ?oc=5",
+   "sources": [
+    "Bleeding Green Nation",
+    "Google News Philadelphia"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-12-20T01:23:00+00:00",
+   "first_seen": "2026-12-20T02:16:47.899897+00:00",
+   "last_seen": "2026-12-20T02:16:47.899897+00:00",
+   "team": "eagles",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797733007_9": {
+   "title": "Seahawks escape Eagles with comeback win. Where do they stand in NFC playoff race?",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNenF2MHR6V3k2a3hxSGFScXZnMm1IT1ZwelhaU2ZPdklIVlFRZDJ5LWJEOC1NRVljNTVrY3RBcmU1ckdUblpkRl9HVHRpRVZkeEZCaHdMRHZMVGhKSTVGS2ZmYlo5dHg1ek94bDh4V3JWblpQNHVBdVdWTHJzTVV0cW9zczBsVWtzSzhueUpWd3NsbDRvcjE4ZGdDdGlDcXBFU0E?oc=5",
+   "sources": [
+    "Google News Philadelphia",
+    "Google News Philly Sports"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-12-20T00:59:00+00:00",
+   "first_seen": "2026-12-20T02:16:47.899897+00:00",
+   "last_seen": "2026-12-20T02:16:47.899897+00:00",
+   "team": "eagles",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797733007_11": {
+   "title": "Roob's Observations as Eagles fail to upset Seahawks, eliminated from playoffs",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVUhsZWc3YWFyNTRoS2pLdUcyUmlQV3VsUWh5d0ZzYXJyWFNkQl84Q3NVMElPa041RjlqTFVhOTlLWXZyRDkzT2dEcmZPQ1BTZGl5ZzNhaWtFUlduTEJDWWdESDIwYUZOOXB5VGVDT3RqNko5N0lBcDBjVy05VXJ5OU5xSTN5Sy1hWWRXbzI5cWxPVW8?oc=5",
+   "sources": [
+    "Google News Philadelphia"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-12-19T20:00:37+00:00",
+   "first_seen": "2026-12-20T02:16:47.899897+00:00",
+   "last_seen": "2026-12-20T02:16:47.899897+00:00",
+   "team": "eagles",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797733007_12": {
+   "title": "Eagles eliminated from playoff contention for first time under Nick Sirianni",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS3hRTEVMRXlacW05akxmZ0cxWld0U20wMUkxQTZvdTJLTVBiYm5RUHZheTZiY1hDRjlkN3AwQzNEamhLQV8wZHpvZFJMWEdDcGwyOVlWVTJaY3ZNQm9SdGVEQ2M2ZnhYaVFKNFlQTFVTZDBXTzN5RmpKMWZCcmNjSTBSbTNmWjBtUlE0YldzcGlJYkJMVkM1eVhRNA?oc=5",
+   "sources": [
+    "Google News Philadelphia"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-12-20T01:07:00+00:00",
+   "first_seen": "2026-12-20T02:16:47.899897+00:00",
+   "last_seen": "2026-12-20T02:16:47.899897+00:00",
+   "team": "eagles",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797733007_13": {
+   "title": "Seahawks bounce back from allowing big plays to beat Eagles and aid playoff hopes",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdjVORGZzZkFmVW93VG9Sdi1rVlBwMmhNaGFTVEdaQ1RibU5NYTNMSjdZWnFiaVVuc0hBTk9xazc4c05zYUtpRkhVd3RPNnhRV1JqZGN4aUpwY0dkRkhJVVRCbl9KbDVYNUM5akRDU3dzR1lWSnAtYVhveThpVXpWeFJrMTNUdmVEYnRsRjNfQkFOd0tQajNUR2JvUjlrYUM1cTFkcnh3?oc=5",
+   "sources": [
+    "Google News Philadelphia",
+    "Google News Philly Sports"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-12-20T01:48:08+00:00",
+   "first_seen": "2026-12-20T02:16:47.899897+00:00",
+   "last_seen": "2026-12-20T02:16:47.899897+00:00",
+   "team": "eagles",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797733007_14": {
+   "title": "JSN smashes franchise record as Seahawks beat Philadelphia Eagles 25-17",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOaXN0M3RFX1I0TGU1NDFGS1JYVE9RYl9mQkM0Vi11WG1IdldtbERXVllyMkdPOFNFZVVZcFhTQm84V3k2SnJDcXhsdHhESkVmdFpmcFlyRHRxcnJUUFFFcUZQbmdrejNyVXNFbUM3Q1pxSGVBbWU0MjI1bXdmNGxkT1ZnZ3o1anV1b3EtNGVnakp2dk91SFQwNGNhUDVuOEhrM29PdWpzZDFCWlMtbmtHY1k2NHNSekRUemJTY0xXQzc5MW1oME1IU0hVYU45eEFaUTExY25odjh1UzBidk9DeW9fOUk1d2tQZnRqTm5mNTBCWDFmc0J5Sg?oc=5",
+   "sources": [
+    "Google News Philadelphia",
+    "Google News Philly Sports"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-12-20T00:55:00+00:00",
+   "first_seen": "2026-12-20T02:16:47.899897+00:00",
+   "last_seen": "2026-12-20T02:16:47.899897+00:00",
+   "team": "eagles",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797733007_19": {
+   "title": "4 winners (and 4 losers) from Eagles' season-ending loss to the Seahawks",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVVhEd1ZrcjV2ZmlvR2pOUXNxbF9kSG9PVm1OdVNEbU5zWXN6eEVOZFFkcGpWZFk0cW9YTFRmUHpYd0F0ejVhN3ZibXRUMWZ3dDNiMHRtWDVnTTRlX0ptMUprUzV2SnNOM1pQVkRRQVA2YzJTWXk1ckUwaFI0UVNpRzlvOWxSZ1gyekN3ZERZckRSbmdoYmtMSmx6Mk5uUQ?oc=5",
+   "sources": [
+    "Google News Philly Sports"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-12-20T01:00:00+00:00",
+   "first_seen": "2026-12-20T02:16:47.899897+00:00",
+   "last_seen": "2026-12-20T02:16:47.899897+00:00",
+   "team": "eagles",
    "trust": 2,
    "gate": 0,
    "cas": 0,
@@ -2067,8 +2050,8 @@
    "modified": ""
   },
   "https://www.pbs.org/newshour/feeds/rss/headlines": {
-   "etag": "W/\"e71c39ddebe164e201309fad1a001d12\"",
-   "modified": "Sat, 19 Dec 2026 23:13:35 GMT"
+   "etag": "W/\"ecb1051742dd1de9abcbcfb6fc6e0da1\"",
+   "modified": "Sun, 20 Dec 2026 02:03:37 GMT"
   },
   "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -2080,15 +2063,15 @@
   },
   "https://www.cbsnews.com/latest/rss/main": {
    "etag": "",
-   "modified": "Sat, 19 Dec 2026 23:23:40 GMT"
+   "modified": "Sun, 20 Dec 2026 02:13:38 GMT"
   },
   "https://abcnews.go.com/abcnews/topstories": {
    "etag": "",
    "modified": ""
   },
   "https://www.aljazeera.com/xml/rss/all.xml": {
-   "etag": "W/\"9a71d72c34d3872ec6e416293761efbb\"",
-   "modified": "Sat, 19 Dec 2026 22:50:07 GMT"
+   "etag": "W/\"2900f41c9d091bb61286cf0a9ce8db7b\"",
+   "modified": "Sun, 20 Dec 2026 02:00:04 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -2096,7 +2079,7 @@
   },
   "https://6abc.com/feed/": {
    "etag": "",
-   "modified": "Sat, 19 Dec 2026 23:27:39 GMT"
+   "modified": "Sun, 20 Dec 2026 02:16:59 GMT"
   },
   "https://whyy.org/feed/": {
    "etag": "\"c86c8ca60eddee450b3ad204bb89e971\"",
@@ -2104,10 +2087,10 @@
   },
   "https://www.phillyvoice.com/feed/": {
    "etag": "",
-   "modified": "Sat, 19 Dec 2026 22:49:01 GMT"
+   "modified": "Sun, 20 Dec 2026 01:15:07 GMT"
   },
   "https://www.bleedinggreennation.com/rss/index.xml": {
-   "etag": "W/\"b3efbf9286948faa43798d29b64d2b2a\"",
+   "etag": "W/\"f94fa30116713c945f949a50e76e4335\"",
    "modified": ""
   },
   "https://www.broadstreethockey.com/rss/index.xml": {
@@ -2119,7 +2102,7 @@
    "modified": ""
   },
   "https://www.libertyballers.com/rss/index.xml": {
-   "etag": "W/\"3aa0ee88037bc4ef071744092c248c28\"",
+   "etag": "W/\"601298ea17f30f86acbf5aeb31c9125b\"",
    "modified": ""
   },
   "https://www.crossingbroad.com/feed/": {
