@@ -4,15 +4,39 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 16:03:47 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:01:16 +0000</lastBuildDate>
     <ttl>20</ttl>
     <item>
-      <title>🦅 Cowboys eliminated from third consecutive postseason</title>
-      <link>https://www.bleedinggreennation.com/general/194436/cowboys-eliminated-from-third-consecutive-postseason</link>
-      <guid isPermaLink="true">https://www.bleedinggreennation.com/general/194436/cowboys-eliminated-from-third-consecutive-postseason</guid>
-      <pubDate>Mon, 21 Dec 2026 01:58:31 +0000</pubDate>
-      <category>sports</category>
-      <description>Bleeding Green Nation - Dec 20, 08:58 PM ET</description>
+      <title>🌍 Joseph Rogers killed in shooting, Cypress, Texas-area home invasion; Scotty Lyon charged with murder</title>
+      <link>https://6abc.com/story/joseph-rogers-killed-shooting-cypress-texas-area-home-invasion-scotty-lyon-charged-murder/20185680/</link>
+      <guid isPermaLink="true">https://6abc.com/story/joseph-rogers-killed-shooting-cypress-texas-area-home-invasion-scotty-lyon-charged-murder/20185680/</guid>
+      <pubDate>Mon, 21 Dec 2026 21:18:57 +0000</pubDate>
+      <category>breaking</category>
+      <description>6abc Action News - Dec 21, 04:18 PM ET</description>
+    </item>
+    <item>
+      <title>🌍 Congress passes bill to ban prediction market bets on deaths, assassinations and wars</title>
+      <link>https://www.pbs.org/newshour/nation/congress-passes-bill-to-ban-prediction-market-bets-on-deaths-assassinations-and-wars</link>
+      <guid isPermaLink="true">https://www.pbs.org/newshour/nation/congress-passes-bill-to-ban-prediction-market-bets-on-deaths-assassinations-and-wars</guid>
+      <pubDate>Mon, 21 Dec 2026 19:55:16 +0000</pubDate>
+      <category>breaking</category>
+      <description>PBS NewsHour - Dec 21, 02:55 PM ET</description>
+    </item>
+    <item>
+      <title>⚡ Tesla Launches FSD in Switzerland Ahead of EU-Wide Rollout</title>
+      <link>https://www.notateslaapp.com/news/5226/tesla-launches-fsd-in-switzerland-ahead-of-eu-wide-rollout</link>
+      <guid isPermaLink="true">https://www.notateslaapp.com/news/5226/tesla-launches-fsd-in-switzerland-ahead-of-eu-wide-rollout</guid>
+      <pubDate>Mon, 21 Dec 2026 17:17:00 +0000</pubDate>
+      <category>tesla</category>
+      <description>Google News Tesla, Not a Tesla App - Dec 21, 12:17 PM ET</description>
+    </item>
+    <item>
+      <title>🤖 OpenAI wants partners for GPT-Ada, a powerful unreleased AI model</title>
+      <link>https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/</guid>
+      <pubDate>Mon, 21 Dec 2026 18:05:35 +0000</pubDate>
+      <category>ai</category>
+      <description>TechCrunch AI - Dec 21, 01:05 PM ET</description>
     </item>
   </channel>
 </rss>
