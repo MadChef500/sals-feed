@@ -1,22 +1,5 @@
 {
  "stories": {
-  "s1797666906_34": {
-   "title": "Not Robotaxis. Not Energy. The Business Elon Musk Says Will Be 80% of Tesla's Revenue Doesn't Have a Single Paying Customer Yet.",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcHdtNWlhMzZiZWYwdnZBQlJ6ZHFid2d4MjQxZW5vdVFUWTZtWUMzOVFrM2p2dUp4bFQydFdza0k2QnNGREdaVEpaa1YyUlhJWWhUNDAtOTlIUXBDdThvRXQzOXk1SkdfY21KSG9jOU1BWGZKVXhoSmxTZU5XWm5UXy05MW5QVHNtT2FpNE42Uy1kRnJuUkczLXgtTFJtQ1E3UU5VbkpyU1lMcFdDR29mVmN1d0dsaHozajNXYjRpQjJ5MWtBYThfeFJJdTJNWVAwaHpRcEozQWlwbXVWLU1KcGkwLTZWT3Y1c0xHN2dNVHpEUUsyYlNtWA?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-12-19T03:15:00+00:00",
-   "first_seen": "2026-12-19T07:55:06.870295+00:00",
-   "last_seen": "2026-12-21T23:01:16.862862+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1797687562_26": {
    "title": "2026 Tesla Holiday Update Features: Santa Mode Driving Visuals, Rearview Camera in FSD, Blind Spot Camera for legacy Model S/X, more",
    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNV09kSV9wUzd3X0tZZHhyczFvMEFERUJKZHBvYWlvSHp1WWhQLTJJQnVWd2F6aXl2SEg4bmxPdTQtN0hMWEwzUHNzVVJzYTlVdzBfZ3Z6cWd1WjVDSHBaM1dSV1ZOQno0cmNKc3NIanFXMWRHODN0ZDQycEwzLWcyWElaWlFyQ1c4UWktX1JuOUdtamozSVdiZVVwN3BHYkpONWRVQ2ppclBPZkk5UjNPQXFwZFJrYkV4YklxRzRZUGlsLWlKX3JmNFdtYzIwWklaRXJDaUdBMmhHUDYzRzhNaGtEVDFDN2VpMm5iSVVYaURmUVhKQ1JrRFBBVHY?oc=5",
@@ -28,23 +11,6 @@
    "pub": "2026-12-19T10:33:24+00:00",
    "first_seen": "2026-12-19T13:39:22.574671+00:00",
    "last_seen": "2026-12-21T06:31:46.409480+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797687562_38": {
-   "title": "Key facts: Tesla's appeal stalls; EU clears supervised FSD; taxi ops paused after crash",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdDRWV3ViYV82U1R1LVVhanN5MmZqQjhPMEhTelBZcExPdExuM3Y0SF9QNFdvZndaVjBiRTN5UXVxTWtQVDhqdzBWNkR4c0ZERXNGVnJsYWgxekFCSDdXWVpMSGhmWkJlMGN6VUNtZWZIRU1KWDczVmRaNm1Dd0F6TnVfNVNiaFJ3MmlaanBNcEVDbFJqdkVnZy11Umx2d2x6bjdzYzRQS1hCUHcycDJTQ0lUOWlOM3JFNkJmMGNhaUVrUmlwc3hVLXdyZWdEU0dKNW5zcXVPaHpFZUNMQ0cw?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-12-19T08:00:00+00:00",
-   "first_seen": "2026-12-19T13:39:22.574671+00:00",
-   "last_seen": "2026-12-19T13:39:22.574671+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -130,116 +96,8 @@
    "base": 110,
    "pub": "2026-12-19T20:52:32+00:00",
    "first_seen": "2026-12-19T23:27:33.601873+00:00",
-   "last_seen": "2026-12-22T10:53:53.975410+00:00",
+   "last_seen": "2026-12-22T17:45:02.451573+00:00",
    "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797733007_8": {
-   "title": "Eagles-Seahawks final score: Philadelphia eliminated from playoff contention in elegant tank loss",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZkdSMEZFQUxhQzJSeWhQRU96bmNSbkF1VTV6cE0yOUpDQzItazN3MnFkS2pMa0sxdkxVakxacTU5TENuaVBTQnJTNHZjdEhCLUZvcEJWV2VsdVFMaHJhOWp5TndKNjhwcmNuM3l2VnMwdXdjZFlMVk5VRTBMSFgtMk1wTmpmMjlxTGdXV2VWVTJORk1yOWRVUUF0M3RRc2xBSm56TGNwV1JVVmNCbUE0SENxQng2V0NmcnNMYm5kYnZXSFpFX0tRbUxPMFNyUmpwWmRROQ?oc=5",
-   "sources": [
-    "Bleeding Green Nation",
-    "Google News Philadelphia",
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-20T01:23:00+00:00",
-   "first_seen": "2026-12-20T02:16:47.899897+00:00",
-   "last_seen": "2026-12-21T16:03:47.016681+00:00",
-   "team": "eagles",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797733007_9": {
-   "title": "Seahawks escape Eagles with comeback win. Where do they stand in NFC playoff race?",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNenF2MHR6V3k2a3hxSGFScXZnMm1IT1ZwelhaU2ZPdklIVlFRZDJ5LWJEOC1NRVljNTVrY3RBcmU1ckdUblpkRl9HVHRpRVZkeEZCaHdMRHZMVGhKSTVGS2ZmYlo5dHg1ek94bDh4V3JWblpQNHVBdVdWTHJzTVV0cW9zczBsVWtzSzhueUpWd3NsbDRvcjE4ZGdDdGlDcXBFU0E?oc=5",
-   "sources": [
-    "Google News Philadelphia",
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-20T00:59:00+00:00",
-   "first_seen": "2026-12-20T02:16:47.899897+00:00",
-   "last_seen": "2026-12-20T02:16:47.899897+00:00",
-   "team": "eagles",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797733007_12": {
-   "title": "Eagles eliminated from playoff contention for first time under Nick Sirianni",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS3hRTEVMRXlacW05akxmZ0cxWld0U20wMUkxQTZvdTJLTVBiYm5RUHZheTZiY1hDRjlkN3AwQzNEamhLQV8wZHpvZFJMWEdDcGwyOVlWVTJaY3ZNQm9SdGVEQ2M2ZnhYaVFKNFlQTFVTZDBXTzN5RmpKMWZCcmNjSTBSbTNmWjBtUlE0YldzcGlJYkJMVkM1eVhRNA?oc=5",
-   "sources": [
-    "Google News Philadelphia",
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-20T01:07:00+00:00",
-   "first_seen": "2026-12-20T02:16:47.899897+00:00",
-   "last_seen": "2026-12-20T21:58:39.611554+00:00",
-   "team": "eagles",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797733007_13": {
-   "title": "Seahawks bounce back from allowing big plays to beat Eagles and aid playoff hopes",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdjVORGZzZkFmVW93VG9Sdi1rVlBwMmhNaGFTVEdaQ1RibU5NYTNMSjdZWnFiaVVuc0hBTk9xazc4c05zYUtpRkhVd3RPNnhRV1JqZGN4aUpwY0dkRkhJVVRCbl9KbDVYNUM5akRDU3dzR1lWSnAtYVhveThpVXpWeFJrMTNUdmVEYnRsRjNfQkFOd0tQajNUR2JvUjlrYUM1cTFkcnh3?oc=5",
-   "sources": [
-    "Google News Philadelphia",
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-20T01:48:08+00:00",
-   "first_seen": "2026-12-20T02:16:47.899897+00:00",
-   "last_seen": "2026-12-20T14:33:12.452753+00:00",
-   "team": "eagles",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797733007_14": {
-   "title": "JSN smashes franchise record as Seahawks beat Philadelphia Eagles 25-17",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOaXN0M3RFX1I0TGU1NDFGS1JYVE9RYl9mQkM0Vi11WG1IdldtbERXVllyMkdPOFNFZVVZcFhTQm84V3k2SnJDcXhsdHhESkVmdFpmcFlyRHRxcnJUUFFFcUZQbmdrejNyVXNFbUM3Q1pxSGVBbWU0MjI1bXdmNGxkT1ZnZ3o1anV1b3EtNGVnakp2dk91SFQwNGNhUDVuOEhrM29PdWpzZDFCWlMtbmtHY1k2NHNSekRUemJTY0xXQzc5MW1oME1IU0hVYU45eEFaUTExY25odjh1UzBidk9DeW9fOUk1d2tQZnRqTm5mNTBCWDFmc0J5Sg?oc=5",
-   "sources": [
-    "Google News Philadelphia",
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-20T00:55:00+00:00",
-   "first_seen": "2026-12-20T02:16:47.899897+00:00",
-   "last_seen": "2026-12-21T23:01:16.862862+00:00",
-   "team": "eagles",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797733007_19": {
-   "title": "4 winners (and 4 losers) from Eagles' season-ending loss to the Seahawks",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVVhEd1ZrcjV2ZmlvR2pOUXNxbF9kSG9PVm1OdVNEbU5zWXN6eEVOZFFkcGpWZFk0cW9YTFRmUHpYd0F0ejVhN3ZibXRUMWZ3dDNiMHRtWDVnTTRlX0ptMUprUzV2SnNOM1pQVkRRQVA2YzJTWXk1ckUwaFI0UVNpRzlvOWxSZ1gyekN3ZERZckRSbmdoYmtMSmx6Mk5uUQ?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-20T01:00:00+00:00",
-   "first_seen": "2026-12-20T02:16:47.899897+00:00",
-   "last_seen": "2026-12-20T02:16:47.899897+00:00",
-   "team": "eagles",
    "trust": 2,
    "gate": 0,
    "cas": 0,
@@ -254,59 +112,6 @@
    "cat": "sports",
    "base": 80,
    "pub": "2026-12-20T06:04:34+00:00",
-   "first_seen": "2026-12-20T08:14:14.686075+00:00",
-   "last_seen": "2026-12-20T08:14:14.686075+00:00",
-   "team": "eagles",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797754454_12": {
-   "title": "Seahawks escape Eagles to bolster playoff position, as injury spoils Joe Milton III\u2019s big day",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNenF2MHR6V3k2a3hxSGFScXZnMm1IT1ZwelhaU2ZPdklIVlFRZDJ5LWJEOC1NRVljNTVrY3RBcmU1ckdUblpkRl9HVHRpRVZkeEZCaHdMRHZMVGhKSTVGS2ZmYlo5dHg1ek94bDh4V3JWblpQNHVBdVdWTHJzTVV0cW9zczBsVWtzSzhueUpWd3NsbDRvcjE4ZGdDdGlDcXBFU0E?oc=5",
-   "sources": [
-    "Google News Philadelphia",
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 110,
-   "pub": "2026-12-20T03:20:36+00:00",
-   "first_seen": "2026-12-20T08:14:14.686075+00:00",
-   "last_seen": "2026-12-21T16:03:47.016681+00:00",
-   "team": "eagles",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797754454_13": {
-   "title": "Seahawks rally for critical win to remain in playoff position, officially eliminate Eagles from contention",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ2NlQ2lZVGlLSkhpZ0tySHloSXJiWnVISWU4NW02SUM2Qlh0bjFQbHFWbUNOU0FsRnpmVjlCODlVbGZOdFdXZDljLWRCT0xRdkxoNWNlSTFsMUVNaC1RakdKS0xDR2VuaXotbGtVRTZtUTl1SEswMVlQeEhKVW9iaXpObk9Id0YwUjV0MHJIYlN3WUZvNmw4TEpRTFhfN0x5NDVkZ3VEMmdLaEFSNHBEQlJTTllualRKQ05EbjNsX2xaNldMZzJnTA?oc=5",
-   "sources": [
-    "Google News Philadelphia",
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-20T01:33:02+00:00",
-   "first_seen": "2026-12-20T08:14:14.686075+00:00",
-   "last_seen": "2026-12-20T14:33:12.452753+00:00",
-   "team": "eagles",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797754454_15": {
-   "title": "8 winners and 1 loser from Seattle Seahawks' 25-17 victory over the Eagles: Seattle strengthens its playoff chances",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRzIyU29xb21Ibk85eGRYSVlMVVVyMVJCMjdGOGJnWWZCcE9OZWU3UUhNS2pzLVZyUjVmWExuTVdSY2p0QVRnNFA1OTNXeHMxSnVQa3JaOG5ZXzB2ZmtIU3ZZcS1TcUxUS0R1cTg1bGpsdTVEZm5HX01XdDhOVDMxSTV5MGQ?oc=5",
-   "sources": [
-    "Google News Philadelphia"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-20T01:22:00+00:00",
    "first_seen": "2026-12-20T08:14:14.686075+00:00",
    "last_seen": "2026-12-20T08:14:14.686075+00:00",
    "team": "eagles",
@@ -345,41 +150,6 @@
    "first_seen": "2026-12-20T08:14:14.686075+00:00",
    "last_seen": "2026-12-20T14:33:12.452753+00:00",
    "team": "phillies",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797754454_33": {
-   "title": "3 Teams Phillies Could Engage in Brandon Marsh Trade Talks",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUVpNaHhPRHhtQXU0SVlSd0FZM0x3UW9WdW1QbU93YVBkSVFuVzRMVjdndFRlLWFUenJKZ0ExbW56LTlJZUlndGRtYnd1X3ZZeFlkcEFlc1QtTlFydW9PNTd5QjBNM2d0UEhkb19MeFlMRkw3TEI1Q01uUDdxeHFKNVBHRFdBSnVwMTZxanoxZTBpN2Q2U1o0S3VqYw?oc=5",
-   "sources": [
-    "Google News Philly Sports",
-    "The Good Phight"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-20T00:00:00+00:00",
-   "first_seen": "2026-12-20T08:14:14.686075+00:00",
-   "last_seen": "2026-12-21T23:01:16.862862+00:00",
-   "team": "phillies",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797754454_34": {
-   "title": "Joe Milton Gives Update After Scary Injury in Eagles Season-Ending Loss",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMmVRb1lIVG5RbTMtcjhsOTMwRkJld3o2UFZnUExDcEhUSXl2XzBuTWZMZzZDdlJHMi00UzZaUDFkUkZYYU1yNTNiUV9ZMFhPM3oxeUV3LXMzanMwZnNkcHN3Um1yeFZ6ejBLRmI4Q0hJMnprbGI5WUlvWGpEcDQ0RXlPR1hsWmJ1UXc?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 110,
-   "pub": "2026-12-20T04:55:00+00:00",
-   "first_seen": "2026-12-20T08:14:14.686075+00:00",
-   "last_seen": "2026-12-20T08:14:14.686075+00:00",
-   "team": "eagles",
    "trust": 2,
    "gate": 0,
    "cas": 0,
@@ -487,40 +257,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1797792342_3": {
-   "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
-   "link": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "cat": "breaking",
-   "base": 120,
-   "pub": "2026-12-20T15:29:28+00:00",
-   "first_seen": "2026-12-20T18:45:42.887517+00:00",
-   "last_seen": "2026-12-20T21:58:39.611554+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 120,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797792342_4": {
-   "title": "Explosion near Tehran kills two in suspected assassination",
-   "link": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "cat": "breaking",
-   "base": 180,
-   "pub": "2026-12-20T14:58:40+00:00",
-   "first_seen": "2026-12-20T18:45:42.887517+00:00",
-   "last_seen": "2026-12-20T18:45:42.887517+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 120,
-   "cas": 0,
-   "changelog": false
-  },
   "s1797792342_5": {
    "title": "2 people killed, several parked cars struck in separate Philadelphia crashes",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3lXMnJIRVl0cVdJS2ZVa0o2Qlp6Sm9TQTJ1UVltc0ZERkhyVDZLQWU1eW1qekV2SWt2bHJ1Uk1Bd3JzcV9tUUg2UTRLcWxIUjN3bV9PSnd1RnRzeVg2T2xDZDFVdzBFMGIxZ3J3M2tfaFVXVjBoY3YxV1JaOTk5bXY1bDc1Q3MwS2s3WTB2T3RYSlpDS1cxcDF0ZFFvSk40blJmM0R3NU5IQ08yS0NnelVBbk9tVUdJT01WcXFvQ0UwVlVobFZXaEdEXzdlSEHSAdcBQVVfeXFMUGJkanFvWW8zdWpQUEt0YW9uLXZLRnpDY1RoMkV5ZWo0UXM1VWlFVXR1RnhOQkQ5NXhWZTJ0WG9ZR2tzX2J5N25lUG9CN3R3Zk5ZRlRQN0xNZFhpbzZuZmpWZW5UVXNEa1Jfb0x6MUtTY0NjVkNESGttUkdGenNzWHdtdGZ3Vnk0ZFZvS2VJNDQ3ZTktVy05V19mTkJOdnJvMjVIUnRWY3BHbzV3bDhuaWdiZElzMmlFSGdxT3pLSXhmYW5lOFNWSjd6Uno3V0xYQkpmTUY4bmc?oc=5",
@@ -548,7 +284,7 @@
    "base": 80,
    "pub": "2026-12-20T15:49:49+00:00",
    "first_seen": "2026-12-20T18:45:42.887517+00:00",
-   "last_seen": "2026-12-22T10:53:53.975410+00:00",
+   "last_seen": "2026-12-22T17:45:02.451573+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -582,7 +318,7 @@
    "base": 80,
    "pub": "2026-12-20T15:41:31+00:00",
    "first_seen": "2026-12-20T18:45:42.887517+00:00",
-   "last_seen": "2026-12-22T10:53:53.975410+00:00",
+   "last_seen": "2026-12-22T17:45:02.451573+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -627,13 +363,14 @@
    "title": "Questions about the Eagles' future arise after getting eliminated from playoff contention",
    "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNOEJBUy1yMVpYQ2ExUUJlVGdXRmNNaTc5ODZFbU90bTkySEtsYVdlM3h0aThObG1sdFN4ZTRNYktMdkJZX2w0Vjl3LVktcnJidmM0OUFuTHdFbzFXSTRweDNCSjVUWUExRC1RVzlyaEc5azFUZ29kcEdaZEpyWXNhSThFSjhYRlVlZkdMVjVLc05nOG1nYW9icDVGUjBTVXFsSW05T2VSX1FSMGpVakg5ZXNuSUpvdlJqa0ZCVUNjNE8wWS1HZF9yamhiZENzWUIydHdwRUVWV1VoNVFOcXVvWE55VWFjd0E1MmYtRkZLaHdJVW44dG5rMWZCYklRSEpwOGw2ZE1ORUFtRjBVa2tUcE5ScUtBUQ?oc=5",
    "sources": [
+    "Bleeding Green Nation",
     "Google News Philly Sports"
    ],
    "cat": "sports",
    "base": 80,
    "pub": "2026-12-20T19:28:00+00:00",
    "first_seen": "2026-12-20T21:58:39.611554+00:00",
-   "last_seen": "2026-12-22T03:56:02.559426+00:00",
+   "last_seen": "2026-12-22T17:45:02.451573+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -709,23 +446,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1797834706_2": {
-   "title": "3 killed, 2 seriously injured in a fiery crash in Arlington, police say - Fort Worth Star-Telegram",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ENzZMWlBLdzdKdlNBSldoU2lvekVUWlM3RUJ0bHFaLUtLbng0aTlQXzdGZGdDOU1ZYy1fSmdRdmllQWFaWEZ4MU84RzVraE1yd1NURXlZTm10RWNiZDVZYmN4Z2JtOWp6bnY3YUpCbW96aFBLZEtUVGk0Y1M?oc=5",
-   "sources": [
-    "Google News Breaking"
-   ],
-   "cat": "breaking",
-   "base": 35,
-   "pub": "2026-12-20T16:57:00+00:00",
-   "first_seen": "2026-12-21T06:31:46.409480+00:00",
-   "last_seen": "2026-12-21T16:03:47.016681+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 3,
-   "changelog": false
-  },
   "s1797834706_5": {
    "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
    "link": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
@@ -772,7 +492,7 @@
    "base": 80,
    "pub": "2026-12-21T04:40:35+00:00",
    "first_seen": "2026-12-21T06:31:46.409480+00:00",
-   "last_seen": "2026-12-22T03:56:02.559426+00:00",
+   "last_seen": "2026-12-22T17:45:02.451573+00:00",
    "team": "flyers",
    "trust": 2,
    "gate": 0,
@@ -925,7 +645,7 @@
    "base": 110,
    "pub": "2026-12-21T15:16:16+00:00",
    "first_seen": "2026-12-21T16:03:47.016681+00:00",
-   "last_seen": "2026-12-22T03:56:02.559426+00:00",
+   "last_seen": "2026-12-22T17:45:02.451573+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -942,7 +662,7 @@
    "base": 110,
    "pub": "2026-12-21T11:00:00+00:00",
    "first_seen": "2026-12-21T16:03:47.016681+00:00",
-   "last_seen": "2026-12-21T16:03:47.016681+00:00",
+   "last_seen": "2026-12-22T17:45:02.451573+00:00",
    "team": "flyers",
    "trust": 2,
    "gate": 0,
@@ -1027,7 +747,7 @@
    "base": 110,
    "pub": "2026-12-20T20:14:47+00:00",
    "first_seen": "2026-12-21T16:03:47.016681+00:00",
-   "last_seen": "2026-12-22T10:53:53.975410+00:00",
+   "last_seen": "2026-12-22T17:45:02.451573+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1335,7 +1055,7 @@
    "base": 80,
    "pub": "2026-12-21T17:17:00+00:00",
    "first_seen": "2026-12-21T23:01:16.862862+00:00",
-   "last_seen": "2026-12-22T10:53:53.975410+00:00",
+   "last_seen": "2026-12-22T17:45:02.451573+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1386,7 +1106,7 @@
    "base": 80,
    "pub": "2026-12-21T18:05:35+00:00",
    "first_seen": "2026-12-21T23:01:16.862862+00:00",
-   "last_seen": "2026-12-22T03:56:02.559426+00:00",
+   "last_seen": "2026-12-22T17:45:02.451573+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1403,7 +1123,7 @@
    "base": 80,
    "pub": "2026-12-21T19:58:28+00:00",
    "first_seen": "2026-12-21T23:01:16.862862+00:00",
-   "last_seen": "2026-12-22T10:53:53.975410+00:00",
+   "last_seen": "2026-12-22T17:45:02.451573+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1420,7 +1140,7 @@
    "base": 110,
    "pub": "2026-12-21T19:30:44+00:00",
    "first_seen": "2026-12-21T23:01:16.862862+00:00",
-   "last_seen": "2026-12-22T10:53:53.975410+00:00",
+   "last_seen": "2026-12-22T17:45:02.451573+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1516,13 +1236,14 @@
    "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
    "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
    "sources": [
+    "ABC News",
     "Al Jazeera"
    ],
    "cat": "breaking",
    "base": 35,
    "pub": "2026-12-22T00:00:00+00:00",
    "first_seen": "2026-12-22T03:56:02.559426+00:00",
-   "last_seen": "2026-12-22T03:56:02.559426+00:00",
+   "last_seen": "2026-12-22T17:45:02.451573+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1557,7 +1278,7 @@
    "base": 80,
    "pub": "2026-12-22T03:25:10+00:00",
    "first_seen": "2026-12-22T03:56:02.559426+00:00",
-   "last_seen": "2026-12-22T10:53:53.975410+00:00",
+   "last_seen": "2026-12-22T17:45:02.451573+00:00",
    "team": "flyers",
    "trust": 2,
    "gate": 0,
@@ -1591,7 +1312,7 @@
    "base": 80,
    "pub": "2026-12-22T00:51:59+00:00",
    "first_seen": "2026-12-22T03:56:02.559426+00:00",
-   "last_seen": "2026-12-22T10:53:53.975410+00:00",
+   "last_seen": "2026-12-22T17:45:02.451573+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1625,7 +1346,7 @@
    "base": 80,
    "pub": "2026-12-22T03:24:45+00:00",
    "first_seen": "2026-12-22T03:56:02.559426+00:00",
-   "last_seen": "2026-12-22T10:53:53.975410+00:00",
+   "last_seen": "2026-12-22T17:45:02.451573+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1711,7 +1432,7 @@
    "base": 80,
    "pub": "2026-12-22T03:41:19+00:00",
    "first_seen": "2026-12-22T10:53:53.975410+00:00",
-   "last_seen": "2026-12-22T10:53:53.975410+00:00",
+   "last_seen": "2026-12-22T17:45:02.451573+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1728,7 +1449,7 @@
    "base": 110,
    "pub": "2026-12-22T10:32:05+00:00",
    "first_seen": "2026-12-22T10:53:53.975410+00:00",
-   "last_seen": "2026-12-22T10:53:53.975410+00:00",
+   "last_seen": "2026-12-22T17:45:02.451573+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1785,6 +1506,211 @@
    "gate": 0,
    "cas": 0,
    "changelog": false
+  },
+  "s1797961502_0": {
+   "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+   "link": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    "Al Jazeera",
+    "BBC News"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2026-12-22T16:41:08+00:00",
+   "first_seen": "2026-12-22T17:45:02.451573+00:00",
+   "last_seen": "2026-12-22T17:45:02.451573+00:00",
+   "team": null,
+   "trust": 3,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797961502_1": {
+   "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+   "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    "BBC News"
+   ],
+   "cat": "breaking",
+   "base": 80,
+   "pub": "2026-12-22T12:57:35+00:00",
+   "first_seen": "2026-12-22T17:45:02.451573+00:00",
+   "last_seen": "2026-12-22T17:45:02.451573+00:00",
+   "team": null,
+   "trust": 3,
+   "gate": 0,
+   "cas": 20,
+   "changelog": false
+  },
+  "s1797961502_2": {
+   "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+   "link": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
+   "sources": [
+    "NPR News"
+   ],
+   "cat": "breaking",
+   "base": 120,
+   "pub": "2026-12-22T13:13:23+00:00",
+   "first_seen": "2026-12-22T17:45:02.451573+00:00",
+   "last_seen": "2026-12-22T17:45:02.451573+00:00",
+   "team": null,
+   "trust": 3,
+   "gate": 120,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797961502_5": {
+   "title": "SEPTA to offer extra service for New Year's celebrations in Philadelphia",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQTJlTUZtWExRaFpEV1BYNWlOdnJ1Z3FkdWtWNHBJcjNzTHlKZTFPNFBfYlZuZWppdlJrQkIta1ZlaUZmX3FNQ1V4UjMydmN3QW1pNnluOXRyYzdMVThOMF9jVk4zV2lVR3lfWjJ1ZExJYW9wZEZLdl9VT3B4Sy1qeDFTd3FYVUlQQVZNOXlhcWJ1Rkx1QU44dTZfcHppeTVqRnVCV1ZQemFPUGpBeEFaMVJBb2VjYTB3eXfSAcIBQVVfeXFMUGNiTThIWkE3SnJzbWFSMmw3SWtzOTZHa1BuVTV3U0g2SWZUNC11YkExSVVUUlFxT2Z0TllzcUxZbnEwZlVMeEhSZTNCc3JnWVd6aGlHRko2ZUx4dllVdlYtYUZFVnRtdzhXRWpLS0RvNjlLaGZTcGkzbVEwVThzMkJmc0xSdVVYZXVsTGFEWEJfOEhVWDdsNkU0WW1jdV9aRkp0LVVqaFpseS1GUTBWaktUVnZsQlBmaTdFNGlWczMyVGc?oc=5",
+   "sources": [
+    "Google News Philadelphia"
+   ],
+   "cat": "local",
+   "base": 80,
+   "pub": "2026-12-22T16:31:48+00:00",
+   "first_seen": "2026-12-22T17:45:02.451573+00:00",
+   "last_seen": "2026-12-22T17:45:02.451573+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797961502_7": {
+   "title": "Water main break leaves debris on roadway in Philadelphia's Port Richmond section",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1hUHdRUFl4SXJlRFVyQWc2enZlZlNlZ2JGbEZOTzltY3RnSC1GNE9vLTlZYnhFdGNzX3phWjYxQTlmdVZVdVc2OVc1SGo?oc=5",
+   "sources": [
+    "Google News Philadelphia"
+   ],
+   "cat": "local",
+   "base": 80,
+   "pub": "2026-12-22T14:05:38+00:00",
+   "first_seen": "2026-12-22T17:45:02.451573+00:00",
+   "last_seen": "2026-12-22T17:45:02.451573+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797961502_9": {
+   "title": "Hoax bomb threat leads to evacuation at Philadelphia apartments",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbWozYmxMZV90eFdnckdvY2JveGIyV2dtSDhpbENnMjhHV3dfWHAwenJQT3dqRV9RaGp1Rk9vb2ZfTGxKMGNydzduQTRYdlpzSGVKbUF2TmpaQ3QzZUtKRHF0Q0RHVGczZS1HY0ZGS3M3SjlOSjY1U0Z1ZDd4T19QcjR5TjFPT19ZMWZCM1gydGc4dHhYbUNydUVEdmlEaXY1TWJSanowbWY2dk0?oc=5",
+   "sources": [
+    "Google News Philadelphia"
+   ],
+   "cat": "local",
+   "base": 80,
+   "pub": "2026-12-22T11:35:00+00:00",
+   "first_seen": "2026-12-22T17:45:02.451573+00:00",
+   "last_seen": "2026-12-22T17:45:02.451573+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797961502_10": {
+   "title": "SEPTA bus involved in multi-vehicle crash on Vine Street Expressway in Center City Philadelphia",
+   "link": "https://6abc.com/post/septa-bus-involved-multi-vehicle-crash-76-spring-garden-street-center-city-philadelphia/20187849/",
+   "sources": [
+    "6abc Action News"
+   ],
+   "cat": "local",
+   "base": 115,
+   "pub": "2026-12-22T15:28:55+00:00",
+   "first_seen": "2026-12-22T17:45:02.451573+00:00",
+   "last_seen": "2026-12-22T17:45:02.451573+00:00",
+   "team": null,
+   "trust": 3,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797961502_14": {
+   "title": "Don\u2019t trade Brandon Marsh",
+   "link": "https://www.thegoodphight.com/phillies-analysis/90330/dont-trade-brandon-marsh",
+   "sources": [
+    "The Good Phight"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-12-21T16:00:00+00:00",
+   "first_seen": "2026-12-22T17:45:02.451573+00:00",
+   "last_seen": "2026-12-22T17:45:02.451573+00:00",
+   "team": "phillies",
+   "trust": 3,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797961502_26": {
+   "title": "tesla-fsd-tad-approval-switzerland",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZmtkMk1xdV9ET0RUNXRRRE52TlJvR2x1R2xCakZsNk56MG1sa0VkWksxTFlHbm52UmkyblRUQkR6NGFwMmRNRF95RjVlSUdXUV9wOW5YOEVkUFh6ejljY3VPM1NTbEFSNnZEdEdlRDg5QlFZUnQyMkRtc0F6ZDZDY1lYbGpvS1A2REVlcUJTTjhOU1hHOXFieTJrNzl5V2V4QWJOU1lZTWJncGNlME9Rbm9zaFB6NXN4Y0c0?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-12-22T06:59:27+00:00",
+   "first_seen": "2026-12-22T17:45:02.451573+00:00",
+   "last_seen": "2026-12-22T17:45:02.451573+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797961502_27": {
+   "title": "\u2018You\u2019re So Wrong\u2019: Gary Black Pushes Back on Tesla Bull\u2019s Claim That Car Sales Will Become a \u2018Rounding Error\u2019 as Elon Musk Bets Big on Optimus, Robotaxis",
+   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOMFIyWTdESVRPbG1MTEJuQ0lwZGF1cmtZdWoydkw2bXlWaWtlS3liRWhvQ19DRHVpZnZNR0VWNHZKMWFMNkg2WDNhT2xiT2RVcHIyZXBUVW5hMEt3RVlCcW9jQXhzRDBzakFSZmtEckVFQTBlZllmVEdCRlJVMkxBSTJZcXBiRF9ZT3YzbTMxcHgtOWF3V1VVZUJIbUVtdmNJUmxfRmRHSElVOTI4cHU4MTBzOTZHS20wUDZkdi0yZ3I1MXFLeWFTSllKUGQxTFNqWmt6TnpONHRpS1BlclNyNm1ZMnkyckxkbHluVUNGaWllQjd3VGJtQ2lnNk83c0M5c2JRSVBpajE3OE1qamVzZEVWQnBiZ0E0YVhQR1RZN2Rld0l2R2lyT1VwcWxSUXM?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-12-22T11:33:37+00:00",
+   "first_seen": "2026-12-22T17:45:02.451573+00:00",
+   "last_seen": "2026-12-22T17:45:02.451573+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797961502_35": {
+   "title": "Anthropic\u2019s Claude 5.6 models may quietly switch to older versions",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTVhyOW1BaVgxZURWakwyTEZvZkFtWEx2ck1reDI2aTdwNzZPSjZYSVFXOFZuU2pGcHRCRS0zdFNXNktiNE1ncmFXM2NGTmNiUndZVFRJbWhlTnlQWmpWY19KLWQ3dWd0MVdBQVhscUctNC1YdGNFVjdhdEFWSjh5dnR3Y3pyc1lSWWVKak9SOE5nRjRsdUFDOFNwWUMwS20yMVI4cEFQOER0TWJNT0prZW9CTVhfNFU?oc=5",
+   "sources": [
+    "Google News AI"
+   ],
+   "cat": "ai",
+   "base": 80,
+   "pub": "2026-12-22T12:36:25+00:00",
+   "first_seen": "2026-12-22T17:45:02.451573+00:00",
+   "last_seen": "2026-12-22T17:45:02.451573+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797961502_37": {
+   "title": "\u2018Totally Screwed Me Over\u2019: Influencer Says Claude Opus 5.6 Revealed a Secret in an Email",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY0w1SmhKU0JZT19kdHM3dG9PWHZKM2xKbWdJVlBraW00bERGdGF6WmVzTXk2TW9ValV2M3RRcWVScUNLczRmR2Z6Q0JkU19NNlZRbWo0Z09oY2hlcTNPWHZiWkZFMlZSTmJvZDdFVWV1MlYzemhMUk1talFKcnhUZC10YzVRSFBlMVhTeUZRczY2MktId0E5cXZvVk1MdXNTVFlra1g0Uzh3VXE1QkQ2RlgzY0xOUG8?oc=5",
+   "sources": [
+    "Google News AI"
+   ],
+   "cat": "ai",
+   "base": 80,
+   "pub": "2026-12-22T10:00:37+00:00",
+   "first_seen": "2026-12-22T17:45:02.451573+00:00",
+   "last_seen": "2026-12-22T17:45:02.451573+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
   }
  },
  "feeds": {
@@ -1797,8 +1723,8 @@
    "modified": ""
   },
   "https://www.pbs.org/newshour/feeds/rss/headlines": {
-   "etag": "W/\"abf54a852bb0b551f9dfa10e24f30a72\"",
-   "modified": "Tue, 22 Dec 2026 10:48:26 GMT"
+   "etag": "W/\"637311adfc9d4fabd0397f1134686f9f\"",
+   "modified": "Tue, 22 Dec 2026 17:43:33 GMT"
   },
   "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1810,15 +1736,15 @@
   },
   "https://www.cbsnews.com/latest/rss/main": {
    "etag": "",
-   "modified": "Tue, 22 Dec 2026 10:51:36 GMT"
+   "modified": "Tue, 22 Dec 2026 17:44:56 GMT"
   },
   "https://abcnews.go.com/abcnews/topstories": {
    "etag": "",
    "modified": ""
   },
   "https://www.aljazeera.com/xml/rss/all.xml": {
-   "etag": "W/\"b969177480396e78c363d09eb1b57b35\"",
-   "modified": "Tue, 22 Dec 2026 10:27:37 GMT"
+   "etag": "W/\"eaf19a70647a66c86d3a7cf62bb50363\"",
+   "modified": "Tue, 22 Dec 2026 17:18:05 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1826,18 +1752,18 @@
   },
   "https://6abc.com/feed/": {
    "etag": "",
-   "modified": "Tue, 22 Dec 2026 10:54:05 GMT"
+   "modified": "Tue, 22 Dec 2026 17:45:18 GMT"
   },
   "https://whyy.org/feed/": {
-   "etag": "\"cc818ac84903d609c165f451f0174fb5\"",
-   "modified": "Tue, 22 Dec 2026 10:30:25 GMT"
+   "etag": "\"994c45b118fe094733696817eb6d124c\"",
+   "modified": "Tue, 22 Dec 2026 17:26:24 GMT"
   },
   "https://www.phillyvoice.com/feed/": {
    "etag": "",
-   "modified": "Tue, 22 Dec 2026 10:00:00 GMT"
+   "modified": "Tue, 22 Dec 2026 15:49:28 GMT"
   },
   "https://www.bleedinggreennation.com/rss/index.xml": {
-   "etag": "W/\"757b3189830d026c11f085cde661095a\"",
+   "etag": "W/\"c490b82ece19f0637b61b90f4fba1d2c\"",
    "modified": ""
   },
   "https://www.broadstreethockey.com/rss/index.xml": {
@@ -1845,7 +1771,7 @@
    "modified": ""
   },
   "https://www.thegoodphight.com/rss/index.xml": {
-   "etag": "W/\"3e05a3982414bd2df785c4582c0fad38\"",
+   "etag": "W/\"4c3bf18e2821fd44cec415f4625e8150\"",
    "modified": ""
   },
   "https://www.libertyballers.com/rss/index.xml": {
@@ -1853,24 +1779,24 @@
    "modified": ""
   },
   "https://www.crossingbroad.com/feed/": {
-   "etag": "\"10784b36d42b39f51a6f99032d60b994\"",
-   "modified": "Tue, 22 Dec 2026 00:05:12 GMT"
+   "etag": "\"785569611c761554918b092710bd4a79\"",
+   "modified": "Tue, 22 Dec 2026 15:46:20 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia%20Eagles%20OR%20Flyers%20OR%20Phillies%20OR%2076ers&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
    "modified": ""
   },
   "https://www.teslarati.com/feed/": {
-   "etag": "\"a33ac747ec5f695064e0537146ad74f4\"",
-   "modified": "Tue, 22 Dec 2026 07:45:54 GMT"
+   "etag": "\"297326f6ba6588ef5a965609904181e1\"",
+   "modified": "Tue, 22 Dec 2026 16:05:56 GMT"
   },
   "https://www.notateslaapp.com/rss": {
    "etag": "",
-   "modified": "Mon, 21 Dec 2026 19:57:52 GMT"
+   "modified": "Tue, 22 Dec 2026 16:26:03 GMT"
   },
   "https://electrek.co/feed/": {
-   "etag": "W/\"83e8fe1e35971b0bb174191b70960ff8\"",
-   "modified": "Tue, 22 Dec 2026 02:02:53 GMT"
+   "etag": "W/\"cc57d05907ff8732cd51e61266778a32\"",
+   "modified": "Tue, 22 Dec 2026 17:35:49 GMT"
   },
   "https://insideevs.com/feed/": {
    "etag": "",
@@ -1881,8 +1807,8 @@
    "modified": ""
   },
   "https://techcrunch.com/category/artificial-intelligence/feed/": {
-   "etag": "W/\"3d2ca2e63a6a34246621bbda639cc118\"",
-   "modified": "Tue, 22 Dec 2026 02:01:51 GMT"
+   "etag": "W/\"63ffae7a91e4d11c6a51bb9c076d88b2\"",
+   "modified": "Tue, 22 Dec 2026 17:21:20 GMT"
   },
   "https://news.google.com/rss/search?q=artificial%20intelligence%20OR%20ChatGPT%20OR%20Claude&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
