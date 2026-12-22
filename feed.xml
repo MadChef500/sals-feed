@@ -4,8 +4,16 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 17:45:02 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 22:33:16 +0000</lastBuildDate>
     <ttl>20</ttl>
+    <item>
+      <title>⚡ Tesla Launches Robotaxi Referrals: Here’s What You Get</title>
+      <link>https://www.notateslaapp.com/news/5242/tesla-launches-robotaxi-referrals-heres-what-you-get</link>
+      <guid isPermaLink="true">https://www.notateslaapp.com/news/5242/tesla-launches-robotaxi-referrals-heres-what-you-get</guid>
+      <pubDate>Tue, 22 Dec 2026 20:26:00 +0000</pubDate>
+      <category>tesla</category>
+      <description>Google News Tesla, Not a Tesla App - Dec 22, 03:26 PM ET</description>
+    </item>
     <item>
       <title>🏙️ SEPTA bus involved in multi-vehicle crash on Vine Street Expressway in Center City Philadelphia</title>
       <link>https://6abc.com/post/septa-bus-involved-multi-vehicle-crash-76-spring-garden-street-center-city-philadelphia/20187849/</link>
@@ -13,6 +21,22 @@
       <pubDate>Tue, 22 Dec 2026 15:28:55 +0000</pubDate>
       <category>local</category>
       <description>6abc Action News - Dec 22, 10:28 AM ET</description>
+    </item>
+    <item>
+      <title>🌍 At least 23 killed after a landslide in Peru sweeps vehicles into a river</title>
+      <link>https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss</link>
+      <guid isPermaLink="true">https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss</guid>
+      <pubDate>Tue, 22 Dec 2026 19:57:51 +0000</pubDate>
+      <category>breaking</category>
+      <description>Al Jazeera - Dec 22, 02:57 PM ET</description>
+    </item>
+    <item>
+      <title>🏙️ SEPTA Spotlight: Meet Paris Scott, Superintendent of Train Operations</title>
+      <link>https://6abc.com/post/septa-spotlight-meet-paris-scott-superintendent-train-operations/20188481/</link>
+      <guid isPermaLink="true">https://6abc.com/post/septa-spotlight-meet-paris-scott-superintendent-train-operations/20188481/</guid>
+      <pubDate>Tue, 22 Dec 2026 21:34:24 +0000</pubDate>
+      <category>local</category>
+      <description>6abc Action News - Dec 22, 04:34 PM ET</description>
     </item>
     <item>
       <title>🌍 North Korean leader Kim calls for further expansion of nuclear forces in 2027</title>
@@ -23,36 +47,12 @@
       <description>NPR News - Dec 22, 08:13 AM ET</description>
     </item>
     <item>
-      <title>🌍 Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss</title>
-      <link>https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&amp;at_campaign=rss</guid>
-      <pubDate>Tue, 22 Dec 2026 16:41:08 +0000</pubDate>
-      <category>breaking</category>
-      <description>Al Jazeera, BBC News - Dec 22, 11:41 AM ET</description>
-    </item>
-    <item>
-      <title>🌍 Serbia blast death toll rises to 20 as Russia continues to deny involvement</title>
-      <link>https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&amp;at_campaign=rss</guid>
-      <pubDate>Tue, 22 Dec 2026 12:57:35 +0000</pubDate>
-      <category>breaking</category>
-      <description>BBC News - Dec 22, 07:57 AM ET</description>
-    </item>
-    <item>
       <title>⚡ Tesla Launches FSD in Switzerland Ahead of EU-Wide Rollout</title>
       <link>https://www.notateslaapp.com/news/5226/tesla-launches-fsd-in-switzerland-ahead-of-eu-wide-rollout</link>
       <guid isPermaLink="true">https://www.notateslaapp.com/news/5226/tesla-launches-fsd-in-switzerland-ahead-of-eu-wide-rollout</guid>
       <pubDate>Mon, 21 Dec 2026 17:17:00 +0000</pubDate>
       <category>tesla</category>
       <description>Google News Tesla, Not a Tesla App - Dec 21, 12:17 PM ET</description>
-    </item>
-    <item>
-      <title>🤖 OpenAI wants partners for GPT-Ada, a powerful unreleased AI model</title>
-      <link>https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/</guid>
-      <pubDate>Mon, 21 Dec 2026 18:05:35 +0000</pubDate>
-      <category>ai</category>
-      <description>TechCrunch AI - Dec 21, 01:05 PM ET</description>
     </item>
   </channel>
 </rss>
