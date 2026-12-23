@@ -1,22 +1,5 @@
 {
  "stories": {
-  "s1797687562_26": {
-   "title": "2026 Tesla Holiday Update Features: Santa Mode Driving Visuals, Rearview Camera in FSD, Blind Spot Camera for legacy Model S/X, more",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNV09kSV9wUzd3X0tZZHhyczFvMEFERUJKZHBvYWlvSHp1WWhQLTJJQnVWd2F6aXl2SEg4bmxPdTQtN0hMWEwzUHNzVVJzYTlVdzBfZ3Z6cWd1WjVDSHBaM1dSV1ZOQno0cmNKc3NIanFXMWRHODN0ZDQycEwzLWcyWElaWlFyQ1c4UWktX1JuOUdtamozSVdiZVVwN3BHYkpONWRVQ2ppclBPZkk5UjNPQXFwZFJrYkV4YklxRzRZUGlsLWlKX3JmNFdtYzIwWklaRXJDaUdBMmhHUDYzRzhNaGtEVDFDN2VpMm5iSVVYaURmUVhKQ1JrRFBBVHY?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 110,
-   "pub": "2026-12-19T10:33:24+00:00",
-   "first_seen": "2026-12-19T13:39:22.574671+00:00",
-   "last_seen": "2026-12-21T06:31:46.409480+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1797702761_20": {
    "title": "Tesla Engineer Hints FSD V15 for Model S/X Coming Before Christmas",
    "link": "https://www.notateslaapp.com/news/5221/tesla-engineer-hints-fsd-v15-for-model-sx-coming-before-christmas",
@@ -46,40 +29,6 @@
    "pub": "2026-12-19T16:02:00+00:00",
    "first_seen": "2026-12-19T17:52:41.507765+00:00",
    "last_seen": "2026-12-22T10:53:53.975410+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797702761_49": {
-   "title": "Anthropic expands Claude safeguards to prevent uncontrolled AI development",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcmxUSmphdGF4V0JpQllZdEY0eVc1a0lSZzk2SjJZcHpoS1dvZzYwNTJFSm5FV0RzZG5kTG51SmxqZHdseHFPdTZEM1lzVlMwMzhqQlNWbDg1Vnpfcl83Y2NrRTdKVnR2Y0I2MXR3YzlxTWlxTFB3YTVvWndCbklWSHpZeHR5Skc3Rl9sWTVEc1BwZFJsdXRnd21DUmdINEdjT1hCUUN5M2NnT1RpNl80VnlvTTFUZXNraGZvWDZtZkFJREFPV1U4TFNxYw?oc=5",
-   "sources": [
-    "Google News AI"
-   ],
-   "cat": "ai",
-   "base": 80,
-   "pub": "2026-12-19T15:17:20+00:00",
-   "first_seen": "2026-12-19T17:52:41.507765+00:00",
-   "last_seen": "2026-12-20T02:16:47.899897+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797712674_31": {
-   "title": "Tesla Earns 9X Waymo\u2019s Profit Per Ride, Says Wells Fargo. Alphabet Has a Robotaxi Problem",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObWluZ3lReFRfR21SeUw3bmNJS05LQXpYMl9KVGdBT280UGNzWFN1X2dwUVZtZUk1UzBxSDZUS240dDVmMi1fVGpCNWZ0Slp2R2pHdy02ZHhxMTBWQlE1MVc5Sl9rQTRoOTRVZzBmVHZjTW05Y19mOG9fQ0NEV1FSWThXakJwUy1sNzBYaFB6dmFOalRmdlpZ?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-12-19T13:50:51+00:00",
-   "first_seen": "2026-12-19T20:37:54.760289+00:00",
-   "last_seen": "2026-12-20T02:16:47.899897+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -120,40 +69,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1797777192_11": {
-   "title": "Police investigate several hit and run crashes across the city that left 2 people dead",
-   "link": "https://6abc.com/post/police-investigate-several-hit-run-crashes-city-left-2-people-dead/20181642/",
-   "sources": [
-    "6abc Action News"
-   ],
-   "cat": "local",
-   "base": 35,
-   "pub": "2026-12-20T13:41:19+00:00",
-   "first_seen": "2026-12-20T14:33:12.452753+00:00",
-   "last_seen": "2026-12-20T18:45:42.887517+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 0,
-   "cas": 2,
-   "changelog": false
-  },
-  "s1797777192_25": {
-   "title": "3 Phillies Prospects It Should Be Willing to Trade for Immediate Help",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLW5xb3p1X0lSSnQ3ODExZ3lJakFWR0NwYjBXbkw2Y1d1TzZIUUVGTy1GR2EyQU1QS1VzeGlfMGpudFVvb2h5WW00bWFZSlBIRkdmVkJ4OHM5WElTZW03X2RTNmV1Rnc3ak9JTEZCaFMtVmFXeVl3ZUI1bmZyal9TaTBXU3VRX3ZJOEYzdVRhaUIzc2pZbDJUOF9GdUs3dTctd1pQTGlYOU1SZw?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-20T12:00:00+00:00",
-   "first_seen": "2026-12-20T14:33:12.452753+00:00",
-   "last_seen": "2026-12-21T00:53:29.600948+00:00",
-   "team": "phillies",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1797777192_34": {
    "title": "Key facts: Tesla wins EU FSD approval; China sales fall 25.37%; used asking prices rise",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOem1EOElVVGJSMmdSR1hEdklXV243S1J3ME94QTdnSkh4WVRBQVc3eDVsU1NVZFlTVzA2YUZCUTA4b1Q1d2dDWTh3RndiU1Z6NGcya1o5UDZFLW9mLUdWdWQwSmRWWmExTFN0MVBpRG8wV1l6Sy1tcHFsWUVBdkZpTm9PdzEzRFdScW5pcEJSR0VKcTR4ZjdGN0FDOVNsc2R4cjJUNmxjV1lKcTltN1p3VkE3bFpvQUpGRGQtZWtFeUdjaVppaWR0MGt2T1JfZ0NQRGZoUEs4U1pwUzFIVlE?oc=5",
@@ -186,23 +101,6 @@
    "trust": 2,
    "gate": 0,
    "cas": 0,
-   "changelog": false
-  },
-  "s1797792342_5": {
-   "title": "2 people killed, several parked cars struck in separate Philadelphia crashes",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3lXMnJIRVl0cVdJS2ZVa0o2Qlp6Sm9TQTJ1UVltc0ZERkhyVDZLQWU1eW1qekV2SWt2bHJ1Uk1Bd3JzcV9tUUg2UTRLcWxIUjN3bV9PSnd1RnRzeVg2T2xDZDFVdzBFMGIxZ3J3M2tfaFVXVjBoY3YxV1JaOTk5bXY1bDc1Q3MwS2s3WTB2T3RYSlpDS1cxcDF0ZFFvSk40blJmM0R3NU5IQ08yS0NnelVBbk9tVUdJT01WcXFvQ0UwVlVobFZXaEdEXzdlSEHSAdcBQVVfeXFMUGJkanFvWW8zdWpQUEt0YW9uLXZLRnpDY1RoMkV5ZWo0UXM1VWlFVXR1RnhOQkQ5NXhWZTJ0WG9ZR2tzX2J5N25lUG9CN3R3Zk5ZRlRQN0xNZFhpbzZuZmpWZW5UVXNEa1Jfb0x6MUtTY0NjVkNESGttUkdGenNzWHdtdGZ3Vnk0ZFZvS2VJNDQ3ZTktVy05V19mTkJOdnJvMjVIUnRWY3BHbzV3bDhuaWdiZElzMmlFSGdxT3pLSXhmYW5lOFNWSjd6Uno3V0xYQkpmTUY4bmc?oc=5",
-   "sources": [
-    "Google News Philadelphia"
-   ],
-   "cat": "local",
-   "base": 35,
-   "pub": "2026-12-20T11:24:04+00:00",
-   "first_seen": "2026-12-20T18:45:42.887517+00:00",
-   "last_seen": "2026-12-22T10:53:53.975410+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 2,
    "changelog": false
   },
   "s1797792342_11": {
@@ -249,7 +147,7 @@
    "base": 80,
    "pub": "2026-12-20T15:41:31+00:00",
    "first_seen": "2026-12-20T18:45:42.887517+00:00",
-   "last_seen": "2026-12-22T22:33:16.146522+00:00",
+   "last_seen": "2026-12-23T02:51:02.527688+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -301,7 +199,7 @@
    "base": 80,
    "pub": "2026-12-20T19:28:00+00:00",
    "first_seen": "2026-12-20T21:58:39.611554+00:00",
-   "last_seen": "2026-12-22T22:33:16.146522+00:00",
+   "last_seen": "2026-12-23T02:51:02.527688+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -406,7 +304,7 @@
    "base": 80,
    "pub": "2026-12-21T04:40:35+00:00",
    "first_seen": "2026-12-21T06:31:46.409480+00:00",
-   "last_seen": "2026-12-22T22:33:16.146522+00:00",
+   "last_seen": "2026-12-23T02:51:02.527688+00:00",
    "team": "flyers",
    "trust": 2,
    "gate": 0,
@@ -559,7 +457,7 @@
    "base": 110,
    "pub": "2026-12-21T15:16:16+00:00",
    "first_seen": "2026-12-21T16:03:47.016681+00:00",
-   "last_seen": "2026-12-22T22:33:16.146522+00:00",
+   "last_seen": "2026-12-23T02:51:02.527688+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -662,7 +560,7 @@
    "base": 110,
    "pub": "2026-12-20T20:14:47+00:00",
    "first_seen": "2026-12-21T16:03:47.016681+00:00",
-   "last_seen": "2026-12-22T22:33:16.146522+00:00",
+   "last_seen": "2026-12-23T02:51:02.527688+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -724,13 +622,14 @@
    "title": "South Korea Begins Full-Scale Review of FSD for China-Made Teslas",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00NDhNWTNaTGRISHdTWEt4X3FwQkV1aEdDMWtGMl9fZlgxWXhCVlNkN3JwdUg4V2pic2liNWJMMjYzUFNYMnFKUmF5bXJ3SFh1VnRkSUtiZHRCWE5SNFhlb3BodWQybWZFT3BfcXc1WQ?oc=5",
    "sources": [
-    "Google News Tesla"
+    "Google News Tesla",
+    "Teslarati"
    ],
    "cat": "tesla",
    "base": 80,
    "pub": "2026-12-21T15:28:08+00:00",
    "first_seen": "2026-12-21T16:03:47.016681+00:00",
-   "last_seen": "2026-12-22T03:56:02.559426+00:00",
+   "last_seen": "2026-12-23T02:51:02.527688+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -952,7 +851,7 @@
    "base": 80,
    "pub": "2026-12-21T19:16:57+00:00",
    "first_seen": "2026-12-21T23:01:16.862862+00:00",
-   "last_seen": "2026-12-22T10:53:53.975410+00:00",
+   "last_seen": "2026-12-23T02:51:02.527688+00:00",
    "team": "phillies",
    "trust": 2,
    "gate": 0,
@@ -970,7 +869,7 @@
    "base": 80,
    "pub": "2026-12-21T17:17:00+00:00",
    "first_seen": "2026-12-21T23:01:16.862862+00:00",
-   "last_seen": "2026-12-22T22:33:16.146522+00:00",
+   "last_seen": "2026-12-23T02:51:02.527688+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1021,7 +920,7 @@
    "base": 80,
    "pub": "2026-12-21T18:05:35+00:00",
    "first_seen": "2026-12-21T23:01:16.862862+00:00",
-   "last_seen": "2026-12-22T22:33:16.146522+00:00",
+   "last_seen": "2026-12-23T02:51:02.527688+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1038,7 +937,7 @@
    "base": 80,
    "pub": "2026-12-21T19:58:28+00:00",
    "first_seen": "2026-12-21T23:01:16.862862+00:00",
-   "last_seen": "2026-12-22T22:33:16.146522+00:00",
+   "last_seen": "2026-12-23T02:51:02.527688+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1158,7 +1057,7 @@
    "base": 35,
    "pub": "2026-12-22T00:00:00+00:00",
    "first_seen": "2026-12-22T03:56:02.559426+00:00",
-   "last_seen": "2026-12-22T22:33:16.146522+00:00",
+   "last_seen": "2026-12-23T02:51:02.527688+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1227,7 +1126,7 @@
    "base": 80,
    "pub": "2026-12-22T00:51:59+00:00",
    "first_seen": "2026-12-22T03:56:02.559426+00:00",
-   "last_seen": "2026-12-22T22:33:16.146522+00:00",
+   "last_seen": "2026-12-23T02:51:02.527688+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1261,7 +1160,7 @@
    "base": 80,
    "pub": "2026-12-22T03:24:45+00:00",
    "first_seen": "2026-12-22T03:56:02.559426+00:00",
-   "last_seen": "2026-12-22T22:33:16.146522+00:00",
+   "last_seen": "2026-12-23T02:51:02.527688+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1347,7 +1246,7 @@
    "base": 80,
    "pub": "2026-12-22T03:41:19+00:00",
    "first_seen": "2026-12-22T10:53:53.975410+00:00",
-   "last_seen": "2026-12-22T22:33:16.146522+00:00",
+   "last_seen": "2026-12-23T02:51:02.527688+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1461,13 +1360,14 @@
    "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
    "link": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
    "sources": [
-    "NPR News"
+    "NPR News",
+    "PBS NewsHour"
    ],
    "cat": "breaking",
    "base": 120,
    "pub": "2026-12-22T13:13:23+00:00",
    "first_seen": "2026-12-22T17:45:02.451573+00:00",
-   "last_seen": "2026-12-22T22:33:16.146522+00:00",
+   "last_seen": "2026-12-23T02:51:02.527688+00:00",
    "team": null,
    "trust": 3,
    "gate": 120,
@@ -1484,7 +1384,7 @@
    "base": 80,
    "pub": "2026-12-22T16:31:48+00:00",
    "first_seen": "2026-12-22T17:45:02.451573+00:00",
-   "last_seen": "2026-12-22T22:33:16.146522+00:00",
+   "last_seen": "2026-12-23T02:51:02.527688+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1529,13 +1429,14 @@
    "title": "SEPTA bus involved in multi-vehicle crash on Vine Street Expressway in Center City Philadelphia",
    "link": "https://6abc.com/post/septa-bus-involved-multi-vehicle-crash-76-spring-garden-street-center-city-philadelphia/20187849/",
    "sources": [
-    "6abc Action News"
+    "6abc Action News",
+    "Google News Philadelphia"
    ],
    "cat": "local",
    "base": 115,
    "pub": "2026-12-22T15:28:55+00:00",
    "first_seen": "2026-12-22T17:45:02.451573+00:00",
-   "last_seen": "2026-12-22T17:45:02.451573+00:00",
+   "last_seen": "2026-12-23T02:51:02.527688+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1603,7 +1504,7 @@
    "base": 80,
    "pub": "2026-12-22T12:36:25+00:00",
    "first_seen": "2026-12-22T17:45:02.451573+00:00",
-   "last_seen": "2026-12-22T22:33:16.146522+00:00",
+   "last_seen": "2026-12-23T02:51:02.527688+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1654,7 +1555,7 @@
    "base": 60,
    "pub": "2026-12-22T13:26:38+00:00",
    "first_seen": "2026-12-22T22:33:16.146522+00:00",
-   "last_seen": "2026-12-22T22:33:16.146522+00:00",
+   "last_seen": "2026-12-23T02:51:02.527688+00:00",
    "team": null,
    "trust": 2,
    "gate": 60,
@@ -1671,7 +1572,7 @@
    "base": 95,
    "pub": "2026-12-22T19:57:51+00:00",
    "first_seen": "2026-12-22T22:33:16.146522+00:00",
-   "last_seen": "2026-12-22T22:33:16.146522+00:00",
+   "last_seen": "2026-12-23T02:51:02.527688+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1740,7 +1641,7 @@
    "base": 80,
    "pub": "2026-12-22T20:26:00+00:00",
    "first_seen": "2026-12-22T22:33:16.146522+00:00",
-   "last_seen": "2026-12-22T22:33:16.146522+00:00",
+   "last_seen": "2026-12-23T02:51:02.527688+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1757,12 +1658,80 @@
    "base": 80,
    "pub": "2026-12-22T20:03:53+00:00",
    "first_seen": "2026-12-22T22:33:16.146522+00:00",
-   "last_seen": "2026-12-22T22:33:16.146522+00:00",
+   "last_seen": "2026-12-23T02:51:02.527688+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
    "cas": 0,
    "changelog": true
+  },
+  "s1797994262_3": {
+   "title": "Iran vows 'painful revenge' for Iraq, Tehran 'assassinations' targeting IRGC",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeWxKXzZtWUw1QkhfSXBsSTFrVW9GRUpGRXJ2MEFISld4Q0tGYmpnSE4yNzhVcEpyMG9PZUtYRW9wSEFJM21EMWZoMTVGT0Q3WThYY2REQWRyRUE4ZWQ5SzhFRU1qUnBVbXByb3R5NG14ZlFqUmtGUEkzUGI4TjdkbllDZml6QTUtVk9TWlE0aUVaM3ZsMWp6N0U4dUhyQdIBowFBVV95cUxNcVBRRTJqOExScmlHOThXZWJyUkRreXBfSTJqOERHRzJuTGtMUTZ5MFFCSzhvclJ5am1ucWdTVlpCX1dZcFVTd1UwSzM2V1AwRThkckJHQjV6Zm1QWU85M2hnOF9kRHVXcF9TYWM0cndaN3IwaHZHUFZCdTBzb2pZMGIyN3dVNGpUTEg5Uy1kbHNSaXlXVVVKd01LYzA4RzZoVXRV?oc=5",
+   "sources": [
+    "Google News Breaking"
+   ],
+   "cat": "breaking",
+   "base": 120,
+   "pub": "2026-12-22T22:27:51+00:00",
+   "first_seen": "2026-12-23T02:51:02.527688+00:00",
+   "last_seen": "2026-12-23T02:51:02.527688+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 120,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797994262_4": {
+   "title": "Inside the deadly San Francisco Bible study hostage situation",
+   "link": "https://www.cbsnews.com/video/inside-deadly-san-francisco-bible-study-hostage-situation/",
+   "sources": [
+    "CBS News"
+   ],
+   "cat": "breaking",
+   "base": 75,
+   "pub": "2026-12-23T00:24:25+00:00",
+   "first_seen": "2026-12-23T02:51:02.527688+00:00",
+   "last_seen": "2026-12-23T02:51:02.527688+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797994262_14": {
+   "title": "Pelicans' Karlo Matkovic is a new trade candidate for the 76ers to consider",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUnJHZHg4dEVydmF4NFBCMHpiZVFQOEdQdkItRWp3dVh3d2xzSU5XT3A4bHNTZ0RPT2gzN0FXZkdkdzFVTXlDNVRHWlNIcFdFWEM5bWU0N3JYOWFGYU93SGZ3TnV0RU9udDBQaHNvTXlwWGpIVXFNRkJ1aGw2b0tJdmZvZjRoeUlWR1M2TnRZd0hVdw?oc=5",
+   "sources": [
+    "Google News Philly Sports"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-12-23T01:52:00+00:00",
+   "first_seen": "2026-12-23T02:51:02.527688+00:00",
+   "last_seen": "2026-12-23T02:51:02.527688+00:00",
+   "team": "sixers",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1797994262_16": {
+   "title": "Moussa Diabat\u00e9 Trade Could Solve a Huge 76ers Problem",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSzhFSnhxNXR5aGwyTXhBR0tUbDNGcExPVFBIZFoxQjZ2cWFWWlhVb1RxZWRqbW9SUUNEbWd6dHIxdS1KSFZYZkcwTFNhaUM2UXVqa1JHOFpzcEZtdVVpa2NCbGpGTVZ2TEUwYjh5ZjBIWGNQWE1UWEZvN2h3ckdBc1ppOHE5eXd0eUhDSUVyT1pzQWQ2ZGtwNmRJQk1OMDg?oc=5",
+   "sources": [
+    "Google News Philly Sports"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-12-23T01:00:00+00:00",
+   "first_seen": "2026-12-23T02:51:02.527688+00:00",
+   "last_seen": "2026-12-23T02:51:02.527688+00:00",
+   "team": "sixers",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
   }
  },
  "feeds": {
@@ -1775,8 +1744,8 @@
    "modified": ""
   },
   "https://www.pbs.org/newshour/feeds/rss/headlines": {
-   "etag": "W/\"44501353a87fdab02497903f3de8bffe\"",
-   "modified": "Tue, 22 Dec 2026 22:28:33 GMT"
+   "etag": "W/\"f5aae90b1be1d2cb139753ab5ec47fa8\"",
+   "modified": "Wed, 23 Dec 2026 02:48:32 GMT"
   },
   "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1788,15 +1757,15 @@
   },
   "https://www.cbsnews.com/latest/rss/main": {
    "etag": "",
-   "modified": "Tue, 22 Dec 2026 22:29:18 GMT"
+   "modified": "Wed, 23 Dec 2026 02:50:13 GMT"
   },
   "https://abcnews.go.com/abcnews/topstories": {
    "etag": "",
    "modified": ""
   },
   "https://www.aljazeera.com/xml/rss/all.xml": {
-   "etag": "W/\"92cfd8a49b7343601201f1038b09554a\"",
-   "modified": "Tue, 22 Dec 2026 22:22:22 GMT"
+   "etag": "W/\"2af03e5f92696377683e1e24fd7d7657\"",
+   "modified": "Wed, 23 Dec 2026 02:30:07 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1804,18 +1773,18 @@
   },
   "https://6abc.com/feed/": {
    "etag": "",
-   "modified": "Tue, 22 Dec 2026 22:33:55 GMT"
+   "modified": "Wed, 23 Dec 2026 02:51:53 GMT"
   },
   "https://whyy.org/feed/": {
-   "etag": "\"96fd7d14de6e091130270d6d3d303b57\"",
-   "modified": "Tue, 22 Dec 2026 22:20:30 GMT"
+   "etag": "\"17a788caabb2838a723921b7dfb66307\"",
+   "modified": "Wed, 23 Dec 2026 00:33:21 GMT"
   },
   "https://www.phillyvoice.com/feed/": {
    "etag": "",
-   "modified": "Tue, 22 Dec 2026 22:10:26 GMT"
+   "modified": "Tue, 22 Dec 2026 23:47:17 GMT"
   },
   "https://www.bleedinggreennation.com/rss/index.xml": {
-   "etag": "W/\"2159c1e76eff6448b18f00f9be82375f\"",
+   "etag": "W/\"024930dc3e1456c704c95d99af1e6dd5\"",
    "modified": ""
   },
   "https://www.broadstreethockey.com/rss/index.xml": {
@@ -1827,28 +1796,28 @@
    "modified": ""
   },
   "https://www.libertyballers.com/rss/index.xml": {
-   "etag": "W/\"705392da38e8dc7149e8af8a6b542bb5\"",
+   "etag": "W/\"b3d9470ea9062d7dde6ed8b60cbff3c5\"",
    "modified": ""
   },
   "https://www.crossingbroad.com/feed/": {
-   "etag": "\"ed476663aee25e910395a2c2503acb21\"",
-   "modified": "Tue, 22 Dec 2026 22:00:00 GMT"
+   "etag": "\"9676f271c2045d07816c4f5a1eb337f1\"",
+   "modified": "Wed, 23 Dec 2026 00:30:00 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia%20Eagles%20OR%20Flyers%20OR%20Phillies%20OR%2076ers&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
    "modified": ""
   },
   "https://www.teslarati.com/feed/": {
-   "etag": "\"a5aaed83844663f071ebd2dd91ed9480\"",
-   "modified": "Tue, 22 Dec 2026 20:11:06 GMT"
+   "etag": "\"c730330c0be36f0877e9e61f423f47cd\"",
+   "modified": "Wed, 23 Dec 2026 00:09:21 GMT"
   },
   "https://www.notateslaapp.com/rss": {
    "etag": "",
    "modified": "Tue, 22 Dec 2026 21:19:13 GMT"
   },
   "https://electrek.co/feed/": {
-   "etag": "W/\"1f256ed51ffbfd06e3ec78e3bd3b5064\"",
-   "modified": "Tue, 22 Dec 2026 22:17:22 GMT"
+   "etag": "W/\"942b7346a2706246de08ef6fce270085\"",
+   "modified": "Wed, 23 Dec 2026 00:38:41 GMT"
   },
   "https://insideevs.com/feed/": {
    "etag": "",
@@ -1859,8 +1828,8 @@
    "modified": ""
   },
   "https://techcrunch.com/category/artificial-intelligence/feed/": {
-   "etag": "W/\"3c310537e31f103a3484313f32c9ed7e\"",
-   "modified": "Tue, 22 Dec 2026 21:13:33 GMT"
+   "etag": "W/\"fc06c437ab7d27bb13938f175e3f1a6a\"",
+   "modified": "Wed, 23 Dec 2026 01:52:29 GMT"
   },
   "https://news.google.com/rss/search?q=artificial%20intelligence%20OR%20ChatGPT%20OR%20Claude&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",

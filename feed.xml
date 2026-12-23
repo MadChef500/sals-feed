@@ -4,7 +4,7 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 22:33:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 02:51:02 +0000</lastBuildDate>
     <ttl>20</ttl>
     <item>
       <title>⚡ Tesla Launches Robotaxi Referrals: Here’s What You Get</title>
@@ -20,15 +20,7 @@
       <guid isPermaLink="true">https://6abc.com/post/septa-bus-involved-multi-vehicle-crash-76-spring-garden-street-center-city-philadelphia/20187849/</guid>
       <pubDate>Tue, 22 Dec 2026 15:28:55 +0000</pubDate>
       <category>local</category>
-      <description>6abc Action News - Dec 22, 10:28 AM ET</description>
-    </item>
-    <item>
-      <title>🌍 At least 23 killed after a landslide in Peru sweeps vehicles into a river</title>
-      <link>https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss</link>
-      <guid isPermaLink="true">https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss</guid>
-      <pubDate>Tue, 22 Dec 2026 19:57:51 +0000</pubDate>
-      <category>breaking</category>
-      <description>Al Jazeera - Dec 22, 02:57 PM ET</description>
+      <description>6abc Action News, Google News Philadelphia - Dec 22, 10:28 AM ET</description>
     </item>
     <item>
       <title>🏙️ SEPTA Spotlight: Meet Paris Scott, Superintendent of Train Operations</title>
@@ -39,12 +31,12 @@
       <description>6abc Action News - Dec 22, 04:34 PM ET</description>
     </item>
     <item>
-      <title>🌍 North Korean leader Kim calls for further expansion of nuclear forces in 2027</title>
-      <link>https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027</link>
-      <guid isPermaLink="true">https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027</guid>
-      <pubDate>Tue, 22 Dec 2026 13:13:23 +0000</pubDate>
+      <title>🌍 At least 23 killed after a landslide in Peru sweeps vehicles into a river</title>
+      <link>https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss</link>
+      <guid isPermaLink="true">https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss</guid>
+      <pubDate>Tue, 22 Dec 2026 19:57:51 +0000</pubDate>
       <category>breaking</category>
-      <description>NPR News - Dec 22, 08:13 AM ET</description>
+      <description>Al Jazeera - Dec 22, 02:57 PM ET</description>
     </item>
     <item>
       <title>⚡ Tesla Launches FSD in Switzerland Ahead of EU-Wide Rollout</title>
