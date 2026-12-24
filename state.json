@@ -1,22 +1,5 @@
 {
  "stories": {
-  "s1797792342_30": {
-   "title": "Tesla\u2019s Robotaxi Counter Passes 16 Million Estimated Miles",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSDN5eDFwQnRqc0pqX3loWXhOYjlFRnREUjdfdkxTRUZQM0ZWRXFnOWVLVndIelVkWVNBMjZadEVMcWR4VlctXzUtSEZNRXhWVUxnQ0tFLVE4SVZsOXo0Nmg3ejBUYS04QzdEQUNNcjJycEtRU05mZERfYlhCQ3MxbkVBWW9hNWVSRUVfbQ?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-12-20T15:41:31+00:00",
-   "first_seen": "2026-12-20T18:45:42.887517+00:00",
-   "last_seen": "2026-12-23T02:51:02.527688+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1797834706_29": {
    "title": "\"It pisses me off:\" Tesla drivers not happy having to wait while other EV owners use \"their\" Supercharger network",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNUdoVGpQc2FlRVdMeFZZcG9Sc2xmbllNSkg4SlVFNHltSVhEY3Vxa3pFTXRhM3hHODF0QTRCMkxlS1BYMFRaZkRnZW5WUnc3T0s2QmtMSm1sODRvZmtkbkpjUlNuZGZwR1pEQjZldTNtbDludW1uYzljUjlGMk5CR01hU3JPd3V3SWNSbW53SXdqVlZWckM2RW5wLVpBUW41YXBYZWtPTHFmdGhrd1B4SjBjT3VHV1Zta3I5ZDd2bTNjYnJyZWNmckdIUERIUzRBN2NUNzJOdC0?oc=5",
@@ -29,57 +12,6 @@
    "first_seen": "2026-12-21T06:31:46.409480+00:00",
    "last_seen": "2026-12-22T03:56:02.559426+00:00",
    "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797834706_39": {
-   "title": "Tesla Robotaxi Market Share: 17% by 2030, Uber at 54%",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN2xVeThvbDRWaG1tU0F3R2JMRXRsRXdBYXVwYW13bkg5SVNoR08xZUp4cFVhTkRUcVdJejAtTFNsZmRPbzFZVl9Eb2FWSFRPajNUUG94UllvN1ZteS1rZzFMVkJ0M1ZnT0lxajZld0VQdnZtTlNLd05Ja0lLSFlZczEtVjVHWkFVSWo5NDctOGJteXdQbjE4?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-12-21T02:18:52+00:00",
-   "first_seen": "2026-12-21T06:31:46.409480+00:00",
-   "last_seen": "2026-12-21T06:31:46.409480+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797869027_11": {
-   "title": "The Eagles Were Eliminated from the Playoffs Because of Injuries; the Cowboys Were Eliminated Because They Were Straight-Up Ass",
-   "link": "https://www.crossingbroad.com/news/eagles/the-eagles-were-eliminated-from-the-playoffs-because-of-injuries-the-cowboys-were-eliminated-because-they-were-straight-up-ass/",
-   "sources": [
-    "Crossing Broad"
-   ],
-   "cat": "sports",
-   "base": 110,
-   "pub": "2026-12-21T15:16:16+00:00",
-   "first_seen": "2026-12-21T16:03:47.016681+00:00",
-   "last_seen": "2026-12-23T02:51:02.527688+00:00",
-   "team": "eagles",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797869027_18": {
-   "title": "Rockies Reliever Brennan Bernardino Makes Sense for Phillies to Pursue in a Trade",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcGhmN1VlWEN6TEhIVlJRQXJDTzZEeWdaekNVb2lxTXMxd0VFWHNxckZIbEVKeTJtcUhmVERkMUtXa0FUanVoel9uWW1JZ0M1NWd3eHRNRzVINDBLOG1rbFVvQ3h3SkNGOVZseG1TWVZOLUVRRkJ4TG1CYU9maFFmZ0tvREdqVWJtWHZiMnVscHlXOUUtVVRxbnBUN21wRFdMZzU4NWdMMzl4dTAzOVJhZ1hKUDlHdlBCSlE?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-21T15:03:18+00:00",
-   "first_seen": "2026-12-21T16:03:47.016681+00:00",
-   "last_seen": "2026-12-23T16:38:52.779676+00:00",
-   "team": "phillies",
    "trust": 2,
    "gate": 0,
    "cas": 0,
@@ -130,7 +62,7 @@
    "base": 110,
    "pub": "2026-12-20T20:14:47+00:00",
    "first_seen": "2026-12-21T16:03:47.016681+00:00",
-   "last_seen": "2026-12-24T01:47:25.603801+00:00",
+   "last_seen": "2026-12-24T07:57:29.899541+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -199,7 +131,7 @@
    "base": 80,
    "pub": "2026-12-21T15:28:08+00:00",
    "first_seen": "2026-12-21T16:03:47.016681+00:00",
-   "last_seen": "2026-12-23T21:31:12.133969+00:00",
+   "last_seen": "2026-12-24T07:57:29.899541+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -274,40 +206,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1797894076_2": {
-   "title": "Driving in Philly on New Year's Day? Avoid these Mummers road closures",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOGItRUtRSzJWc1JkZ0hUTTVUWUpWVXd4c2ZuT0w5Y2VpNjIyY1g4RUZKSFBXbjlaS1g2VlBDT0g0VHl4RG11aHdHSDhzNkx6REJFU3lmTWlqRkRscWVVeGR3X0dDbkpuNDloTEpKT2JNYTNJYzBwVFlUenJob3pTbzdzR2xjZDFra3Rrd3dBbGpNMVRXazl5R2NfVE1iTGNySmxOUTdJRHRVVFROYWFraWdjQVAtU0QxYmp5V2MydWo4WTY3V3J1Yg?oc=5",
-   "sources": [
-    "Google News Philadelphia"
-   ],
-   "cat": "local",
-   "base": 80,
-   "pub": "2026-12-21T16:16:00+00:00",
-   "first_seen": "2026-12-21T23:01:16.862862+00:00",
-   "last_seen": "2026-12-21T23:01:16.862862+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797894076_11": {
-   "title": "Eagles Get Positive News After Suffering Playoff Elimination in Week 15",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZEpsd3d5eE5PbDRCSWFma282bmRxVG9oRjJYdDhLVi05ZG1uVFN6bW55Z1ZzcFZSNU8yYVU0Vk1pN2ZoRHgzb29oLW9FeEF6eGEya3lKMlhSRWd4UGExLWZsSW80S2h6NXpkaHV6VG01c2FSWVFMZkctdGFWaU1qY0pST1hLM2lGYl9BOHJtWE9TS0RHd1E?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-21T16:00:53+00:00",
-   "first_seen": "2026-12-21T23:01:16.862862+00:00",
-   "last_seen": "2026-12-22T10:53:53.975410+00:00",
-   "team": "eagles",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1797894076_12": {
    "title": "Ex-New York Yankees Draft Pick Suddenly Signs With Philadelphia Phillies",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVXdHcjhqVXRKQVBVNnRpRloxalJCb3duLWt5b2F4dWM0STI1NkVUVFFNZE5mVEFpVHdOVHZJNEtjMW1zU0JtN0w1S0o5NGw3SWMwUGE3Z2FiNkJfNkRySHM2WmJOYTFqaWxvak5lUjZyVHJQYzRwUEFaelc5cGc2YUU0YlNTUQ?oc=5",
@@ -319,42 +217,7 @@
    "base": 80,
    "pub": "2026-12-21T21:49:16+00:00",
    "first_seen": "2026-12-21T23:01:16.862862+00:00",
-   "last_seen": "2026-12-22T03:56:02.559426+00:00",
-   "team": "phillies",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797894076_14": {
-   "title": "The Flyers are finally establishing an identity amid five-game winning streak",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKLV83UklTZ190QzBVWEZoQ2VnM21Za09kaFA4LXJkb3BXVFUwSHgySFpKVk54cS1BS0dHcGo3Tlo0a0pKaTkzYnloNWpaUTRYbTJWQk5zSl9tU2J3SDV0YVIyXzRlV3lPMnNXbGJGekVxYVpt?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-21T16:32:43+00:00",
-   "first_seen": "2026-12-21T23:01:16.862862+00:00",
-   "last_seen": "2026-12-21T23:01:16.862862+00:00",
-   "team": "flyers",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797894076_17": {
-   "title": "Phillies Reportedly Signing 32-Year-Old Pitcher Who Made MLB Debut Last Season",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY0JFZTJYbmhrRWRIYzRZSWpkYkFBa0czdlRSSERKZnVCNGtZN01DaXFlQTJMNHU5ZDQwcTZjcExNSzU4VXVBUVZ2X05VVlQ3ZVlXSThvVFZDbnJoa0FPT2pCQkE1bDJTU1h2aTBtbmg3RWdacGJKRndGRl8tRTJCWGxOU3NERXFRUFVwN0V6Z1Q?oc=5",
-   "sources": [
-    "Google News Philadelphia",
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-21T19:16:57+00:00",
-   "first_seen": "2026-12-21T23:01:16.862862+00:00",
-   "last_seen": "2026-12-23T21:31:12.133969+00:00",
+   "last_seen": "2026-12-24T07:57:29.899541+00:00",
    "team": "phillies",
    "trust": 2,
    "gate": 0,
@@ -372,7 +235,7 @@
    "base": 80,
    "pub": "2026-12-21T17:17:00+00:00",
    "first_seen": "2026-12-21T23:01:16.862862+00:00",
-   "last_seen": "2026-12-24T01:47:25.603801+00:00",
+   "last_seen": "2026-12-24T07:57:29.899541+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -423,7 +286,7 @@
    "base": 80,
    "pub": "2026-12-21T18:05:35+00:00",
    "first_seen": "2026-12-21T23:01:16.862862+00:00",
-   "last_seen": "2026-12-24T01:47:25.603801+00:00",
+   "last_seen": "2026-12-24T07:57:29.899541+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -440,7 +303,7 @@
    "base": 80,
    "pub": "2026-12-21T19:58:28+00:00",
    "first_seen": "2026-12-21T23:01:16.862862+00:00",
-   "last_seen": "2026-12-24T01:47:25.603801+00:00",
+   "last_seen": "2026-12-24T07:57:29.899541+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -635,24 +498,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1797936833_5": {
-   "title": "Former Philadelphia Phillies Prospect Pitcher Abruptly Signs With Marlins",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd2Z5dS1VYUpFTl8ybjVUWXo2Q1drcVFoSDZmbTZlVmt5WHd2SUlJNFlOdUpQcU95NDQwcFJwUUtTR0FLdG9EeXhaRzFwbm1FYzZLaFJoZXNnT2pTZWRFUjRhdlhtOTA3RWJub3BDcUR6VENhcF8tbldhNXZKa2RjaUZFU2xXaEJXNTdscF9LbW90bnd0djR2OTJJODY?oc=5",
-   "sources": [
-    "Google News Philadelphia",
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-21T19:54:28+00:00",
-   "first_seen": "2026-12-22T10:53:53.975410+00:00",
-   "last_seen": "2026-12-22T10:53:53.975410+00:00",
-   "team": "phillies",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1797936833_6": {
    "title": "Exclusive: Teen robbed of jacket at gunpoint on SEPTA bus",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTVJQZl83S29SQW5KLW05YzJzT04yNUtCUlFabG9tVFIxQXNrQlRiZ1dmX1FxSGd0RzNzeXlzMnZzbVNNc1BLb0JVRHVRWEFRaWhDX3liSE9IQk14M2o1RFluNUNXLW9NbzRYRUZlMDhkNTZ1LTJvb3phTTQ4SUNFNVBrdmRQbFQwTDRhSzhxYzlxZlZrWmtrWDNDQ1VIdXI1dUFEMHdHU3hoOUo30gG0AUFVX3lxTE9Rcl9HRmRYWGx0NmttdEdadmZSa1o4aUd1dnFENFFCMlZGV2hYS0VVa2E2Skp5dFJlcjRpdTJoVUpPMHQ4MXNaeS1nNi1kcmVrblo0UVJtaDkyOTFFcFo0bUF0czBkTDkwMHhtcDB1UkFuTU12SW9zZV80ZEhRQjd0QmxFcjhNdzhlVmljTHluMUJZaUVxbTMyTDdtS003NkFSZ002WHQ3M0o0Z3d0dG1LQndFcQ?oc=5",
@@ -714,7 +559,7 @@
    "base": 80,
    "pub": "2026-12-21T19:00:00+00:00",
    "first_seen": "2026-12-22T10:53:53.975410+00:00",
-   "last_seen": "2026-12-23T21:31:12.133969+00:00",
+   "last_seen": "2026-12-24T07:57:29.899541+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -855,23 +700,6 @@
    "first_seen": "2026-12-22T17:45:02.451573+00:00",
    "last_seen": "2026-12-23T16:38:52.779676+00:00",
    "team": null,
-   "trust": 3,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1797961502_14": {
-   "title": "Don\u2019t trade Brandon Marsh",
-   "link": "https://www.thegoodphight.com/phillies-analysis/90330/dont-trade-brandon-marsh",
-   "sources": [
-    "The Good Phight"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-21T16:00:00+00:00",
-   "first_seen": "2026-12-22T17:45:02.451573+00:00",
-   "last_seen": "2026-12-23T09:15:48.823736+00:00",
-   "team": "phillies",
    "trust": 3,
    "gate": 0,
    "cas": 0,
@@ -1352,7 +1180,7 @@
    "base": 110,
    "pub": "2026-12-23T15:10:51+00:00",
    "first_seen": "2026-12-23T16:38:52.779676+00:00",
-   "last_seen": "2026-12-24T01:47:25.603801+00:00",
+   "last_seen": "2026-12-24T07:57:29.899541+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -1369,7 +1197,7 @@
    "base": 115,
    "pub": "2026-12-23T16:00:02+00:00",
    "first_seen": "2026-12-23T16:38:52.779676+00:00",
-   "last_seen": "2026-12-24T01:47:25.603801+00:00",
+   "last_seen": "2026-12-24T07:57:29.899541+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1387,7 +1215,7 @@
    "base": 115,
    "pub": "2026-12-23T13:15:56+00:00",
    "first_seen": "2026-12-23T16:38:52.779676+00:00",
-   "last_seen": "2026-12-24T01:47:25.603801+00:00",
+   "last_seen": "2026-12-24T07:57:29.899541+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1404,7 +1232,7 @@
    "base": 80,
    "pub": "2026-12-23T13:38:50+00:00",
    "first_seen": "2026-12-23T16:38:52.779676+00:00",
-   "last_seen": "2026-12-24T01:47:25.603801+00:00",
+   "last_seen": "2026-12-24T07:57:29.899541+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -1456,7 +1284,7 @@
    "base": 80,
    "pub": "2026-12-23T15:02:45+00:00",
    "first_seen": "2026-12-23T16:38:52.779676+00:00",
-   "last_seen": "2026-12-24T01:47:25.603801+00:00",
+   "last_seen": "2026-12-24T07:57:29.899541+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1491,7 +1319,7 @@
    "base": 80,
    "pub": "2026-12-23T20:00:05+00:00",
    "first_seen": "2026-12-23T21:31:12.133969+00:00",
-   "last_seen": "2026-12-24T01:47:25.603801+00:00",
+   "last_seen": "2026-12-24T07:57:29.899541+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -1512,7 +1340,7 @@
    "base": 110,
    "pub": "2026-12-23T21:25:36+00:00",
    "first_seen": "2026-12-23T21:31:12.133969+00:00",
-   "last_seen": "2026-12-24T01:47:25.603801+00:00",
+   "last_seen": "2026-12-24T07:57:29.899541+00:00",
    "team": "eagles",
    "trust": 3,
    "gate": 0,
@@ -1530,7 +1358,7 @@
    "base": 80,
    "pub": "2026-12-23T20:12:33+00:00",
    "first_seen": "2026-12-23T21:31:12.133969+00:00",
-   "last_seen": "2026-12-24T01:47:25.603801+00:00",
+   "last_seen": "2026-12-24T07:57:29.899541+00:00",
    "team": "eagles",
    "trust": 3,
    "gate": 0,
@@ -1564,7 +1392,7 @@
    "base": 80,
    "pub": "2026-12-23T21:00:00+00:00",
    "first_seen": "2026-12-23T21:31:12.133969+00:00",
-   "last_seen": "2026-12-24T01:47:25.603801+00:00",
+   "last_seen": "2026-12-24T07:57:29.899541+00:00",
    "team": "flyers",
    "trust": 2,
    "gate": 0,
@@ -1599,7 +1427,7 @@
    "base": 80,
    "pub": "2026-12-23T21:03:56+00:00",
    "first_seen": "2026-12-23T21:31:12.133969+00:00",
-   "last_seen": "2026-12-24T01:47:25.603801+00:00",
+   "last_seen": "2026-12-24T07:57:29.899541+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1616,7 +1444,7 @@
    "base": 80,
    "pub": "2026-12-23T16:30:00+00:00",
    "first_seen": "2026-12-23T21:31:12.133969+00:00",
-   "last_seen": "2026-12-24T01:47:25.603801+00:00",
+   "last_seen": "2026-12-24T07:57:29.899541+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1644,13 +1472,14 @@
    "title": "Texas news: 3 killed in Laredo warehouse construction collapse, authorities say",
    "link": "https://6abc.com/story/texas-news-3-killed-laredo-warehouse-construction-collapse-authorities-say/20191448/",
    "sources": [
-    "6abc Action News"
+    "6abc Action News",
+    "Google News Top Stories"
    ],
    "cat": "breaking",
    "base": 35,
    "pub": "2026-12-24T00:50:19+00:00",
    "first_seen": "2026-12-24T01:47:25.603801+00:00",
-   "last_seen": "2026-12-24T01:47:25.603801+00:00",
+   "last_seen": "2026-12-24T07:57:29.899541+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1667,7 +1496,7 @@
    "base": 60,
    "pub": "2026-12-23T22:49:14+00:00",
    "first_seen": "2026-12-24T01:47:25.603801+00:00",
-   "last_seen": "2026-12-24T01:47:25.603801+00:00",
+   "last_seen": "2026-12-24T07:57:29.899541+00:00",
    "team": null,
    "trust": 3,
    "gate": 60,
@@ -1684,7 +1513,7 @@
    "base": 115,
    "pub": "2026-12-23T21:47:20+00:00",
    "first_seen": "2026-12-24T01:47:25.603801+00:00",
-   "last_seen": "2026-12-24T01:47:25.603801+00:00",
+   "last_seen": "2026-12-24T07:57:29.899541+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1753,7 +1582,7 @@
    "base": 80,
    "pub": "2026-12-23T23:15:00+00:00",
    "first_seen": "2026-12-24T01:47:25.603801+00:00",
-   "last_seen": "2026-12-24T01:47:25.603801+00:00",
+   "last_seen": "2026-12-24T07:57:29.899541+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1770,7 +1599,7 @@
    "base": 80,
    "pub": "2026-12-24T00:04:38+00:00",
    "first_seen": "2026-12-24T01:47:25.603801+00:00",
-   "last_seen": "2026-12-24T01:47:25.603801+00:00",
+   "last_seen": "2026-12-24T07:57:29.899541+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1821,10 +1650,61 @@
    "base": 110,
    "pub": "2026-12-23T23:38:00+00:00",
    "first_seen": "2026-12-24T01:47:25.603801+00:00",
-   "last_seen": "2026-12-24T01:47:25.603801+00:00",
+   "last_seen": "2026-12-24T07:57:29.899541+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798099049_1": {
+   "title": "Home invasion suspect wanted for sexually assaulting elderly woman in Riverside",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOTB4Wjk4OWt0QVF4cndabGdsbVBadmxab3lvRjJLcm9UdEZUQkl6U1NHeTRnODVTcDRHN0tXcURaWURPazdYVzZlZ2Q2U0RSUDZFRk1aVWhXNVdIZkhXMHJFNU1fcnlfWGwwc19oV2VaaG5Pd19WVkxJT0hrNzl2LXNNVdIBiAFBVV95cUxPOTZ4U1VJOWp4bXlMMDd0aGdkMnJuWlZyRFJWSlJWcldydHJJSDZ5bmZfdEhnOW1wbklnVUUtT2M5UDU0WkE2aUdpd3NzeHI2OGR4UHlVSGJHWnR2V1hpOVBfWXFWUGF4a2R5Z0NQZDV2anVOeDlhdm5ndlJld3Rob1d1VHZZTFp5?oc=5",
+   "sources": [
+    "Google News Breaking"
+   ],
+   "cat": "breaking",
+   "base": 120,
+   "pub": "2026-12-24T06:15:35+00:00",
+   "first_seen": "2026-12-24T07:57:29.899541+00:00",
+   "last_seen": "2026-12-24T07:57:29.899541+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 120,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798099049_2": {
+   "title": "Nine bodies found in latest suspected mass shooting in South Africa",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVHNjcE1xTnVqc2tUUDNsRF9MeDdfbk5jV3lodFJhS1hmelM2cDUyWmR5R3J2ckhOQjc3bkdUT2RlM3hZVXNNQW1vNXZBeWxvNE5MVWpHdVdfMklEN3doVGpERmxkSUxUVW93bVhpS2dwdW1HMklBVFBvbWVOZFRaMDBweVBZOWJHdWJ5WVItVS1GN05wWk1XNGxsa3ZhWk1uLU1RX19NUFhGZ9IBrwFBVV95cUxPM2tQVzkwU3hPMHlucUp0a2RQLUM2ZVpvN3ozSnZDQXdKaWxvMklRaUZ4dEtWRDd2MGxvdF9XRlRvYjVfSlRmNm4xOU5DX25HSUtjaVBxdlphX3BVc1h6djZhLV95aGFidFlLMGxSeC1DdE4xZ2Nmak5pOUNVdG1zX3RaR3dnYmhSbVAycEw0cW1ZNzlYNDhLSDc5Q0dhTFNjb3lDYmJISXNwSlRqMXJv?oc=5",
+   "sources": [
+    "Google News Breaking"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2026-12-23T19:57:32+00:00",
+   "first_seen": "2026-12-24T07:57:29.899541+00:00",
+   "last_seen": "2026-12-24T07:57:29.899541+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798099049_3": {
+   "title": "Arkansas lawyers facing suspension amid bar exam scandal sue state's Supreme Court",
+   "link": "https://abcnews.com/US/arkansas-lawyers-facing-suspension-amid-bar-exam-scandal/story?id=139159433",
+   "sources": [
+    "ABC News"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2026-12-24T04:19:08+00:00",
+   "first_seen": "2026-12-24T07:57:29.899541+00:00",
+   "last_seen": "2026-12-24T07:57:29.899541+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 60,
    "cas": 0,
    "changelog": false
   }
@@ -1839,8 +1719,8 @@
    "modified": ""
   },
   "https://www.pbs.org/newshour/feeds/rss/headlines": {
-   "etag": "W/\"adbfa2dd27d06d306036ef3b5d94148d\"",
-   "modified": "Thu, 24 Dec 2026 01:43:42 GMT"
+   "etag": "W/\"7b6b3003aa8960907a5aaa16e49173d2\"",
+   "modified": "Thu, 24 Dec 2026 07:53:59 GMT"
   },
   "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1852,15 +1732,15 @@
   },
   "https://www.cbsnews.com/latest/rss/main": {
    "etag": "",
-   "modified": "Thu, 24 Dec 2026 01:43:09 GMT"
+   "modified": "Thu, 24 Dec 2026 07:53:23 GMT"
   },
   "https://abcnews.go.com/abcnews/topstories": {
    "etag": "",
    "modified": ""
   },
   "https://www.aljazeera.com/xml/rss/all.xml": {
-   "etag": "W/\"117cadb2b4a51f090faf0efcd6144daf\"",
-   "modified": "Thu, 24 Dec 2026 01:21:42 GMT"
+   "etag": "W/\"53ca049aee71dbdf0482f0c2e625661f\"",
+   "modified": "Thu, 24 Dec 2026 07:42:40 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1868,7 +1748,7 @@
   },
   "https://6abc.com/feed/": {
    "etag": "",
-   "modified": "Thu, 24 Dec 2026 01:47:34 GMT"
+   "modified": "Thu, 24 Dec 2026 07:58:08 GMT"
   },
   "https://whyy.org/feed/": {
    "etag": "\"1565c2a35bc06d388f0b006c15f97aa0\"",
@@ -1876,10 +1756,10 @@
   },
   "https://www.phillyvoice.com/feed/": {
    "etag": "",
-   "modified": "Wed, 23 Dec 2026 23:20:17 GMT"
+   "modified": "Thu, 24 Dec 2026 03:12:02 GMT"
   },
   "https://www.bleedinggreennation.com/rss/index.xml": {
-   "etag": "W/\"61362fa5319a6fca0498e521ccd9edd0\"",
+   "etag": "W/\"5b6ae3932e37e87aa0ba07a0db8e3b2c\"",
    "modified": ""
   },
   "https://www.broadstreethockey.com/rss/index.xml": {
@@ -1891,7 +1771,7 @@
    "modified": ""
   },
   "https://www.libertyballers.com/rss/index.xml": {
-   "etag": "W/\"b357fdeea784a247a07723100caf444a\"",
+   "etag": "W/\"d879bad4c94ed4f2396ef2dd42c2ce5e\"",
    "modified": ""
   },
   "https://www.crossingbroad.com/feed/": {
@@ -1903,8 +1783,8 @@
    "modified": ""
   },
   "https://www.teslarati.com/feed/": {
-   "etag": "\"37922420162fb61cba7635b22417b188\"",
-   "modified": "Wed, 23 Dec 2026 17:41:19 GMT"
+   "etag": "\"1775d1cc939fabcd010182758ccde4e3\"",
+   "modified": "Thu, 24 Dec 2026 07:45:06 GMT"
   },
   "https://www.notateslaapp.com/rss": {
    "etag": "",
@@ -1923,8 +1803,8 @@
    "modified": ""
   },
   "https://techcrunch.com/category/artificial-intelligence/feed/": {
-   "etag": "W/\"e3718a597b003ee95c9c84406b19d18f\"",
-   "modified": "Wed, 23 Dec 2026 23:04:49 GMT"
+   "etag": "W/\"49659797083b4204323372e36370185f\"",
+   "modified": "Thu, 24 Dec 2026 04:18:11 GMT"
   },
   "https://news.google.com/rss/search?q=artificial%20intelligence%20OR%20ChatGPT%20OR%20Claude&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
