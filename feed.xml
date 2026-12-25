@@ -4,7 +4,7 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 20:41:48 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:55:55 +0000</lastBuildDate>
     <ttl>20</ttl>
     <item>
       <title>🏙️ New details released about PSP trooper critically hurt in wrong-way crash on I-95</title>
@@ -31,14 +31,6 @@
       <description>Google News Tesla, Not a Tesla App - Dec 24, 02:15 PM ET</description>
     </item>
     <item>
-      <title>🌍 At least 19 people killed in suicide bombing at Pakistan funeral</title>
-      <link>https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&amp;at_campaign=rss</guid>
-      <pubDate>Thu, 24 Dec 2026 15:31:12 +0000</pubDate>
-      <category>breaking</category>
-      <description>BBC News - Dec 24, 10:31 AM ET</description>
-    </item>
-    <item>
       <title>⚡ Tesla Engineer: New Model S/X UI Will Speed Up New Features</title>
       <link>https://www.notateslaapp.com/news/5248/tesla-engineer-new-model-sx-ui-will-speed-up-new-features</link>
       <guid isPermaLink="true">https://www.notateslaapp.com/news/5248/tesla-engineer-new-model-sx-ui-will-speed-up-new-features</guid>
@@ -53,14 +45,6 @@
       <pubDate>Wed, 23 Dec 2026 21:25:36 +0000</pubDate>
       <category>sports</category>
       <description>6abc Action News, Bleeding Green Nation, Google News Philadelphia, Google News Philly Sports, PhillyVoice - Dec 23, 04:25 PM ET</description>
-    </item>
-    <item>
-      <title>🏙️ SEPTA launching on-demand transit service for Chester County in February</title>
-      <link>https://whyy.org/articles/septa-on-demand-transit-service-chester-county/</link>
-      <guid isPermaLink="true">https://whyy.org/articles/septa-on-demand-transit-service-chester-county/</guid>
-      <pubDate>Wed, 23 Dec 2026 21:47:20 +0000</pubDate>
-      <category>local</category>
-      <description>WHYY - Dec 23, 04:47 PM ET</description>
     </item>
   </channel>
 </rss>
