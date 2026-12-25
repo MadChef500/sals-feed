@@ -4,7 +4,7 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 07:11:25 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 14:46:51 +0000</lastBuildDate>
     <ttl>20</ttl>
     <item>
       <title>🤖 Popular to-do app Things now works with ChatGPT and Claude</title>
@@ -29,14 +29,6 @@
       <pubDate>Thu, 24 Dec 2026 19:04:24 +0000</pubDate>
       <category>local</category>
       <description>6abc Action News - Dec 24, 02:04 PM ET</description>
-    </item>
-    <item>
-      <title>⚡ Tesla Engineer: New Model S/X UI Will Speed Up New Features</title>
-      <link>https://www.notateslaapp.com/news/5248/tesla-engineer-new-model-sx-ui-will-speed-up-new-features</link>
-      <guid isPermaLink="true">https://www.notateslaapp.com/news/5248/tesla-engineer-new-model-sx-ui-will-speed-up-new-features</guid>
-      <pubDate>Wed, 23 Dec 2026 23:15:00 +0000</pubDate>
-      <category>tesla</category>
-      <description>Google News Tesla, Not a Tesla App - Dec 23, 06:15 PM ET</description>
     </item>
   </channel>
 </rss>
