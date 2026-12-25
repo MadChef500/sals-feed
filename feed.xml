@@ -4,8 +4,24 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 14:46:51 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 20:17:45 +0000</lastBuildDate>
     <ttl>20</ttl>
+    <item>
+      <title>🌍 A crush at a Christmas charity event in southern Nigeria leaves at least 19 dead</title>
+      <link>https://news.google.com/rss/articles/CBMimgFBVV95cUxQR1R6WVBpN1Z2a3RUYTdNZEFkZjVMY1BkdHZIdlRKRDJrUk9Ua3JyY1JxSk1UU3h5aklVaFdiR2o5cllJakEwbzA0b2pkUDBKT3IyY3Bib2xqbzl5VlpFc3F0OHdQYzYxc2ZXZ0l6X0pfaHoxUkcybEhvZW1YVEJmMFNCbVZOMUNzbGdwTGlqaVZudW1LaDdmdklB?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMimgFBVV95cUxQR1R6WVBpN1Z2a3RUYTdNZEFkZjVMY1BkdHZIdlRKRDJrUk9Ua3JyY1JxSk1UU3h5aklVaFdiR2o5cllJakEwbzA0b2pkUDBKT3IyY3Bib2xqbzl5VlpFc3F0OHdQYzYxc2ZXZ0l6X0pfaHoxUkcybEhvZW1YVEJmMFNCbVZOMUNzbGdwTGlqaVZudW1LaDdmdklB?oc=5</guid>
+      <pubDate>Fri, 25 Dec 2026 18:19:00 +0000</pubDate>
+      <category>breaking</category>
+      <description>ABC News, Google News Top Stories - Dec 25, 01:19 PM ET</description>
+    </item>
+    <item>
+      <title>🌍 At least 115 people killed in Congo during days of flooding in Kinshasa</title>
+      <link>https://www.pbs.org/newshour/world/at-least-115-people-killed-in-congo-during-days-of-flooding-in-kinshasa</link>
+      <guid isPermaLink="true">https://www.pbs.org/newshour/world/at-least-115-people-killed-in-congo-during-days-of-flooding-in-kinshasa</guid>
+      <pubDate>Fri, 25 Dec 2026 16:41:33 +0000</pubDate>
+      <category>breaking</category>
+      <description>PBS NewsHour - Dec 25, 11:41 AM ET</description>
+    </item>
     <item>
       <title>🤖 Popular to-do app Things now works with ChatGPT and Claude</title>
       <link>https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/</link>
@@ -21,14 +37,6 @@
       <pubDate>Thu, 24 Dec 2026 19:15:00 +0000</pubDate>
       <category>tesla</category>
       <description>Google News Tesla, Not a Tesla App - Dec 24, 02:15 PM ET</description>
-    </item>
-    <item>
-      <title>🏙️ New details released about PSP trooper critically hurt in wrong-way crash on I-95</title>
-      <link>https://6abc.com/post/psp-trooper-critically-hurt-wrong-crash-95-is-battalion-chief-fire-department-warminster-bucks-county/20193592/</link>
-      <guid isPermaLink="true">https://6abc.com/post/psp-trooper-critically-hurt-wrong-crash-95-is-battalion-chief-fire-department-warminster-bucks-county/20193592/</guid>
-      <pubDate>Thu, 24 Dec 2026 19:04:24 +0000</pubDate>
-      <category>local</category>
-      <description>6abc Action News - Dec 24, 02:04 PM ET</description>
     </item>
   </channel>
 </rss>
