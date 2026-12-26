@@ -4,23 +4,31 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 11:59:50 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:20:37 +0000</lastBuildDate>
     <ttl>20</ttl>
     <item>
-      <title>🌍 Chad says 56 soldiers killed in Boko Haram attack</title>
-      <link>https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHc3WG56NjBHcmxwd0s1NmNYWW5LY0Mzdlp6U1BGX0dudDdQR052ZXVuX3pHYktsLWlVSDNNT1ktUHY5Y2JONGJtMTBEWXZlR3hqeDA2QlRseDFTQW5BVnFjemxqU0FheVo3NWdUTHl3UmdMdlNhbWFVdUIxWjdvdkNXT1pkaEI1Z1dheHNibnRCdzc5Q2fSAZsBQVVfeXFMUFZfTzNJa1dRM1FpRFNxUzRub2UyLU9lN0hRU0Z6SDhFazg5aFJCNlZXb3Bvc2prMVNhbks3cFB2WldxYzVfVzJMbW9UZHQ0aG5PbTdOb3hvWlZNcGcwb291bHRfbmtHLThBdWl5Mkg0dTIyZEw0RXk3c0FqcnBFMmdLelJyeEdDT2YwNFQ3RVR6T01HSUJpVkpGcnM?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHc3WG56NjBHcmxwd0s1NmNYWW5LY0Mzdlp6U1BGX0dudDdQR052ZXVuX3pHYktsLWlVSDNNT1ktUHY5Y2JONGJtMTBEWXZlR3hqeDA2QlRseDFTQW5BVnFjemxqU0FheVo3NWdUTHl3UmdMdlNhbWFVdUIxWjdvdkNXT1pkaEI1Z1dheHNibnRCdzc5Q2fSAZsBQVVfeXFMUFZfTzNJa1dRM1FpRFNxUzRub2UyLU9lN0hRU0Z6SDhFazg5aFJCNlZXb3Bvc2prMVNhbks3cFB2WldxYzVfVzJMbW9UZHQ0aG5PbTdOb3hvWlZNcGcwb291bHRfbmtHLThBdWl5Mkg0dTIyZEw0RXk3c0FqcnBFMmdLelJyeEdDT2YwNFQ3RVR6T01HSUJpVkpGcnM?oc=5</guid>
-      <pubDate>Sat, 26 Dec 2026 09:19:14 +0000</pubDate>
+      <title>🌍 South Korean president says nuclear submarine plan is advancing, but U.S. fuel deal unresolved</title>
+      <link>https://www.pbs.org/newshour/world/south-korean-president-says-nuclear-submarine-plan-is-advancing-but-u-s-fuel-deal-unresolved</link>
+      <guid isPermaLink="true">https://www.pbs.org/newshour/world/south-korean-president-says-nuclear-submarine-plan-is-advancing-but-u-s-fuel-deal-unresolved</guid>
+      <pubDate>Sat, 26 Dec 2026 16:27:07 +0000</pubDate>
       <category>breaking</category>
-      <description>Al Jazeera, Google News Top Stories - Dec 26, 04:19 AM ET</description>
+      <description>PBS NewsHour - Dec 26, 11:27 AM ET</description>
     </item>
     <item>
-      <title>🌍 At least 14 elderly killed in retirement home fire in southern Brazil</title>
-      <link>https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&amp;at_campaign=rss</guid>
-      <pubDate>Sat, 26 Dec 2026 05:23:39 +0000</pubDate>
+      <title>🌍 20 women killed in Nigeria stampede during Christmas food distribution</title>
+      <link>https://www.cbsnews.com/news/women-killed-second-nigeria-stampede-christmas-food-distribution/</link>
+      <guid isPermaLink="true">https://www.cbsnews.com/news/women-killed-second-nigeria-stampede-christmas-food-distribution/</guid>
+      <pubDate>Sat, 26 Dec 2026 16:20:44 +0000</pubDate>
       <category>breaking</category>
-      <description>Al Jazeera, BBC News - Dec 26, 12:23 AM ET</description>
+      <description>CBS News - Dec 26, 11:20 AM ET</description>
+    </item>
+    <item>
+      <title>🌍 At least 20 dead as Nigeria suffers second Christmas crush in two days</title>
+      <link>https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss</link>
+      <guid isPermaLink="true">https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss</guid>
+      <pubDate>Sat, 26 Dec 2026 15:43:43 +0000</pubDate>
+      <category>breaking</category>
+      <description>Al Jazeera - Dec 26, 10:43 AM ET</description>
     </item>
   </channel>
 </rss>
