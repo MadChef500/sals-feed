@@ -4,39 +4,23 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:53:17 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:59:50 +0000</lastBuildDate>
     <ttl>20</ttl>
+    <item>
+      <title>🌍 Chad says 56 soldiers killed in Boko Haram attack</title>
+      <link>https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHc3WG56NjBHcmxwd0s1NmNYWW5LY0Mzdlp6U1BGX0dudDdQR052ZXVuX3pHYktsLWlVSDNNT1ktUHY5Y2JONGJtMTBEWXZlR3hqeDA2QlRseDFTQW5BVnFjemxqU0FheVo3NWdUTHl3UmdMdlNhbWFVdUIxWjdvdkNXT1pkaEI1Z1dheHNibnRCdzc5Q2fSAZsBQVVfeXFMUFZfTzNJa1dRM1FpRFNxUzRub2UyLU9lN0hRU0Z6SDhFazg5aFJCNlZXb3Bvc2prMVNhbks3cFB2WldxYzVfVzJMbW9UZHQ0aG5PbTdOb3hvWlZNcGcwb291bHRfbmtHLThBdWl5Mkg0dTIyZEw0RXk3c0FqcnBFMmdLelJyeEdDT2YwNFQ3RVR6T01HSUJpVkpGcnM?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHc3WG56NjBHcmxwd0s1NmNYWW5LY0Mzdlp6U1BGX0dudDdQR052ZXVuX3pHYktsLWlVSDNNT1ktUHY5Y2JONGJtMTBEWXZlR3hqeDA2QlRseDFTQW5BVnFjemxqU0FheVo3NWdUTHl3UmdMdlNhbWFVdUIxWjdvdkNXT1pkaEI1Z1dheHNibnRCdzc5Q2fSAZsBQVVfeXFMUFZfTzNJa1dRM1FpRFNxUzRub2UyLU9lN0hRU0Z6SDhFazg5aFJCNlZXb3Bvc2prMVNhbks3cFB2WldxYzVfVzJMbW9UZHQ0aG5PbTdOb3hvWlZNcGcwb291bHRfbmtHLThBdWl5Mkg0dTIyZEw0RXk3c0FqcnBFMmdLelJyeEdDT2YwNFQ3RVR6T01HSUJpVkpGcnM?oc=5</guid>
+      <pubDate>Sat, 26 Dec 2026 09:19:14 +0000</pubDate>
+      <category>breaking</category>
+      <description>Al Jazeera, Google News Top Stories - Dec 26, 04:19 AM ET</description>
+    </item>
     <item>
       <title>🌍 At least 14 elderly killed in retirement home fire in southern Brazil</title>
       <link>https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&amp;at_campaign=rss</guid>
       <pubDate>Sat, 26 Dec 2026 05:23:39 +0000</pubDate>
       <category>breaking</category>
-      <description>BBC News - Dec 26, 12:23 AM ET</description>
-    </item>
-    <item>
-      <title>🌍 17 dead in Ecuador after El Nino-linked floods and landslides</title>
-      <link>https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss</link>
-      <guid isPermaLink="true">https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss</guid>
-      <pubDate>Sat, 26 Dec 2026 03:31:11 +0000</pubDate>
-      <category>breaking</category>
-      <description>Al Jazeera - Dec 25, 10:31 PM ET</description>
-    </item>
-    <item>
-      <title>🤖 Popular to-do app Things now works with ChatGPT and Claude</title>
-      <link>https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-      <category>ai</category>
-      <description>TechCrunch AI - Dec 24, 10:00 AM ET</description>
-    </item>
-    <item>
-      <title>⚡ Tesla Drops Dumb Summon in FSD V15, Leaving Only ASS</title>
-      <link>https://www.notateslaapp.com/news/5249/tesla-drops-dumb-summon-in-fsd-v15-leaving-only-ass</link>
-      <guid isPermaLink="true">https://www.notateslaapp.com/news/5249/tesla-drops-dumb-summon-in-fsd-v15-leaving-only-ass</guid>
-      <pubDate>Thu, 24 Dec 2026 19:15:00 +0000</pubDate>
-      <category>tesla</category>
-      <description>Google News Tesla, Not a Tesla App - Dec 24, 02:15 PM ET</description>
+      <description>Al Jazeera, BBC News - Dec 26, 12:23 AM ET</description>
     </item>
   </channel>
 </rss>
