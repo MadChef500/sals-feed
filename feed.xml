@@ -4,15 +4,23 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 00:06:46 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:53:17 +0000</lastBuildDate>
     <ttl>20</ttl>
     <item>
-      <title>🌍 A crush at a Christmas charity event in southern Nigeria leaves at least 19 dead</title>
-      <link>https://news.google.com/rss/articles/CBMimgFBVV95cUxQR1R6WVBpN1Z2a3RUYTdNZEFkZjVMY1BkdHZIdlRKRDJrUk9Ua3JyY1JxSk1UU3h5aklVaFdiR2o5cllJakEwbzA0b2pkUDBKT3IyY3Bib2xqbzl5VlpFc3F0OHdQYzYxc2ZXZ0l6X0pfaHoxUkcybEhvZW1YVEJmMFNCbVZOMUNzbGdwTGlqaVZudW1LaDdmdklB?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMimgFBVV95cUxQR1R6WVBpN1Z2a3RUYTdNZEFkZjVMY1BkdHZIdlRKRDJrUk9Ua3JyY1JxSk1UU3h5aklVaFdiR2o5cllJakEwbzA0b2pkUDBKT3IyY3Bib2xqbzl5VlpFc3F0OHdQYzYxc2ZXZ0l6X0pfaHoxUkcybEhvZW1YVEJmMFNCbVZOMUNzbGdwTGlqaVZudW1LaDdmdklB?oc=5</guid>
-      <pubDate>Fri, 25 Dec 2026 18:19:00 +0000</pubDate>
+      <title>🌍 At least 14 elderly killed in retirement home fire in southern Brazil</title>
+      <link>https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&amp;at_campaign=rss</guid>
+      <pubDate>Sat, 26 Dec 2026 05:23:39 +0000</pubDate>
       <category>breaking</category>
-      <description>ABC News, Google News Top Stories - Dec 25, 01:19 PM ET</description>
+      <description>BBC News - Dec 26, 12:23 AM ET</description>
+    </item>
+    <item>
+      <title>🌍 17 dead in Ecuador after El Nino-linked floods and landslides</title>
+      <link>https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss</link>
+      <guid isPermaLink="true">https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss</guid>
+      <pubDate>Sat, 26 Dec 2026 03:31:11 +0000</pubDate>
+      <category>breaking</category>
+      <description>Al Jazeera - Dec 25, 10:31 PM ET</description>
     </item>
     <item>
       <title>🤖 Popular to-do app Things now works with ChatGPT and Claude</title>

@@ -1,22 +1,5 @@
 {
  "stories": {
-  "s1797961502_35": {
-   "title": "Anthropic\u2019s Claude 5.6 models may quietly switch to older versions",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTVhyOW1BaVgxZURWakwyTEZvZkFtWEx2ck1reDI2aTdwNzZPSjZYSVFXOFZuU2pGcHRCRS0zdFNXNktiNE1ncmFXM2NGTmNiUndZVFRJbWhlTnlQWmpWY19KLWQ3dWd0MVdBQVhscUctNC1YdGNFVjdhdEFWSjh5dnR3Y3pyc1lSWWVKak9SOE5nRjRsdUFDOFNwWUMwS20yMVI4cEFQOER0TWJNT0prZW9CTVhfNFU?oc=5",
-   "sources": [
-    "Google News AI"
-   ],
-   "cat": "ai",
-   "base": 80,
-   "pub": "2026-12-22T12:36:25+00:00",
-   "first_seen": "2026-12-22T17:45:02.451573+00:00",
-   "last_seen": "2026-12-23T09:15:48.823736+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1797978796_17": {
    "title": "Tesla Launches Robotaxi Referrals: Here\u2019s What You Get",
    "link": "https://www.notateslaapp.com/news/5242/tesla-launches-robotaxi-referrals-heres-what-you-get",
@@ -137,94 +120,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1798043932_8": {
-   "title": "Eagles lose defensive tackle to season-ending injury",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPc1pRNlpkc3FQSzhJMG0xOTRvSGJSUVJrWXZrRHAtNHZaWjFQMy12djNwdS1KeGJwU3JVbVl0S2VjS0dsRk42QWpaWFNmRzRGYjNjaHFmcDhrQTZJa0xWb2c0bE8xUlZNYWpqVkhWdVZYdHg2bXgyY3dmU0ZWM1AyeUdvdFJvcmxtNEswR3hzUWNKdw?oc=5",
-   "sources": [
-    "Bleeding Green Nation",
-    "Google News Philadelphia",
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 110,
-   "pub": "2026-12-23T15:10:51+00:00",
-   "first_seen": "2026-12-23T16:38:52.779676+00:00",
-   "last_seen": "2026-12-24T15:18:49.753022+00:00",
-   "team": "eagles",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1798043932_11": {
-   "title": "2 suspects dead, trooper critically injured after cargo theft investigation leads to crash on I-95",
-   "link": "https://6abc.com/post/2-suspects-dead-pennsylvania-state-trooper-critically-injured-I-95-crash/20190211/",
-   "sources": [
-    "6abc Action News"
-   ],
-   "cat": "local",
-   "base": 115,
-   "pub": "2026-12-23T16:00:02+00:00",
-   "first_seen": "2026-12-23T16:38:52.779676+00:00",
-   "last_seen": "2026-12-24T15:18:49.753022+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 0,
-   "cas": 2,
-   "changelog": false
-  },
-  "s1798043932_12": {
-   "title": "Dozens without power after driver crashes into pole in Philadelphia's Somerton section",
-   "link": "https://6abc.com/post/dozens-power-driver-loses-control-crashes-pole-philadelphias-somerton-section/20190257/",
-   "sources": [
-    "6abc Action News",
-    "Google News Philadelphia"
-   ],
-   "cat": "local",
-   "base": 115,
-   "pub": "2026-12-23T13:15:56+00:00",
-   "first_seen": "2026-12-23T16:38:52.779676+00:00",
-   "last_seen": "2026-12-25T07:11:25.197809+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1798043932_13": {
-   "title": "Five players the Eagles should shut down for the rest of the season",
-   "link": "https://www.phillyvoice.com/five-players-eagles-should-shut-down-rest-season-saquon-barkley-jalen-carter-zack-baun-dallas-goedert-nolan-smith/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "sources": [
-    "PhillyVoice"
-   ],
-   "cat": "local",
-   "base": 80,
-   "pub": "2026-12-23T13:38:50+00:00",
-   "first_seen": "2026-12-23T16:38:52.779676+00:00",
-   "last_seen": "2026-12-25T14:46:51.508924+00:00",
-   "team": "eagles",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1798043932_15": {
-   "title": "Eagles get bad news on 26-year-old DT amid season-ending pec injury",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORG8zQkxoc3ZDcDRBUXEzUWNBd2RkVDJUVzVmR3J6ZWYtQ00zb2hPWGxYTW9mR2NJLV9mVGdublN0ZHR2RHQtS1puNTY3QXZKb3ZUYVJ1QjUxdEtMaFJpelJyd3lrbFloeDMwcGl1UnM3REVLVUdNMUhwT3RNOFpWMw?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 110,
-   "pub": "2026-12-23T14:41:40+00:00",
-   "first_seen": "2026-12-23T16:38:52.779676+00:00",
-   "last_seen": "2026-12-24T01:47:25.603801+00:00",
-   "team": "eagles",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1798043932_18": {
    "title": "Tesla Robotaxi loses a tire, keeps driving on bare rim as sparks fly",
    "link": "https://electrek.co/2026/12/23/tesla-robotaxi-missing-tire-bare-rim-sparks/",
@@ -236,7 +131,7 @@
    "base": 80,
    "pub": "2026-12-23T15:02:45+00:00",
    "first_seen": "2026-12-23T16:38:52.779676+00:00",
-   "last_seen": "2026-12-26T00:06:46.035381+00:00",
+   "last_seen": "2026-12-26T05:53:17.481781+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -334,23 +229,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1798061472_15": {
-   "title": "Report: Eagles DL Byron Young (pectoral) out for season",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd3p3M21SZUFNUVRmWXhUNDdPLURCamJsMWNRY1FRbG9SUW1ScmNxSHEwR3RQcF9YREtDLU5FLU5xcmdJRU1TRS1nNWhNeElSRklTdTNQaGJYYzdUbnMtOGpRdUNoaHFOVjJaY240WExIdU43cnhIbFZjOVVEY0hsU2FyY25Ka3dpRndhYmJPa3UyNDFueXFfUC1mZGc?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-23T17:15:43+00:00",
-   "first_seen": "2026-12-23T21:31:12.133969+00:00",
-   "last_seen": "2026-12-24T01:47:25.603801+00:00",
-   "team": "eagles",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1798061472_27": {
    "title": "Tesla Cybercab deliveries begin at $29,990 with FSD Tap to Drive update planned",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xYUdYWk1IMjlGOFJvSmx1TjgwZjJuS0RkQzV5YlFwRVphRGZjc3NIdUx0ZjhIY012U09TM3NoS0FyRGtFVEFRVFdmU25wRkZxZDVqd1Rzcm5fUHNaX3l1SFppaXdENDZEMVEtUXF3ZEloWi1IelJKYTVadU04dw?oc=5",
@@ -362,7 +240,7 @@
    "base": 110,
    "pub": "2026-12-23T21:03:56+00:00",
    "first_seen": "2026-12-23T21:31:12.133969+00:00",
-   "last_seen": "2026-12-26T00:06:46.035381+00:00",
+   "last_seen": "2026-12-26T05:53:17.481781+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -379,29 +257,11 @@
    "base": 80,
    "pub": "2026-12-23T16:30:00+00:00",
    "first_seen": "2026-12-23T21:31:12.133969+00:00",
-   "last_seen": "2026-12-26T00:06:46.035381+00:00",
+   "last_seen": "2026-12-26T05:53:17.481781+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
    "cas": 0,
-   "changelog": false
-  },
-  "s1798076845_6": {
-   "title": "Texas news: 3 killed in Laredo warehouse construction collapse, authorities say",
-   "link": "https://6abc.com/story/texas-news-3-killed-laredo-warehouse-construction-collapse-authorities-say/20191448/",
-   "sources": [
-    "6abc Action News",
-    "Google News Top Stories"
-   ],
-   "cat": "breaking",
-   "base": 35,
-   "pub": "2026-12-24T00:50:19+00:00",
-   "first_seen": "2026-12-24T01:47:25.603801+00:00",
-   "last_seen": "2026-12-24T07:57:29.899541+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 0,
-   "cas": 3,
    "changelog": false
   },
   "s1798076845_9": {
@@ -576,23 +436,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1798099049_3": {
-   "title": "Arkansas lawyers facing suspension amid bar exam scandal sue state's Supreme Court",
-   "link": "https://abcnews.com/US/arkansas-lawyers-facing-suspension-amid-bar-exam-scandal/story?id=139159433",
-   "sources": [
-    "ABC News"
-   ],
-   "cat": "breaking",
-   "base": 60,
-   "pub": "2026-12-24T04:19:08+00:00",
-   "first_seen": "2026-12-24T07:57:29.899541+00:00",
-   "last_seen": "2026-12-24T20:41:48.354495+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 60,
-   "cas": 0,
-   "changelog": false
-  },
   "s1798125529_0": {
    "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLVgyRW5PbHNMeVlGWjZOVFB6NzBib1dVNC1fQVhreWZoeklGalBCX1lSem1QQS1JVTlEdEVsQkNOZ004d1NLelFGdGhnNUNyV3NVTUdjaDNmSmRlQnVGYW11c0o1Ul9LUklPXzVsRE9HZ0RkUkg3ZlJTZHl0RHBGRnRrNkZJMjB0QUhMcTYzWElnVElxQVVZbEIyRFNVaUgzSFRScWw4eDIwSDRoVW9QWjNmX3VRMkU?oc=5",
@@ -638,7 +481,7 @@
    "base": 80,
    "pub": "2026-12-24T15:17:20+00:00",
    "first_seen": "2026-12-24T15:18:49.753022+00:00",
-   "last_seen": "2026-12-26T00:06:46.035381+00:00",
+   "last_seen": "2026-12-26T05:53:17.481781+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -673,7 +516,7 @@
    "base": 110,
    "pub": "2026-12-24T13:34:54+00:00",
    "first_seen": "2026-12-24T15:18:49.753022+00:00",
-   "last_seen": "2026-12-26T00:06:46.035381+00:00",
+   "last_seen": "2026-12-26T05:53:17.481781+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -690,7 +533,7 @@
    "base": 80,
    "pub": "2026-12-24T14:05:17+00:00",
    "first_seen": "2026-12-24T15:18:49.753022+00:00",
-   "last_seen": "2026-12-26T00:06:46.035381+00:00",
+   "last_seen": "2026-12-26T05:53:17.481781+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -724,7 +567,7 @@
    "base": 80,
    "pub": "2026-12-24T13:00:00+00:00",
    "first_seen": "2026-12-24T15:18:49.753022+00:00",
-   "last_seen": "2026-12-25T20:17:45.885445+00:00",
+   "last_seen": "2026-12-26T05:53:17.481781+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -810,7 +653,7 @@
    "base": 80,
    "pub": "2026-12-24T17:45:31+00:00",
    "first_seen": "2026-12-24T20:41:48.354495+00:00",
-   "last_seen": "2026-12-26T00:06:46.035381+00:00",
+   "last_seen": "2026-12-26T05:53:17.481781+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -863,7 +706,7 @@
    "base": 80,
    "pub": "2026-12-24T19:15:00+00:00",
    "first_seen": "2026-12-24T20:41:48.354495+00:00",
-   "last_seen": "2026-12-26T00:06:46.035381+00:00",
+   "last_seen": "2026-12-26T05:53:17.481781+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -881,7 +724,7 @@
    "base": 80,
    "pub": "2026-12-24T17:50:08+00:00",
    "first_seen": "2026-12-24T20:41:48.354495+00:00",
-   "last_seen": "2026-12-26T00:06:46.035381+00:00",
+   "last_seen": "2026-12-26T05:53:17.481781+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -973,23 +816,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1798160155_47": {
-   "title": "Learn ChatGPT, Claude, and AI agents in 25 courses for $15",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdTkySGJwX1FUQ3h5Nkx4ZzJtZjRZdkpTMVUyZzRMcUI0Y0dfajV6YU1FUE5TeWhiNnJHdGVsYzdUd09sZDIzQ1ByVUZKdjJzem41SGRkdFpaVElfOGpuMlFDQTN4T2VqdkdiS0poOHJ1RmRZZXRaYU5CUHh2czdpNUlaUV9GbkhBTmJTLW8xdldpZExla0Z1UVpzWUpSTGozTDVR0gGoAUFVX3lxTFBKOVprNDQwM2NMdjUzejdaN1A1Sk5nTU9jUVpNQm1EOE9NQXpCRjFmYXFwM3U0bTVueGg5N3VBaDNWaHEtU0dRODc5N3RqVHl0MEJfNXB6dTN2bEY3cC02OEN1Zm5HMkpKdlYwelVLUkhKVXhwRlNBM1dLX25GdEZwQkdTb1NTeV9iMWtqU1l0ZnJYX1NsbDI2cFpNR0gtSjVsQTJwS3hDTQ?oc=5",
-   "sources": [
-    "Google News AI"
-   ],
-   "cat": "ai",
-   "base": 110,
-   "pub": "2026-12-22T12:07:14+00:00",
-   "first_seen": "2026-12-25T00:55:55.394774+00:00",
-   "last_seen": "2026-12-25T07:11:25.197809+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1798182685_0": {
    "title": "Moment building collapses in Egypt\u2019s Assiut governorate",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate?traffic_source=rss",
@@ -1041,23 +867,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1798182685_21": {
-   "title": "Tesla FSD Launches in Germany Ahead of EU-Wide Rollout",
-   "link": "https://www.notateslaapp.com/news/5237/tesla-fsd-launches-in-germany-ahead-of-eu-wide-rollout",
-   "sources": [
-    "Not a Tesla App"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-12-22T16:25:00+00:00",
-   "first_seen": "2026-12-25T07:11:25.197809+00:00",
-   "last_seen": "2026-12-25T07:11:25.197809+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1798182685_22": {
    "title": "Tesla Full Self-Driving v15.2 receives Manual Parking Spot and Orientation selection",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMDBGY05VSk8tT1gxWFBBVjZpQ0M1UjlMaUtTbjY2Y3pSRGlTZlpPUFFYN21JaUdoM0tWcVRIVUZFWkJCaWZEbmdaelRGd0d4MWl0ZUxEQ21nSzRDWHBKNU5uWU5lRXZhSUlfVThWVTM3RVUzYVVubVpZSi1MdmswU3hpMkhqd0lmMjdnNmkxT3RxcmZJbGgtV0lJSTdnTTQ?oc=5",
@@ -1068,7 +877,7 @@
    "base": 80,
    "pub": "2026-12-25T03:28:54+00:00",
    "first_seen": "2026-12-25T07:11:25.197809+00:00",
-   "last_seen": "2026-12-26T00:06:46.035381+00:00",
+   "last_seen": "2026-12-26T05:53:17.481781+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1171,7 +980,7 @@
    "base": 80,
    "pub": "2026-12-25T12:44:31+00:00",
    "first_seen": "2026-12-25T14:46:51.508924+00:00",
-   "last_seen": "2026-12-26T00:06:46.035381+00:00",
+   "last_seen": "2026-12-26T05:53:17.481781+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -1188,7 +997,7 @@
    "base": 80,
    "pub": "2026-12-25T09:09:30+00:00",
    "first_seen": "2026-12-25T14:46:51.508924+00:00",
-   "last_seen": "2026-12-26T00:06:46.035381+00:00",
+   "last_seen": "2026-12-26T05:53:17.481781+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1205,7 +1014,7 @@
    "base": 80,
    "pub": "2026-12-25T13:29:07+00:00",
    "first_seen": "2026-12-25T14:46:51.508924+00:00",
-   "last_seen": "2026-12-26T00:06:46.035381+00:00",
+   "last_seen": "2026-12-26T05:53:17.481781+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1222,7 +1031,7 @@
    "base": 95,
    "pub": "2026-12-25T16:41:33+00:00",
    "first_seen": "2026-12-25T20:17:45.885445+00:00",
-   "last_seen": "2026-12-26T00:06:46.035381+00:00",
+   "last_seen": "2026-12-26T05:53:17.481781+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1240,7 +1049,7 @@
    "base": 95,
    "pub": "2026-12-25T18:19:00+00:00",
    "first_seen": "2026-12-25T20:17:45.885445+00:00",
-   "last_seen": "2026-12-26T00:06:46.035381+00:00",
+   "last_seen": "2026-12-26T05:53:17.481781+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1274,7 +1083,7 @@
    "base": 80,
    "pub": "2026-12-25T19:42:45+00:00",
    "first_seen": "2026-12-25T20:17:45.885445+00:00",
-   "last_seen": "2026-12-26T00:06:46.035381+00:00",
+   "last_seen": "2026-12-26T05:53:17.481781+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -1325,7 +1134,7 @@
    "base": 80,
    "pub": "2026-12-25T20:00:00+00:00",
    "first_seen": "2026-12-25T20:17:45.885445+00:00",
-   "last_seen": "2026-12-26T00:06:46.035381+00:00",
+   "last_seen": "2026-12-26T05:53:17.481781+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1342,7 +1151,7 @@
    "base": 110,
    "pub": "2026-12-25T18:04:00+00:00",
    "first_seen": "2026-12-25T20:17:45.885445+00:00",
-   "last_seen": "2026-12-26T00:06:46.035381+00:00",
+   "last_seen": "2026-12-26T05:53:17.481781+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1359,7 +1168,7 @@
    "base": 80,
    "pub": "2026-12-25T16:18:50+00:00",
    "first_seen": "2026-12-25T20:17:45.885445+00:00",
-   "last_seen": "2026-12-26T00:06:46.035381+00:00",
+   "last_seen": "2026-12-26T05:53:17.481781+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1410,7 +1219,7 @@
    "base": 80,
    "pub": "2026-12-25T17:27:22+00:00",
    "first_seen": "2026-12-25T20:17:45.885445+00:00",
-   "last_seen": "2026-12-26T00:06:46.035381+00:00",
+   "last_seen": "2026-12-26T05:53:17.481781+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1444,7 +1253,7 @@
    "base": 35,
    "pub": "2026-12-25T21:48:30+00:00",
    "first_seen": "2026-12-26T00:06:46.035381+00:00",
-   "last_seen": "2026-12-26T00:06:46.035381+00:00",
+   "last_seen": "2026-12-26T05:53:17.481781+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1495,7 +1304,110 @@
    "base": 80,
    "pub": "2026-12-25T17:08:53+00:00",
    "first_seen": "2026-12-26T00:06:46.035381+00:00",
-   "last_seen": "2026-12-26T00:06:46.035381+00:00",
+   "last_seen": "2026-12-26T05:53:17.481781+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798264397_0": {
+   "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+   "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    "BBC News"
+   ],
+   "cat": "breaking",
+   "base": 95,
+   "pub": "2026-12-26T05:23:39+00:00",
+   "first_seen": "2026-12-26T05:53:17.481781+00:00",
+   "last_seen": "2026-12-26T05:53:17.481781+00:00",
+   "team": null,
+   "trust": 3,
+   "gate": 0,
+   "cas": 14,
+   "changelog": false
+  },
+  "s1798264397_3": {
+   "title": "17 dead in Ecuador after El Nino-linked floods and landslides",
+   "link": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "cat": "breaking",
+   "base": 95,
+   "pub": "2026-12-26T03:31:11+00:00",
+   "first_seen": "2026-12-26T05:53:17.481781+00:00",
+   "last_seen": "2026-12-26T05:53:17.481781+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 17,
+   "changelog": false
+  },
+  "s1798264397_5": {
+   "title": "Sixers snap losing streak on Christmas Day",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeGRXMG5sanpTS2FHaVRCSmZYS3ByWnhzRTlIb1BWeUl3cVktdnNfNEkxUlJ4bVBnM241aXFOdGFMdG9ja0hidWhCczRNRzA4YkQtemNvTTJvTU5CM29rdVRfeGhwXzVnNmdMNWlDcG1DaGxPZ1ZCaVJXV3JTRzhIN19B0gFSQVVfeXFMTUFwTDBON1dtelVQQkZuQndLam0wZEVlRnlIMnVaNkNrR0ZQalM0eUZITHFlSVVSdzBwdm44aXhFR09TMjFnM2hhMXl2MFdNYkZOQQ?oc=5",
+   "sources": [
+    "6abc Action News",
+    "Google News Philadelphia"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-12-26T04:09:32+00:00",
+   "first_seen": "2026-12-26T05:53:17.481781+00:00",
+   "last_seen": "2026-12-26T05:53:17.481781+00:00",
+   "team": "sixers",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798264397_15": {
+   "title": "Tesla FSD 15.2 Rolls Out in Update 2026.44.25.15",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CQlJXdGhzeXpZM1FFaDBVMDByY1RTT19FMXh2N1JfakNTbXFnZEF5cXlTd1NvOU5yRWMzSXdJeHdQNWhGV19kdEczNDNoUGplQnBYOUg5VjZVSUhEZVZWbjk0LVY4NFhaeDVHZUVB?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 110,
+   "pub": "2026-12-26T04:09:47+00:00",
+   "first_seen": "2026-12-26T05:53:17.481781+00:00",
+   "last_seen": "2026-12-26T05:53:17.481781+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798264397_18": {
+   "title": "Robotaxi's Tesla Cybercab and Model Y models in Texas",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOUU1bkpMdVJzUUhhb2RIUlFPcE8yaU5ST1JIR1NySUJhaS1aTGhkdW5Ra29lVkt6eGRHR28yUy1jN2prU1FsQmpuQ29rWlh4Y0p4T0xXSDlOdGNYRkp4WE9EaVAtdkdseWxCTmRPVjNXWXI1NE1XektIZGZRTjlGRWwzZGV4b0NfVExwRGwyYlQwYU9MSUhjUU5KMzZmbGRyQV9ObVZTQUZ3Mk1oX3U5Z2xqbWdvSzdESmdXX2NLSUdzM2xPWGcyNHJLa0d5d0ZT?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 110,
+   "pub": "2026-12-26T05:03:00+00:00",
+   "first_seen": "2026-12-26T05:53:17.481781+00:00",
+   "last_seen": "2026-12-26T05:53:17.481781+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798264397_29": {
+   "title": "ChatGPT, Gemini, and Claude.. an artificial intelligence trio dominating the digital landscape",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOLTlZU2VvU0plcW9rN2RMcHZITzJnUWJ0NWRfV1FfTTdWMG9oTGtWSV94QnJfd01ERjVrOUlQV0FrUmR3OHM3YmhNV2J4cjFVUzZhYms5eEZqdHByOUpFblVPQXVyQ0lNcDM4SmNfWGY1TFV0ZEZrWmlmVVRyNHZMdm40WkhHNklBTkVtRU1jNHp1NlJvZ0h6aVpSZ0Z5YXJsemVDYUp4eHV5aGlrajhXVkZuNmNZRUppVlhPT0hXMnkyclRBTlJpRFJxVTctX21zVVhRdzRid2dmWGtKSER0bVVXQy1yZ0NtVFRLc0JB?oc=5",
+   "sources": [
+    "Google News AI"
+   ],
+   "cat": "ai",
+   "base": 110,
+   "pub": "2026-12-26T05:08:52+00:00",
+   "first_seen": "2026-12-26T05:53:17.481781+00:00",
+   "last_seen": "2026-12-26T05:53:17.481781+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1513,8 +1425,8 @@
    "modified": ""
   },
   "https://www.pbs.org/newshour/feeds/rss/headlines": {
-   "etag": "W/\"fb1bcc0ae316150efa835e998d3569b0\"",
-   "modified": "Sat, 26 Dec 2026 00:04:52 GMT"
+   "etag": "W/\"60399a110f90fd36fe61bc48fa9bcc68\"",
+   "modified": "Sat, 26 Dec 2026 05:50:04 GMT"
   },
   "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1526,15 +1438,15 @@
   },
   "https://www.cbsnews.com/latest/rss/main": {
    "etag": "",
-   "modified": "Sat, 26 Dec 2026 00:02:50 GMT"
+   "modified": "Sat, 26 Dec 2026 05:51:00 GMT"
   },
   "https://abcnews.go.com/abcnews/topstories": {
    "etag": "",
    "modified": ""
   },
   "https://www.aljazeera.com/xml/rss/all.xml": {
-   "etag": "W/\"df470c87acd0b7a2005053453efafddd\"",
-   "modified": "Fri, 25 Dec 2026 23:50:58 GMT"
+   "etag": "W/\"195dbd89a47a118832ab12a557309bb6\"",
+   "modified": "Sat, 26 Dec 2026 05:31:23 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1542,18 +1454,18 @@
   },
   "https://6abc.com/feed/": {
    "etag": "",
-   "modified": "Sat, 26 Dec 2026 00:06:57 GMT"
+   "modified": "Sat, 26 Dec 2026 05:53:58 GMT"
   },
   "https://whyy.org/feed/": {
-   "etag": "\"9f8eb56219ecb81ea44d1ec18c221cc5\"",
-   "modified": "Fri, 25 Dec 2026 22:45:44 GMT"
+   "etag": "\"c07115a5dcf2f21084eefa3b08529fa5\"",
+   "modified": "Sat, 26 Dec 2026 00:10:50 GMT"
   },
   "https://www.phillyvoice.com/feed/": {
    "etag": "",
-   "modified": "Fri, 25 Dec 2026 20:47:38 GMT"
+   "modified": "Sat, 26 Dec 2026 01:23:20 GMT"
   },
   "https://www.bleedinggreennation.com/rss/index.xml": {
-   "etag": "W/\"b8f6dac0e48438d6c9c312cb4d746923\"",
+   "etag": "W/\"30740b116124450f95404b03ce3bba04\"",
    "modified": ""
   },
   "https://www.broadstreethockey.com/rss/index.xml": {
@@ -1565,7 +1477,7 @@
    "modified": ""
   },
   "https://www.libertyballers.com/rss/index.xml": {
-   "etag": "W/\"1da304dedfd144fbd659b177b41fbcb3\"",
+   "etag": "W/\"5b4fc034b062b8d06a92bdfc332c924b\"",
    "modified": ""
   },
   "https://www.crossingbroad.com/feed/": {
