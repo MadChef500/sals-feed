@@ -81,7 +81,7 @@
    "base": 80,
    "pub": "2026-12-24T17:50:08+00:00",
    "first_seen": "2026-12-24T20:41:48.354495+00:00",
-   "last_seen": "2026-12-27T18:52:31.740111+00:00",
+   "last_seen": "2026-12-27T22:41:38.281677+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -99,23 +99,6 @@
    "pub": "2026-12-24T16:56:15+00:00",
    "first_seen": "2026-12-24T20:41:48.354495+00:00",
    "last_seen": "2026-12-25T00:55:55.394774+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1798144908_47": {
-   "title": "Tesla Exec Deletes Post Saying Robotaxis Would End Need to Own a Car",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaUdkdTRLNlB1SHlmRFRQTUpiejhzd3NyMGo1YWVNN0FGTUtGd1hoSzNMcGRfejRScGZ2WC0xNkphWWQ2U2Nodmw3bnd6blM0ZzZ5N1M2dmJzbUhad3VmUWxpOWo0ZVZzc045YmFFZlV5Zm1NX3hud1MwVFNTMTRQNVNCa2hKeGlheVIyckxjX3pnMDhiYVFUNjBXWWl0eXZjSjliV1hFNA?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-12-24T15:51:23+00:00",
-   "first_seen": "2026-12-24T20:41:48.354495+00:00",
-   "last_seen": "2026-12-24T20:41:48.354495+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -287,7 +270,7 @@
    "base": 80,
    "pub": "2026-12-25T13:29:07+00:00",
    "first_seen": "2026-12-25T14:46:51.508924+00:00",
-   "last_seen": "2026-12-27T18:52:31.740111+00:00",
+   "last_seen": "2026-12-27T22:41:38.281677+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -355,7 +338,7 @@
    "base": 80,
    "pub": "2026-12-25T20:00:00+00:00",
    "first_seen": "2026-12-25T20:17:45.885445+00:00",
-   "last_seen": "2026-12-27T18:52:31.740111+00:00",
+   "last_seen": "2026-12-27T22:41:38.281677+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -406,7 +389,7 @@
    "base": 80,
    "pub": "2026-12-25T15:43:24+00:00",
    "first_seen": "2026-12-25T20:17:45.885445+00:00",
-   "last_seen": "2026-12-27T18:52:31.740111+00:00",
+   "last_seen": "2026-12-27T22:41:38.281677+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -440,7 +423,7 @@
    "base": 80,
    "pub": "2026-12-25T17:27:22+00:00",
    "first_seen": "2026-12-25T20:17:45.885445+00:00",
-   "last_seen": "2026-12-27T18:52:31.740111+00:00",
+   "last_seen": "2026-12-27T22:41:38.281677+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -595,7 +578,7 @@
    "base": 110,
    "pub": "2026-12-26T05:03:00+00:00",
    "first_seen": "2026-12-26T05:53:17.481781+00:00",
-   "last_seen": "2026-12-27T18:52:31.740111+00:00",
+   "last_seen": "2026-12-27T22:41:38.281677+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -683,7 +666,7 @@
    "base": 95,
    "pub": "2026-12-26T16:20:44+00:00",
    "first_seen": "2026-12-26T17:20:37.889460+00:00",
-   "last_seen": "2026-12-27T18:52:31.740111+00:00",
+   "last_seen": "2026-12-27T22:41:38.281677+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -820,7 +803,7 @@
    "base": 80,
    "pub": "2026-12-26T10:00:00+00:00",
    "first_seen": "2026-12-26T21:02:58.225768+00:00",
-   "last_seen": "2026-12-27T18:52:31.740111+00:00",
+   "last_seen": "2026-12-27T22:41:38.281677+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -873,7 +856,7 @@
    "base": 80,
    "pub": "2026-12-27T04:41:25+00:00",
    "first_seen": "2026-12-27T06:41:39.799788+00:00",
-   "last_seen": "2026-12-27T18:52:31.740111+00:00",
+   "last_seen": "2026-12-27T22:41:38.281677+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -890,7 +873,7 @@
    "base": 80,
    "pub": "2026-12-27T06:17:39+00:00",
    "first_seen": "2026-12-27T06:41:39.799788+00:00",
-   "last_seen": "2026-12-27T18:52:31.740111+00:00",
+   "last_seen": "2026-12-27T22:41:38.281677+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -907,7 +890,7 @@
    "base": 80,
    "pub": "2026-12-27T11:02:18+00:00",
    "first_seen": "2026-12-27T14:04:13.080561+00:00",
-   "last_seen": "2026-12-27T18:52:31.740111+00:00",
+   "last_seen": "2026-12-27T22:41:38.281677+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -924,7 +907,7 @@
    "base": 115,
    "pub": "2026-12-27T11:32:43+00:00",
    "first_seen": "2026-12-27T14:04:13.080561+00:00",
-   "last_seen": "2026-12-27T18:52:31.740111+00:00",
+   "last_seen": "2026-12-27T22:41:38.281677+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -942,7 +925,7 @@
    "base": 80,
    "pub": "2026-12-27T12:00:00+00:00",
    "first_seen": "2026-12-27T14:04:13.080561+00:00",
-   "last_seen": "2026-12-27T18:52:31.740111+00:00",
+   "last_seen": "2026-12-27T22:41:38.281677+00:00",
    "team": "phillies",
    "trust": 3,
    "gate": 0,
@@ -959,7 +942,7 @@
    "base": 80,
    "pub": "2026-12-27T14:00:03+00:00",
    "first_seen": "2026-12-27T14:04:13.080561+00:00",
-   "last_seen": "2026-12-27T18:52:31.740111+00:00",
+   "last_seen": "2026-12-27T22:41:38.281677+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -976,7 +959,7 @@
    "base": 80,
    "pub": "2026-12-27T12:01:19+00:00",
    "first_seen": "2026-12-27T14:04:13.080561+00:00",
-   "last_seen": "2026-12-27T18:52:31.740111+00:00",
+   "last_seen": "2026-12-27T22:41:38.281677+00:00",
    "team": "phillies",
    "trust": 2,
    "gate": 0,
@@ -1044,7 +1027,7 @@
    "base": 80,
    "pub": "2026-12-27T12:35:33+00:00",
    "first_seen": "2026-12-27T14:04:13.080561+00:00",
-   "last_seen": "2026-12-27T18:52:31.740111+00:00",
+   "last_seen": "2026-12-27T22:41:38.281677+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1061,7 +1044,7 @@
    "base": 80,
    "pub": "2026-12-27T08:37:30+00:00",
    "first_seen": "2026-12-27T14:04:13.080561+00:00",
-   "last_seen": "2026-12-27T18:52:31.740111+00:00",
+   "last_seen": "2026-12-27T22:41:38.281677+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1078,7 +1061,7 @@
    "base": 95,
    "pub": "2026-12-27T15:37:15+00:00",
    "first_seen": "2026-12-27T18:52:31.740111+00:00",
-   "last_seen": "2026-12-27T18:52:31.740111+00:00",
+   "last_seen": "2026-12-27T22:41:38.281677+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1089,6 +1072,7 @@
    "title": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
    "link": "https://www.pbs.org/newshour/world/at-least-21-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon",
    "sources": [
+    "CBS News",
     "Google News Top Stories",
     "PBS NewsHour"
    ],
@@ -1096,7 +1080,7 @@
    "base": 95,
    "pub": "2026-12-27T16:22:19+00:00",
    "first_seen": "2026-12-27T18:52:31.740111+00:00",
-   "last_seen": "2026-12-27T18:52:31.740111+00:00",
+   "last_seen": "2026-12-27T22:41:38.281677+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1147,7 +1131,7 @@
    "base": 65,
    "pub": "2026-12-27T14:59:31+00:00",
    "first_seen": "2026-12-27T18:52:31.740111+00:00",
-   "last_seen": "2026-12-27T18:52:31.740111+00:00",
+   "last_seen": "2026-12-27T22:41:38.281677+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1182,7 +1166,7 @@
    "base": 80,
    "pub": "2026-12-27T16:00:00+00:00",
    "first_seen": "2026-12-27T18:52:31.740111+00:00",
-   "last_seen": "2026-12-27T18:52:31.740111+00:00",
+   "last_seen": "2026-12-27T22:41:38.281677+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1199,7 +1183,7 @@
    "base": 110,
    "pub": "2026-12-27T14:09:00+00:00",
    "first_seen": "2026-12-27T18:52:31.740111+00:00",
-   "last_seen": "2026-12-27T18:52:31.740111+00:00",
+   "last_seen": "2026-12-27T22:41:38.281677+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1216,7 +1200,7 @@
    "base": 80,
    "pub": "2026-12-27T17:00:31+00:00",
    "first_seen": "2026-12-27T18:52:31.740111+00:00",
-   "last_seen": "2026-12-27T18:52:31.740111+00:00",
+   "last_seen": "2026-12-27T22:41:38.281677+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1233,7 +1217,7 @@
    "base": 80,
    "pub": "2026-12-27T16:21:08+00:00",
    "first_seen": "2026-12-27T18:52:31.740111+00:00",
-   "last_seen": "2026-12-27T18:52:31.740111+00:00",
+   "last_seen": "2026-12-27T22:41:38.281677+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1250,7 +1234,92 @@
    "base": 80,
    "pub": "2026-12-27T14:10:58+00:00",
    "first_seen": "2026-12-27T18:52:31.740111+00:00",
-   "last_seen": "2026-12-27T18:52:31.740111+00:00",
+   "last_seen": "2026-12-27T22:41:38.281677+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798411298_1": {
+   "title": "At least 6 killed as boat capsizes off Ecuador's coast amid floods linked to El Ni\u00f1o",
+   "link": "https://www.pbs.org/newshour/world/at-least-6-killed-as-boat-capsizes-off-ecuadors-coast-amid-floods-linked-to-el-nino",
+   "sources": [
+    "PBS NewsHour"
+   ],
+   "cat": "breaking",
+   "base": 65,
+   "pub": "2026-12-27T21:07:27+00:00",
+   "first_seen": "2026-12-27T22:41:38.281677+00:00",
+   "last_seen": "2026-12-27T22:41:38.281677+00:00",
+   "team": null,
+   "trust": 3,
+   "gate": 0,
+   "cas": 6,
+   "changelog": false
+  },
+  "s1798411298_5": {
+   "title": "Trump Warns Chinese Invasion of Taiwan \u2018Inevitable\u2019 After Congress Passes Chip Bill",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOREJRNHRtRFUtZlJPOUI0YUxTTzFaU1RuRkgxQTMzVUhQRlI3MjJZXzAxY2xQVDNtOUFWalZWOWdVR2NrQm5zbmhWeW5fNjZGLThHYWpUd29CVWFMUFNsS21hSUVhNmQ3cW1SNUE4S01ValcyZzhNWUdqZWxTamZYUnJtWGFQMUtRblFCOXJWcXJuV1ZZNlZ4cFdXVEwwV2NsTTRqSGVyOEZYTU1ZWk1VZ2x4UloyOVJ4MFU4dVpqVQ?oc=5",
+   "sources": [
+    "Google News Top Stories"
+   ],
+   "cat": "breaking",
+   "base": 120,
+   "pub": "2026-12-27T21:53:00+00:00",
+   "first_seen": "2026-12-27T22:41:38.281677+00:00",
+   "last_seen": "2026-12-27T22:41:38.281677+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 120,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798411298_10": {
+   "title": "State of emergency to take effect in New Jersey ahead of Monday nor'easter",
+   "link": "https://6abc.com/post/state-emergency-take-effect-new-jersey-ahead-monday-noreaster/20200307/",
+   "sources": [
+    "6abc Action News"
+   ],
+   "cat": "breaking",
+   "base": 135,
+   "pub": "2026-12-27T21:43:04+00:00",
+   "first_seen": "2026-12-27T22:41:38.281677+00:00",
+   "last_seen": "2026-12-27T22:41:38.281677+00:00",
+   "team": null,
+   "trust": 3,
+   "gate": 120,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798411298_14": {
+   "title": "Eagles' Jeffrey Lurie Has Fired Coaches After Seasons Like This",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeVFla2Fybk9aX3FIZHp3dU9OZGlOVTI5Q1ByTmxaRG1HQ1dpdnJhUFlmTGtjbEpuLUlPMmQyblFHQ0lhQmh0SzNZbHNlbW9XaC1FWkNhWXNJTVdnZ05YVjNpX1o0c1lRR0UwTkZmRURrOV83bkEzS3Y2Q2JDZjdqMXRZWUxnekNPTGR1bG1zdHR5RHRqcGNLUTJXV0pESEJxbWVCQWlpUWVCR3o2UDZZNkxHMllBbzZtYXB1djFkUlZfclBFTFdUamxiOGdLRWM?oc=5",
+   "sources": [
+    "Google News Philly Sports"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-12-27T20:15:12+00:00",
+   "first_seen": "2026-12-27T22:41:38.281677+00:00",
+   "last_seen": "2026-12-27T22:41:38.281677+00:00",
+   "team": "eagles",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798411298_28": {
+   "title": "BYD Flips the Switch on Free 'Tesla FSD-Style' City Driving for 3 Million Cars, Down to the $9,835 Seagull",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yM0NUU1gyNlFjdVp6OTFjR2NTM2JSX0E5LU81dl9fb1kwTmtDZWY3LW5ta3F5dlhjcF9IajRZRWJIWGhUNll6VFhucmRTc3RHMWhaazNMOEx5dHF2M2E1R2NzcmttR3lJVF9WeUdR?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-12-27T18:44:54+00:00",
+   "first_seen": "2026-12-27T22:41:38.281677+00:00",
+   "last_seen": "2026-12-27T22:41:38.281677+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1268,8 +1337,8 @@
    "modified": ""
   },
   "https://www.pbs.org/newshour/feeds/rss/headlines": {
-   "etag": "W/\"6890bbf8307d245529ed1b7bc5312a60\"",
-   "modified": "Sun, 27 Dec 2026 18:50:28 GMT"
+   "etag": "W/\"a254d32a1f69e030f49706e52c42985a\"",
+   "modified": "Sun, 27 Dec 2026 22:35:27 GMT"
   },
   "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1281,15 +1350,15 @@
   },
   "https://www.cbsnews.com/latest/rss/main": {
    "etag": "",
-   "modified": "Sun, 27 Dec 2026 18:49:07 GMT"
+   "modified": "Sun, 27 Dec 2026 22:40:27 GMT"
   },
   "https://abcnews.go.com/abcnews/topstories": {
    "etag": "",
    "modified": ""
   },
   "https://www.aljazeera.com/xml/rss/all.xml": {
-   "etag": "W/\"90098429d9cc89a88db461390fb7e0ff\"",
-   "modified": "Sun, 27 Dec 2026 18:39:37 GMT"
+   "etag": "W/\"01d559fbaa0a18f1f47edf7cc1e4ea88\"",
+   "modified": "Sun, 27 Dec 2026 22:24:24 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1297,7 +1366,7 @@
   },
   "https://6abc.com/feed/": {
    "etag": "",
-   "modified": "Sun, 27 Dec 2026 18:53:20 GMT"
+   "modified": "Sun, 27 Dec 2026 22:42:22 GMT"
   },
   "https://whyy.org/feed/": {
    "etag": "\"6fe31605558fc6aa7d27980099cbb0bd\"",
@@ -1305,10 +1374,10 @@
   },
   "https://www.phillyvoice.com/feed/": {
    "etag": "",
-   "modified": "Sun, 27 Dec 2026 17:39:10 GMT"
+   "modified": "Sun, 27 Dec 2026 21:24:07 GMT"
   },
   "https://www.bleedinggreennation.com/rss/index.xml": {
-   "etag": "W/\"05438cb2853004511252a5340140fd1d\"",
+   "etag": "W/\"a29efdac31da66a165003e47542bfa65\"",
    "modified": ""
   },
   "https://www.broadstreethockey.com/rss/index.xml": {
@@ -1320,12 +1389,12 @@
    "modified": ""
   },
   "https://www.libertyballers.com/rss/index.xml": {
-   "etag": "W/\"8ae8bc3df80a44a7bac6b987f75a4925\"",
+   "etag": "W/\"5b4fc034b062b8d06a92bdfc332c924b\"",
    "modified": ""
   },
   "https://www.crossingbroad.com/feed/": {
-   "etag": "\"f28eeaa1edcb6dc5b8fc021be420f44a\"",
-   "modified": "Sun, 27 Dec 2026 17:09:30 GMT"
+   "etag": "\"4147331b3c5fe0b028aebc3e09f11bc4\"",
+   "modified": "Sun, 27 Dec 2026 20:16:25 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia%20Eagles%20OR%20Flyers%20OR%20Phillies%20OR%2076ers&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1340,8 +1409,8 @@
    "modified": "Sun, 27 Dec 2026 16:01:03 GMT"
   },
   "https://electrek.co/feed/": {
-   "etag": "W/\"37a1942bb864769e7fbadbbb0e933f02\"",
-   "modified": "Sun, 27 Dec 2026 18:47:14 GMT"
+   "etag": "W/\"a32ca4fd1d2fde32e6b9ad923537a111\"",
+   "modified": "Sun, 27 Dec 2026 21:53:39 GMT"
   },
   "https://insideevs.com/feed/": {
    "etag": "",
@@ -1352,8 +1421,8 @@
    "modified": ""
   },
   "https://techcrunch.com/category/artificial-intelligence/feed/": {
-   "etag": "W/\"208c1326b2f1738db8f6c2db55a8049c\"",
-   "modified": "Sun, 27 Dec 2026 17:18:55 GMT"
+   "etag": "W/\"d34cdb6837929db7b6e84f3425c339da\"",
+   "modified": "Sun, 27 Dec 2026 22:15:06 GMT"
   },
   "https://news.google.com/rss/search?q=artificial%20intelligence%20OR%20ChatGPT%20OR%20Claude&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
