@@ -184,7 +184,7 @@
    "base": 110,
    "pub": "2026-12-24T13:34:54+00:00",
    "first_seen": "2026-12-24T15:18:49.753022+00:00",
-   "last_seen": "2026-12-26T21:02:58.225768+00:00",
+   "last_seen": "2026-12-27T00:49:15.420569+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -235,7 +235,7 @@
    "base": 80,
    "pub": "2026-12-24T13:00:00+00:00",
    "first_seen": "2026-12-24T15:18:49.753022+00:00",
-   "last_seen": "2026-12-26T21:02:58.225768+00:00",
+   "last_seen": "2026-12-27T00:49:15.420569+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -340,7 +340,7 @@
    "base": 80,
    "pub": "2026-12-24T19:15:00+00:00",
    "first_seen": "2026-12-24T20:41:48.354495+00:00",
-   "last_seen": "2026-12-26T21:02:58.225768+00:00",
+   "last_seen": "2026-12-27T00:49:15.420569+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -358,7 +358,7 @@
    "base": 80,
    "pub": "2026-12-24T17:50:08+00:00",
    "first_seen": "2026-12-24T20:41:48.354495+00:00",
-   "last_seen": "2026-12-26T21:02:58.225768+00:00",
+   "last_seen": "2026-12-27T00:49:15.420569+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -409,7 +409,7 @@
    "base": 80,
    "pub": "2026-12-24T15:54:37+00:00",
    "first_seen": "2026-12-24T20:41:48.354495+00:00",
-   "last_seen": "2026-12-26T21:02:58.225768+00:00",
+   "last_seen": "2026-12-27T00:49:15.420569+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -426,7 +426,7 @@
    "base": 110,
    "pub": "2026-12-24T15:00:00+00:00",
    "first_seen": "2026-12-24T20:41:48.354495+00:00",
-   "last_seen": "2026-12-26T21:02:58.225768+00:00",
+   "last_seen": "2026-12-27T00:49:15.420569+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -512,7 +512,7 @@
    "base": 80,
    "pub": "2026-12-25T03:28:54+00:00",
    "first_seen": "2026-12-25T07:11:25.197809+00:00",
-   "last_seen": "2026-12-26T21:02:58.225768+00:00",
+   "last_seen": "2026-12-27T00:49:15.420569+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -632,7 +632,7 @@
    "base": 80,
    "pub": "2026-12-25T09:09:30+00:00",
    "first_seen": "2026-12-25T14:46:51.508924+00:00",
-   "last_seen": "2026-12-26T21:02:58.225768+00:00",
+   "last_seen": "2026-12-27T00:49:15.420569+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -649,7 +649,7 @@
    "base": 80,
    "pub": "2026-12-25T13:29:07+00:00",
    "first_seen": "2026-12-25T14:46:51.508924+00:00",
-   "last_seen": "2026-12-26T21:02:58.225768+00:00",
+   "last_seen": "2026-12-27T00:49:15.420569+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -769,7 +769,7 @@
    "base": 80,
    "pub": "2026-12-25T20:00:00+00:00",
    "first_seen": "2026-12-25T20:17:45.885445+00:00",
-   "last_seen": "2026-12-26T21:02:58.225768+00:00",
+   "last_seen": "2026-12-27T00:49:15.420569+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -803,7 +803,7 @@
    "base": 80,
    "pub": "2026-12-25T16:18:50+00:00",
    "first_seen": "2026-12-25T20:17:45.885445+00:00",
-   "last_seen": "2026-12-26T21:02:58.225768+00:00",
+   "last_seen": "2026-12-27T00:49:15.420569+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -888,7 +888,7 @@
    "base": 35,
    "pub": "2026-12-25T21:48:30+00:00",
    "first_seen": "2026-12-26T00:06:46.035381+00:00",
-   "last_seen": "2026-12-26T21:02:58.225768+00:00",
+   "last_seen": "2026-12-27T00:49:15.420569+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -992,7 +992,7 @@
    "base": 80,
    "pub": "2026-12-26T04:09:32+00:00",
    "first_seen": "2026-12-26T05:53:17.481781+00:00",
-   "last_seen": "2026-12-26T21:02:58.225768+00:00",
+   "last_seen": "2026-12-27T00:49:15.420569+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -1009,7 +1009,7 @@
    "base": 110,
    "pub": "2026-12-26T04:09:47+00:00",
    "first_seen": "2026-12-26T05:53:17.481781+00:00",
-   "last_seen": "2026-12-26T21:02:58.225768+00:00",
+   "last_seen": "2026-12-27T00:49:15.420569+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1026,7 +1026,7 @@
    "base": 110,
    "pub": "2026-12-26T05:03:00+00:00",
    "first_seen": "2026-12-26T05:53:17.481781+00:00",
-   "last_seen": "2026-12-26T21:02:58.225768+00:00",
+   "last_seen": "2026-12-27T00:49:15.420569+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1043,7 +1043,7 @@
    "base": 110,
    "pub": "2026-12-26T05:08:52+00:00",
    "first_seen": "2026-12-26T05:53:17.481781+00:00",
-   "last_seen": "2026-12-26T21:02:58.225768+00:00",
+   "last_seen": "2026-12-27T00:49:15.420569+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1095,7 +1095,7 @@
    "base": 120,
    "pub": "2026-12-26T16:27:07+00:00",
    "first_seen": "2026-12-26T17:20:37.889460+00:00",
-   "last_seen": "2026-12-26T21:02:58.225768+00:00",
+   "last_seen": "2026-12-27T00:49:15.420569+00:00",
    "team": null,
    "trust": 3,
    "gate": 120,
@@ -1113,7 +1113,7 @@
    "base": 95,
    "pub": "2026-12-26T16:20:44+00:00",
    "first_seen": "2026-12-26T17:20:37.889460+00:00",
-   "last_seen": "2026-12-26T21:02:58.225768+00:00",
+   "last_seen": "2026-12-27T00:49:15.420569+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1130,7 +1130,7 @@
    "base": 95,
    "pub": "2026-12-26T15:43:43+00:00",
    "first_seen": "2026-12-26T17:20:37.889460+00:00",
-   "last_seen": "2026-12-26T21:02:58.225768+00:00",
+   "last_seen": "2026-12-27T00:49:15.420569+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1182,7 +1182,7 @@
    "base": 80,
    "pub": "2026-12-26T13:49:00+00:00",
    "first_seen": "2026-12-26T17:20:37.889460+00:00",
-   "last_seen": "2026-12-26T21:02:58.225768+00:00",
+   "last_seen": "2026-12-27T00:49:15.420569+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1199,7 +1199,7 @@
    "base": 120,
    "pub": "2026-12-26T19:03:59+00:00",
    "first_seen": "2026-12-26T21:02:58.225768+00:00",
-   "last_seen": "2026-12-26T21:02:58.225768+00:00",
+   "last_seen": "2026-12-27T00:49:15.420569+00:00",
    "team": null,
    "trust": 3,
    "gate": 120,
@@ -1233,7 +1233,7 @@
    "base": 110,
    "pub": "2026-12-26T14:04:12+00:00",
    "first_seen": "2026-12-26T21:02:58.225768+00:00",
-   "last_seen": "2026-12-26T21:02:58.225768+00:00",
+   "last_seen": "2026-12-27T00:49:15.420569+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1250,7 +1250,42 @@
    "base": 80,
    "pub": "2026-12-26T10:00:00+00:00",
    "first_seen": "2026-12-26T21:02:58.225768+00:00",
-   "last_seen": "2026-12-26T21:02:58.225768+00:00",
+   "last_seen": "2026-12-27T00:49:15.420569+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798332555_8": {
+   "title": "Tesla Tap to Go first look shows drivers picking a Supercharger stall",
+   "link": "https://www.teslarati.com/tesla-tap-to-go-supercharger-first-look/",
+   "sources": [
+    "Google News Tesla",
+    "Teslarati"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-12-26T22:50:01+00:00",
+   "first_seen": "2026-12-27T00:49:15.420569+00:00",
+   "last_seen": "2026-12-27T00:49:15.420569+00:00",
+   "team": null,
+   "trust": 3,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798332555_31": {
+   "title": "Learn Claude and ChatGPT in one $19.97 training bundle",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZW1kc3ZYRzl3M2NJSlh3UnRvQ3RXd0dKbE01emhRbFRrcE9tdFZIZzVFWHBTdGNweTltMWZ1Y0RUVGhZVnQxS2RMZzFrN21zQVE0bFR4R3RReUtoUzNhWThZSHlXV3dKUnF1SndFRU85dk5zc3ZDNVRua1kwaUY0MHQzRk16bUU2NGxvWkpzbjJJV0VLbmY3ampORDR4RTDSAaQBQVVfeXFMTnlVaUk2SW81azZ1WlVPQ1NHcHMtR1J5bTZDcGx6R2hGSGRMYmYyX2QxYjJBNUdmamhCaTRYZzBHbWNRX2VDR0ZUSnZDTEhmQk1DSmR3VkJfWHoyV2U5QTMwVy1YaUNlX0J2ZktzZzU1OWZsYlNlSnY1Tnd2d1FCLWpURHhYM3ZQQkpiUnVUUk5xQldic21oV19UdF8wa0lTVDY2VWk?oc=5",
+   "sources": [
+    "Google News AI"
+   ],
+   "cat": "ai",
+   "base": 110,
+   "pub": "2026-12-26T13:09:17+00:00",
+   "first_seen": "2026-12-27T00:49:15.420569+00:00",
+   "last_seen": "2026-12-27T00:49:15.420569+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1268,8 +1303,8 @@
    "modified": ""
   },
   "https://www.pbs.org/newshour/feeds/rss/headlines": {
-   "etag": "W/\"5f3ba8defe01f1bb1e416a2c81023d61\"",
-   "modified": "Sat, 26 Dec 2026 20:59:54 GMT"
+   "etag": "W/\"341b85bae5b4f1f5ed641468cc858559\"",
+   "modified": "Sun, 27 Dec 2026 00:44:59 GMT"
   },
   "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1281,15 +1316,15 @@
   },
   "https://www.cbsnews.com/latest/rss/main": {
    "etag": "",
-   "modified": "Sat, 26 Dec 2026 20:58:31 GMT"
+   "modified": "Sun, 27 Dec 2026 00:47:07 GMT"
   },
   "https://abcnews.go.com/abcnews/topstories": {
    "etag": "",
    "modified": ""
   },
   "https://www.aljazeera.com/xml/rss/all.xml": {
-   "etag": "W/\"ad388296d167e9c43542521ff7278488\"",
-   "modified": "Sat, 26 Dec 2026 20:51:15 GMT"
+   "etag": "W/\"fed558617c7d6e7d17fc25cd932c3ba1\"",
+   "modified": "Sun, 27 Dec 2026 00:30:07 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1297,18 +1332,18 @@
   },
   "https://6abc.com/feed/": {
    "etag": "",
-   "modified": "Sat, 26 Dec 2026 21:03:57 GMT"
+   "modified": "Sun, 27 Dec 2026 00:49:20 GMT"
   },
   "https://whyy.org/feed/": {
-   "etag": "\"bf8b7ec6861576718a405349847f220b\"",
-   "modified": "Sat, 26 Dec 2026 18:07:01 GMT"
+   "etag": "\"44ff4e7df5af85a9675699affed461ca\"",
+   "modified": "Sat, 26 Dec 2026 21:53:56 GMT"
   },
   "https://www.phillyvoice.com/feed/": {
    "etag": "",
-   "modified": "Sat, 26 Dec 2026 20:15:30 GMT"
+   "modified": "Sat, 26 Dec 2026 21:04:18 GMT"
   },
   "https://www.bleedinggreennation.com/rss/index.xml": {
-   "etag": "W/\"78d352e96e70bff81958a2a2cbaf3a9d\"",
+   "etag": "W/\"406deaadc95e1a95e314a77e6ba3ef46\"",
    "modified": ""
   },
   "https://www.broadstreethockey.com/rss/index.xml": {
@@ -1324,24 +1359,24 @@
    "modified": ""
   },
   "https://www.crossingbroad.com/feed/": {
-   "etag": "\"b76295c507a4f209bf9c52e68f7db2c4\"",
-   "modified": "Sat, 26 Dec 2026 17:59:56 GMT"
+   "etag": "\"f48b5a9d2107bbc9382f3c9753cb156e\"",
+   "modified": "Sat, 26 Dec 2026 23:25:07 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia%20Eagles%20OR%20Flyers%20OR%20Phillies%20OR%2076ers&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
    "modified": ""
   },
   "https://www.teslarati.com/feed/": {
-   "etag": "\"d0c9bbedbe9cd3d325bf6c1ff6344416\"",
-   "modified": "Sat, 26 Dec 2026 16:56:27 GMT"
+   "etag": "\"d4650614ac10315608c1f4d20d579525\"",
+   "modified": "Sat, 26 Dec 2026 23:01:04 GMT"
   },
   "https://www.notateslaapp.com/rss": {
    "etag": "",
-   "modified": "Sat, 26 Dec 2026 19:51:03 GMT"
+   "modified": "Sat, 26 Dec 2026 23:48:03 GMT"
   },
   "https://electrek.co/feed/": {
-   "etag": "W/\"f98fd38d086134cc4683df21d857e85e\"",
-   "modified": "Sat, 26 Dec 2026 15:00:11 GMT"
+   "etag": "W/\"d27a784a5b8a35d02d05a173cdbbab59\"",
+   "modified": "Sun, 27 Dec 2026 00:02:43 GMT"
   },
   "https://insideevs.com/feed/": {
    "etag": "",
@@ -1352,8 +1387,8 @@
    "modified": ""
   },
   "https://techcrunch.com/category/artificial-intelligence/feed/": {
-   "etag": "W/\"aefbf9970a2e7ce090ec67d9106779a0\"",
-   "modified": "Sat, 26 Dec 2026 18:25:19 GMT"
+   "etag": "W/\"f479eee02d176b341acc48f35a3291cf\"",
+   "modified": "Sat, 26 Dec 2026 21:30:39 GMT"
   },
   "https://news.google.com/rss/search?q=artificial%20intelligence%20OR%20ChatGPT%20OR%20Claude&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
