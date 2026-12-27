@@ -1,23 +1,5 @@
 {
  "stories": {
-  "s1798043932_18": {
-   "title": "Tesla Robotaxi loses a tire, keeps driving on bare rim as sparks fly",
-   "link": "https://electrek.co/2026/12/23/tesla-robotaxi-missing-tire-bare-rim-sparks/",
-   "sources": [
-    "Electrek",
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-12-23T15:02:45+00:00",
-   "first_seen": "2026-12-23T16:38:52.779676+00:00",
-   "last_seen": "2026-12-26T11:59:50.024101+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1798061472_27": {
    "title": "Tesla Cybercab deliveries begin at $29,990 with FSD Tap to Drive update planned",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xYUdYWk1IMjlGOFJvSmx1TjgwZjJuS0RkQzV5YlFwRVphRGZjc3NIdUx0ZjhIY012U09TM3NoS0FyRGtFVEFRVFdmU25wRkZxZDVqd1Rzcm5fUHNaX3l1SFppaXdENDZEMVEtUXF3ZEloWi1IelJKYTVadU04dw?oc=5",
@@ -30,23 +12,6 @@
    "pub": "2026-12-23T21:03:56+00:00",
    "first_seen": "2026-12-23T21:31:12.133969+00:00",
    "last_seen": "2026-12-26T21:02:58.225768+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1798061472_36": {
-   "title": "Why scientists are pushing back against Anthropic\u2019s Claude AI restrictions",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUnB1NTUzUEpkMkVydjQ0aXcxc2hiQW1jOG8wWDF4TDFZeTRoNUFmYmFSZnhQSWpkd2JZa0Nxdk5aaDRmYkxwN1QzNUh1SXhacG1vOS0zdVVKQjB6QUd6b0xULVRpeFRyYURjVGUtaVFQT2lOdW41YS1NbmFWb2k1LTdlV2ZzSWJkZVV0a2tndkF4dDI4SUl2M2pXVzFSeThRTGU4M19QSGhYNE5HU1FaWldlT1JfWU1O?oc=5",
-   "sources": [
-    "Google News AI"
-   ],
-   "cat": "ai",
-   "base": 80,
-   "pub": "2026-12-23T16:30:00+00:00",
-   "first_seen": "2026-12-23T21:31:12.133969+00:00",
-   "last_seen": "2026-12-26T11:59:50.024101+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -139,40 +104,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1798125529_6": {
-   "title": "Old Navy to open store at Fashion District in Center City Philadelphia after announcing Chestnut Street location closure",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNa0dlTUlsTk5aN3l3S25YdjZnV1JmSm1Ic055UUpyNnp0SDJfcXc2cldGRW9BdVZoSkE2ZkhQWUJacDVUaVRzd3lxNXFPMjhiME85QmwzNWUzZmEtVVROaWtVbUFCWEowUFVuMlFEeHItMm0xVERtR29iRnJTZloyNVlPaS1YV3RVYnMtMVdzODVUcHdBZC1CbGVNOGZlQUlGWnVWMnpjMVBUT1lxQm5FVjJJdFl6LTNDQ0g1bXFBMkUtMkEwaEhGWmhteHNJTV90VHZr0gHYAUFVX3lxTE1zaEstWUk5S1ZobldQbjJaczNLc09zbkJOWDI3N0xlOWRrN1BSeWJ3WS14TDg5UFAzUFVFUFVnRmhqQUJTRjBaMUVHUERmUDdveGhFOWhUYzFuOXU4OHRzTlVHZmJmbUJmd0lsRzlveFN3bXBpd0x6NGdlZFlZT3Z5bm1KUHVLWUZyQzJRRjBOQ0ViMi11UTBIMGNSQUN2SlU2Y0g0dHE2dFlvbDhYWnBCVU4tNGxMaERUUll6d2ZnRlB5YW93ZkhaRUpyR2gtdmwxRTB6QmwzMw?oc=5",
-   "sources": [
-    "Google News Philadelphia"
-   ],
-   "cat": "local",
-   "base": 80,
-   "pub": "2026-12-24T15:17:20+00:00",
-   "first_seen": "2026-12-24T15:18:49.753022+00:00",
-   "last_seen": "2026-12-26T11:59:50.024101+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1798125529_17": {
-   "title": "Eagles suffer second season-ending quarterback injury as Joe Milton ruled out",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOS3BuaWhOdEY2a3k1YUlyTGpZelVIVWFERFdfWXZIYkRmbzlESmxqSlJsUDhGd3NGYTBnRHJjRi1tOTlEdGEyQ2hEVlZyaWh0dlZqZXZKMGY0NjJRaUlyaktGWkU4NjNFbTJoc3UtY0ExMTRIMzJXaEliYldCOEZucmJiNXMzbENQcUFr?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 110,
-   "pub": "2026-12-24T14:01:37+00:00",
-   "first_seen": "2026-12-24T15:18:49.753022+00:00",
-   "last_seen": "2026-12-24T15:18:49.753022+00:00",
-   "team": "eagles",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1798125529_20": {
    "title": "2026.44.25.3 Official Tesla Release Notes - Software Updates",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTFB2WllNWDJlUEtSeG96UktGdHhDN0x4RDFFQ2tGbmtab0NxRm42V2RxYmhmTTdSaDdxT05RTlVpVjQ0RmtDYmNEU1Q5RkFPcVJJUTJnbTdnMThJTmVzbWlaMWNfVEw3aFRNcjBGaE5TeU0zMU9qamRMRklmYzBJU3FSZ0JIVWc?oc=5",
@@ -184,7 +115,7 @@
    "base": 110,
    "pub": "2026-12-24T13:34:54+00:00",
    "first_seen": "2026-12-24T15:18:49.753022+00:00",
-   "last_seen": "2026-12-27T00:49:15.420569+00:00",
+   "last_seen": "2026-12-27T06:41:39.799788+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -235,7 +166,7 @@
    "base": 80,
    "pub": "2026-12-24T13:00:00+00:00",
    "first_seen": "2026-12-24T15:18:49.753022+00:00",
-   "last_seen": "2026-12-27T00:49:15.420569+00:00",
+   "last_seen": "2026-12-27T06:41:39.799788+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -273,23 +204,6 @@
    "last_seen": "2026-12-25T00:55:55.394774+00:00",
    "team": null,
    "trust": 3,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1798144908_13": {
-   "title": "Report: Sixers' Jaylen Brown signs sneaker deal with ANTA",
-   "link": "https://www.phillyvoice.com/sixers-news-76ers-analysis-jaylen-brown-anta-741-nike-kevin-durant-lebron-james-nba-rumors/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
-   "sources": [
-    "PhillyVoice"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-24T17:45:31+00:00",
-   "first_seen": "2026-12-24T20:41:48.354495+00:00",
-   "last_seen": "2026-12-26T17:20:37.889460+00:00",
-   "team": "sixers",
-   "trust": 2,
    "gate": 0,
    "cas": 0,
    "changelog": false
@@ -340,7 +254,7 @@
    "base": 80,
    "pub": "2026-12-24T19:15:00+00:00",
    "first_seen": "2026-12-24T20:41:48.354495+00:00",
-   "last_seen": "2026-12-27T00:49:15.420569+00:00",
+   "last_seen": "2026-12-27T06:41:39.799788+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -358,7 +272,7 @@
    "base": 80,
    "pub": "2026-12-24T17:50:08+00:00",
    "first_seen": "2026-12-24T20:41:48.354495+00:00",
-   "last_seen": "2026-12-27T00:49:15.420569+00:00",
+   "last_seen": "2026-12-27T06:41:39.799788+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -409,7 +323,7 @@
    "base": 80,
    "pub": "2026-12-24T15:54:37+00:00",
    "first_seen": "2026-12-24T20:41:48.354495+00:00",
-   "last_seen": "2026-12-27T00:49:15.420569+00:00",
+   "last_seen": "2026-12-27T06:41:39.799788+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -447,23 +361,6 @@
    "team": null,
    "trust": 2,
    "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1798182685_0": {
-   "title": "Moment building collapses in Egypt\u2019s Assiut governorate",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "cat": "breaking",
-   "base": 60,
-   "pub": "2026-12-25T06:17:18+00:00",
-   "first_seen": "2026-12-25T07:11:25.197809+00:00",
-   "last_seen": "2026-12-25T07:11:25.197809+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 60,
    "cas": 0,
    "changelog": false
   },
@@ -512,7 +409,7 @@
    "base": 80,
    "pub": "2026-12-25T03:28:54+00:00",
    "first_seen": "2026-12-25T07:11:25.197809+00:00",
-   "last_seen": "2026-12-27T00:49:15.420569+00:00",
+   "last_seen": "2026-12-27T06:41:39.799788+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -632,7 +529,7 @@
    "base": 80,
    "pub": "2026-12-25T09:09:30+00:00",
    "first_seen": "2026-12-25T14:46:51.508924+00:00",
-   "last_seen": "2026-12-27T00:49:15.420569+00:00",
+   "last_seen": "2026-12-27T06:41:39.799788+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -649,7 +546,7 @@
    "base": 80,
    "pub": "2026-12-25T13:29:07+00:00",
    "first_seen": "2026-12-25T14:46:51.508924+00:00",
-   "last_seen": "2026-12-27T00:49:15.420569+00:00",
+   "last_seen": "2026-12-27T06:41:39.799788+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -769,7 +666,7 @@
    "base": 80,
    "pub": "2026-12-25T20:00:00+00:00",
    "first_seen": "2026-12-25T20:17:45.885445+00:00",
-   "last_seen": "2026-12-27T00:49:15.420569+00:00",
+   "last_seen": "2026-12-27T06:41:39.799788+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -803,7 +700,7 @@
    "base": 80,
    "pub": "2026-12-25T16:18:50+00:00",
    "first_seen": "2026-12-25T20:17:45.885445+00:00",
-   "last_seen": "2026-12-27T00:49:15.420569+00:00",
+   "last_seen": "2026-12-27T06:41:39.799788+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -888,7 +785,7 @@
    "base": 35,
    "pub": "2026-12-25T21:48:30+00:00",
    "first_seen": "2026-12-26T00:06:46.035381+00:00",
-   "last_seen": "2026-12-27T00:49:15.420569+00:00",
+   "last_seen": "2026-12-27T06:41:39.799788+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -992,7 +889,7 @@
    "base": 80,
    "pub": "2026-12-26T04:09:32+00:00",
    "first_seen": "2026-12-26T05:53:17.481781+00:00",
-   "last_seen": "2026-12-27T00:49:15.420569+00:00",
+   "last_seen": "2026-12-27T06:41:39.799788+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -1009,7 +906,7 @@
    "base": 110,
    "pub": "2026-12-26T04:09:47+00:00",
    "first_seen": "2026-12-26T05:53:17.481781+00:00",
-   "last_seen": "2026-12-27T00:49:15.420569+00:00",
+   "last_seen": "2026-12-27T06:41:39.799788+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1043,7 +940,7 @@
    "base": 110,
    "pub": "2026-12-26T05:08:52+00:00",
    "first_seen": "2026-12-26T05:53:17.481781+00:00",
-   "last_seen": "2026-12-27T00:49:15.420569+00:00",
+   "last_seen": "2026-12-27T06:41:39.799788+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1095,7 +992,7 @@
    "base": 120,
    "pub": "2026-12-26T16:27:07+00:00",
    "first_seen": "2026-12-26T17:20:37.889460+00:00",
-   "last_seen": "2026-12-27T00:49:15.420569+00:00",
+   "last_seen": "2026-12-27T06:41:39.799788+00:00",
    "team": null,
    "trust": 3,
    "gate": 120,
@@ -1107,13 +1004,14 @@
    "link": "https://www.cbsnews.com/news/women-killed-second-nigeria-stampede-christmas-food-distribution/",
    "sources": [
     "CBS News",
+    "Google News Top Stories",
     "PBS NewsHour"
    ],
    "cat": "breaking",
    "base": 95,
    "pub": "2026-12-26T16:20:44+00:00",
    "first_seen": "2026-12-26T17:20:37.889460+00:00",
-   "last_seen": "2026-12-27T00:49:15.420569+00:00",
+   "last_seen": "2026-12-27T06:41:39.799788+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1199,7 +1097,7 @@
    "base": 120,
    "pub": "2026-12-26T19:03:59+00:00",
    "first_seen": "2026-12-26T21:02:58.225768+00:00",
-   "last_seen": "2026-12-27T00:49:15.420569+00:00",
+   "last_seen": "2026-12-27T06:41:39.799788+00:00",
    "team": null,
    "trust": 3,
    "gate": 120,
@@ -1233,7 +1131,7 @@
    "base": 110,
    "pub": "2026-12-26T14:04:12+00:00",
    "first_seen": "2026-12-26T21:02:58.225768+00:00",
-   "last_seen": "2026-12-27T00:49:15.420569+00:00",
+   "last_seen": "2026-12-27T06:41:39.799788+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1250,7 +1148,7 @@
    "base": 80,
    "pub": "2026-12-26T10:00:00+00:00",
    "first_seen": "2026-12-26T21:02:58.225768+00:00",
-   "last_seen": "2026-12-27T00:49:15.420569+00:00",
+   "last_seen": "2026-12-27T06:41:39.799788+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1268,7 +1166,7 @@
    "base": 80,
    "pub": "2026-12-26T22:50:01+00:00",
    "first_seen": "2026-12-27T00:49:15.420569+00:00",
-   "last_seen": "2026-12-27T00:49:15.420569+00:00",
+   "last_seen": "2026-12-27T06:41:39.799788+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1285,7 +1183,42 @@
    "base": 110,
    "pub": "2026-12-26T13:09:17+00:00",
    "first_seen": "2026-12-27T00:49:15.420569+00:00",
-   "last_seen": "2026-12-27T00:49:15.420569+00:00",
+   "last_seen": "2026-12-27T06:41:39.799788+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798353699_5": {
+   "title": "Water main break causes massive sinkhole that swallows two vehicles in Philadelphia's Tacony section",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM2NEbXFyU2Vqc29ma1RjLTJiY2R4RjNXQWIxM1dKWGY4YmlmYWtVRFduVXgtTVhmajdNM0RCTVZKQWs3bFd2UXg2THJZb0RadVdaQ1p5MXB2SjhocFdhTE5IbVVxQ1hoWGViWnlSQWxSZFdvRVNIMXpFQ0tPTFVaczBsRXNZZWhad2JIZ21QSjZzMV9uWmtLREZxSERMSHI4b1ZKSWozTEVOZjVEb292MHRmR191S09lTFYw0gHAAUFVX3lxTE52dGc5RXU5Mng2dks1VW5HRVFzNnd2Z0R1bEJnUUJTUjR5dW5tOU5EaTFPOHFVeWFlUHJCeXZZQ0hPOXAyMVlMVGx0MTI0S3RUQ3dUdHotZm8xZnhHZzZpY3YwNnZvbGlQVm5XZnJ1X0N0ZXVfM19peWtJQjdYeFNCQk5YVHpFWUg4Qm8zQ3Njd0VxaHNfdEpSWmNGVWh3d1pDWmpycTM0a0pZWmxmMnQ2N0hyanhyM3BPRFpSdXJreQ?oc=5",
+   "sources": [
+    "6abc Action News",
+    "Google News Philadelphia"
+   ],
+   "cat": "local",
+   "base": 80,
+   "pub": "2026-12-27T04:41:25+00:00",
+   "first_seen": "2026-12-27T06:41:39.799788+00:00",
+   "last_seen": "2026-12-27T06:41:39.799788+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798353699_19": {
+   "title": "Japan makes room for wheel-free cars while Tesla's FSD still waits",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ1NzeEF4MXdESnFaUmF5ZXgwX3d4OWVfbW9yUHhfZzVCSWszWXlzMWFBdDJobi1rMFRfVGJuSWtnUzhOM1gzLUc3TlJCbVFLS290SXpPSWplY0VaSkNxeDJxYnRENV8zTG1GMG5PYzNnc1ZKVW92S05XZWEwVk16emZTOU5BRkJoQU1xS3hnNThXZ0F2cVpZVA?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-12-27T06:17:39+00:00",
+   "first_seen": "2026-12-27T06:41:39.799788+00:00",
+   "last_seen": "2026-12-27T06:41:39.799788+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1303,8 +1236,8 @@
    "modified": ""
   },
   "https://www.pbs.org/newshour/feeds/rss/headlines": {
-   "etag": "W/\"341b85bae5b4f1f5ed641468cc858559\"",
-   "modified": "Sun, 27 Dec 2026 00:44:59 GMT"
+   "etag": "W/\"958f11c7e7966785a422c9d4bf1e7aa4\"",
+   "modified": "Sun, 27 Dec 2026 06:35:14 GMT"
   },
   "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1316,15 +1249,15 @@
   },
   "https://www.cbsnews.com/latest/rss/main": {
    "etag": "",
-   "modified": "Sun, 27 Dec 2026 00:47:07 GMT"
+   "modified": "Sun, 27 Dec 2026 06:39:20 GMT"
   },
   "https://abcnews.go.com/abcnews/topstories": {
    "etag": "",
    "modified": ""
   },
   "https://www.aljazeera.com/xml/rss/all.xml": {
-   "etag": "W/\"fed558617c7d6e7d17fc25cd932c3ba1\"",
-   "modified": "Sun, 27 Dec 2026 00:30:07 GMT"
+   "etag": "W/\"0126b1c2c169b826f8def693769f577a\"",
+   "modified": "Sun, 27 Dec 2026 06:20:11 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1332,7 +1265,7 @@
   },
   "https://6abc.com/feed/": {
    "etag": "",
-   "modified": "Sun, 27 Dec 2026 00:49:20 GMT"
+   "modified": "Sun, 27 Dec 2026 06:42:04 GMT"
   },
   "https://whyy.org/feed/": {
    "etag": "\"44ff4e7df5af85a9675699affed461ca\"",
@@ -1340,10 +1273,10 @@
   },
   "https://www.phillyvoice.com/feed/": {
    "etag": "",
-   "modified": "Sat, 26 Dec 2026 21:04:18 GMT"
+   "modified": "Sun, 27 Dec 2026 01:15:03 GMT"
   },
   "https://www.bleedinggreennation.com/rss/index.xml": {
-   "etag": "W/\"406deaadc95e1a95e314a77e6ba3ef46\"",
+   "etag": "W/\"3f67f0ac1c0fac6464716760a071bc58\"",
    "modified": ""
   },
   "https://www.broadstreethockey.com/rss/index.xml": {
@@ -1372,7 +1305,7 @@
   },
   "https://www.notateslaapp.com/rss": {
    "etag": "",
-   "modified": "Sat, 26 Dec 2026 23:48:03 GMT"
+   "modified": "Sat, 26 Dec 2026 23:48:48 GMT"
   },
   "https://electrek.co/feed/": {
    "etag": "W/\"d27a784a5b8a35d02d05a173cdbbab59\"",

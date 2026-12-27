@@ -4,7 +4,7 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 00:49:15 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 06:41:39 +0000</lastBuildDate>
     <ttl>20</ttl>
     <item>
       <title>⚡ Tesla Tap to Go first look shows drivers picking a Supercharger stall</title>
@@ -13,30 +13,6 @@
       <pubDate>Sat, 26 Dec 2026 22:50:01 +0000</pubDate>
       <category>tesla</category>
       <description>Google News Tesla, Teslarati - Dec 26, 05:50 PM ET</description>
-    </item>
-    <item>
-      <title>🌍 Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC</title>
-      <link>https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&amp;at_campaign=rss</guid>
-      <pubDate>Sat, 26 Dec 2026 19:03:59 +0000</pubDate>
-      <category>breaking</category>
-      <description>BBC News - Dec 26, 02:03 PM ET</description>
-    </item>
-    <item>
-      <title>🌍 South Korean president says nuclear submarine plan is advancing, but U.S. fuel deal unresolved</title>
-      <link>https://www.pbs.org/newshour/world/south-korean-president-says-nuclear-submarine-plan-is-advancing-but-u-s-fuel-deal-unresolved</link>
-      <guid isPermaLink="true">https://www.pbs.org/newshour/world/south-korean-president-says-nuclear-submarine-plan-is-advancing-but-u-s-fuel-deal-unresolved</guid>
-      <pubDate>Sat, 26 Dec 2026 16:27:07 +0000</pubDate>
-      <category>breaking</category>
-      <description>PBS NewsHour - Dec 26, 11:27 AM ET</description>
-    </item>
-    <item>
-      <title>🌍 20 women killed in Nigeria stampede during Christmas food distribution</title>
-      <link>https://www.cbsnews.com/news/women-killed-second-nigeria-stampede-christmas-food-distribution/</link>
-      <guid isPermaLink="true">https://www.cbsnews.com/news/women-killed-second-nigeria-stampede-christmas-food-distribution/</guid>
-      <pubDate>Sat, 26 Dec 2026 16:20:44 +0000</pubDate>
-      <category>breaking</category>
-      <description>CBS News, PBS NewsHour - Dec 26, 11:20 AM ET</description>
     </item>
   </channel>
 </rss>
