@@ -1,57 +1,5 @@
 {
  "stories": {
-  "s1798125529_20": {
-   "title": "2026.44.25.3 Official Tesla Release Notes - Software Updates",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTFB2WllNWDJlUEtSeG96UktGdHhDN0x4RDFFQ2tGbmtab0NxRm42V2RxYmhmTTdSaDdxT05RTlVpVjQ0RmtDYmNEU1Q5RkFPcVJJUTJnbTdnMThJTmVzbWlaMWNfVEw3aFRNcjBGaE5TeU0zMU9qamRMRklmYzBJU3FSZ0JIVWc?oc=5",
-   "sources": [
-    "Google News Tesla",
-    "Not a Tesla App"
-   ],
-   "cat": "tesla",
-   "base": 110,
-   "pub": "2026-12-24T13:34:54+00:00",
-   "first_seen": "2026-12-24T15:18:49.753022+00:00",
-   "last_seen": "2026-12-27T18:52:31.740111+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": true
-  },
-  "s1798125529_22": {
-   "title": "Taiwan Approves Tesla FSD Road Tests Starting December 28",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd3JkbnVkWmJLV2FQZXhVSlRaeGdkalhCb1VFb3MtbXBBaGZldUlvU09uLURGOXJpQklhUkNoWGYtSGlJNDhxeURwSldEWnR1a0RaTUNLY3FqYzZYRE5WR214N1NWNVpEMWxOazhhS1poZllkdVNwcFR2X3ZDVHVNZ2xDeE9MNklTRE0yQ3VwVXVCQi04QU5n?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-12-24T14:05:17+00:00",
-   "first_seen": "2026-12-24T15:18:49.753022+00:00",
-   "last_seen": "2026-12-27T14:04:13.080561+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1798125529_31": {
-   "title": "Frontier AI capabilities reach 48GB laptops in 11.2 months on average \u2014 MacBook Pro could run AI as capable as Claude Fable 5 by mid-2027",
-   "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPZWtwenZQSjFaejlkd2MyRWdWVWpSWTN4ajZ0TGE3OXBSdHEtc19pbEhoMmpJNTNzWXlZVFVJbW8tZDVqVTVUQUlxeV81dDdibVdiLUJTSG5JVURZa0JKVTIyOUNXTldhbzJlRDRPRUh5X3BVUlhLSV9KSGkzVi1vZVJ1UF9Qa2E2cHM0eDhMWnVfNzZJX0RQVVV1eUJjZ2ZGay11TFVTWTctVHNYeWhDSzlkMjd1dXY3eDNPMXo2YTFVaEE3dl81cEZrNTJWZGYwT29zVWNWa19YZFNPSjVQaU5weFNGOWJ6ZXd0bDVpbkpNS1JVS3VHeEhYV0JKaFpYa0pUcjhxMzVORmZRLWRkWkZvN3ktNkJMd01ISXFMNHpwUEhEYnhYUm5zRm9lWVMtWGJSOC03M2pKaGNYb0l2aVZIRjk4c3BYYlVSek5nbWFhUmt3TXZDamlnR1ZNS0ZWY2FxY2hJdw?oc=5",
-   "sources": [
-    "Google News AI"
-   ],
-   "cat": "ai",
-   "base": 80,
-   "pub": "2026-12-24T13:00:00+00:00",
-   "first_seen": "2026-12-24T15:18:49.753022+00:00",
-   "last_seen": "2026-12-27T06:41:39.799788+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1798144908_25": {
    "title": "Tesla Drops Dumb Summon in FSD V15, Leaving Only ASS",
    "link": "https://www.notateslaapp.com/news/5249/tesla-drops-dumb-summon-in-fsd-v15-leaving-only-ass",
@@ -81,24 +29,7 @@
    "base": 80,
    "pub": "2026-12-24T17:50:08+00:00",
    "first_seen": "2026-12-24T20:41:48.354495+00:00",
-   "last_seen": "2026-12-27T22:41:38.281677+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1798144908_45": {
-   "title": "Tesla Robotaxi Seen Grinding Down Road With Sparks Flying, Tire Completely Missing",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWElTOGIyS0tBcGl0SjVtd1E2Y3FGTXZPTFVaWm9KVTdHUWpYVDdCRjdZTkhsazN5MFZYX0RRMFdJMS1vUmdoZWRHNGMtdmdYamU5T2o3WGdtRjNEc3JlNjQyT20xcUN4SkpleGVtcUJUbmQyNFdHR2N2RFpSQ3VmVQ?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-12-24T16:56:15+00:00",
-   "first_seen": "2026-12-24T20:41:48.354495+00:00",
-   "last_seen": "2026-12-25T00:55:55.394774+00:00",
+   "last_seen": "2026-12-28T02:28:32.561106+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -208,41 +139,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1798182685_39": {
-   "title": "Tesla, Waymo Robotaxis Could Be Cheaper Than Uber \u2014 But There's a Big Problem Standing in the Way - Tesla",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdGZ5VW9wa3p2QkdjdGxRRlU5TDZrNERHbWpoMlNpSHZ2ZlQ2UmVJRDRfWmFPTDF2czBTM0cxMXBEb2pPWS1LMGVwR2ZGc2JpM1JtMXJYOTRQWHhHMW56dTVRTjFNRm14WXM0bzF5bUpZRWl4U04xSFhtQ3k4VXk5ell2dlgwbDlORXNTMmhqdVVaYThOaHZfeUpiWGFCTkFJS1A0ZVpFY1oydnFIRnFKLXdFMlMxQmp6bG8xLXgxYmZnTXJXeFRvOHZfR1l2VmJ5TWRqM0dlVVZiVHVidy1lNjk1QWpxWkpuTW4yQVEyak5kaHU1WFZKQmZR?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-12-24T14:00:08+00:00",
-   "first_seen": "2026-12-25T07:11:25.197809+00:00",
-   "last_seen": "2026-12-25T14:46:51.508924+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1798210011_4": {
-   "title": "Philadelphia Eagles fail to let Zach Ertz break franchise record while losing final home game - The Athletic",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWUJPZm55ZmZ2QlNkRVFmbm0xSWJaR0F6V1UyUlBMdjFoLVd4aDdtakFZWHU3TGRlcVhjUGJhQjh2NU5oS0huOHVabjZzdkR2VlY3XzdTRWtzTGNjcFp0SVp0RWJkWUl1dWI4WFNXODZ5V2hBdE5ldG5CVUFCOU5zQWEwTnM1Yld0aGlhN0U4S2h4MXhQSkxmM3d0c3ZIZlk?oc=5",
-   "sources": [
-    "Google News Philadelphia",
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-25T12:44:31+00:00",
-   "first_seen": "2026-12-25T14:46:51.508924+00:00",
-   "last_seen": "2026-12-26T21:02:58.225768+00:00",
-   "team": "eagles",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1798210011_20": {
    "title": "Tesla FSD V14.3.6 Pulls Off a High-Speed Evasive Maneuver on Camera",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONDB5a19FcHVPaU5RNEdrLU9LUnlaUGtPakNtWDMtYlY4SzlJTm9KMGxybjBrNFJwNEZ4LVJNUUNlS0RadjdSeWZIdllTaDdGcUdPbll1YzNkT1Rqa2hEdDN4UmpHNm5udnZ0MGR3TFBRMjR3ek1QQkVWc2tuM1JrLVQxRGcwM1NPb2lBNG5Qa0IydWtFT0t4RlYtakFkbFhoeTE2Rg?oc=5",
@@ -270,7 +166,7 @@
    "base": 80,
    "pub": "2026-12-25T13:29:07+00:00",
    "first_seen": "2026-12-25T14:46:51.508924+00:00",
-   "last_seen": "2026-12-27T22:41:38.281677+00:00",
+   "last_seen": "2026-12-28T02:28:32.561106+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -294,40 +190,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1798229865_13": {
-   "title": "\u201cYou Clearly Didn\u2019t Want To Get It Done\u201d: Eagles Insider Slams Nick Sirianni for Not Helping Zach Ertz Set Franchise Record",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSDRrVklkSzZJbVV0UUk0aUs5SlhhclliTHMwWEhjaWFRWThFSDZWdmZ5dnR4eGJmcWtzY0drRXg5SEg5WDVpa3NjanRoSURraWltMDEwSEZpeW9fRzVNSGVuZXJYSzdmVDdKa2RVSlp6dzZINzZKbFU1UF9sRnVQS2REaw?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-25T14:18:07+00:00",
-   "first_seen": "2026-12-25T20:17:45.885445+00:00",
-   "last_seen": "2026-12-26T00:06:46.035381+00:00",
-   "team": "eagles",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1798229865_18": {
-   "title": "Phillies' Bryce Harper Has Quietly Shown Some Troubling Signs",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSFFMQV94akpEbzZjdGdQNG5pSnNJYzBQX1V2MlVIRXFPbW01dHdKTXVZZjVKMzJPbzktRUVmQnZDWE9SY3NVdm1BRlhTM0J6ZlBuQjFHU0o3SkU1TzFUMXNTV2hhMnhhVlA4T0tSZC0yanF1aWtra2FwckF6SUVxWmFQNU1xaG04STZ6TnhRV1c0dw?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-25T12:00:42+00:00",
-   "first_seen": "2026-12-25T20:17:45.885445+00:00",
-   "last_seen": "2026-12-25T20:17:45.885445+00:00",
-   "team": "phillies",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1798229865_25": {
    "title": "China Records 10.8 Million Vehicle Recalls In 2026, Tesla Accounts For 53%",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XMjdRNnRRZHltLS1PSHZkSFdEdVBtSWhHd0JRbHBKdE1ndDZ3SU1ZOTUzcXc3TzhhNC1PeUc3ZXNRbjVYUkFYU3UyNV9wb1JaSFZyVDdMUnZILVMwMTJQcWNydUtYVjdJZnFGZmRFYXRCcDQ?oc=5",
@@ -338,7 +200,7 @@
    "base": 80,
    "pub": "2026-12-25T20:00:00+00:00",
    "first_seen": "2026-12-25T20:17:45.885445+00:00",
-   "last_seen": "2026-12-27T22:41:38.281677+00:00",
+   "last_seen": "2026-12-28T02:28:32.561106+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -372,7 +234,7 @@
    "base": 80,
    "pub": "2026-12-25T16:18:50+00:00",
    "first_seen": "2026-12-25T20:17:45.885445+00:00",
-   "last_seen": "2026-12-27T18:52:31.740111+00:00",
+   "last_seen": "2026-12-28T02:28:32.561106+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -389,7 +251,7 @@
    "base": 80,
    "pub": "2026-12-25T15:43:24+00:00",
    "first_seen": "2026-12-25T20:17:45.885445+00:00",
-   "last_seen": "2026-12-27T22:41:38.281677+00:00",
+   "last_seen": "2026-12-28T02:28:32.561106+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -423,7 +285,7 @@
    "base": 80,
    "pub": "2026-12-25T17:27:22+00:00",
    "first_seen": "2026-12-25T20:17:45.885445+00:00",
-   "last_seen": "2026-12-27T22:41:38.281677+00:00",
+   "last_seen": "2026-12-28T02:28:32.561106+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -555,18 +417,19 @@
    "title": "Tesla FSD 15.2 Rolls Out in Update 2026.44.25.15",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CQlJXdGhzeXpZM1FFaDBVMDByY1RTT19FMXh2N1JfakNTbXFnZEF5cXlTd1NvOU5yRWMzSXdJeHdQNWhGV19kdEczNDNoUGplQnBYOUg5VjZVSUhEZVZWbjk0LVY4NFhaeDVHZUVB?oc=5",
    "sources": [
-    "Google News Tesla"
+    "Google News Tesla",
+    "Not a Tesla App"
    ],
    "cat": "tesla",
    "base": 110,
    "pub": "2026-12-26T04:09:47+00:00",
    "first_seen": "2026-12-26T05:53:17.481781+00:00",
-   "last_seen": "2026-12-27T14:04:13.080561+00:00",
+   "last_seen": "2026-12-28T02:28:32.561106+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
    "cas": 0,
-   "changelog": false
+   "changelog": true
   },
   "s1798264397_18": {
    "title": "Robotaxi's Tesla Cybercab and Model Y models in Texas",
@@ -666,7 +529,7 @@
    "base": 95,
    "pub": "2026-12-26T16:20:44+00:00",
    "first_seen": "2026-12-26T17:20:37.889460+00:00",
-   "last_seen": "2026-12-27T22:41:38.281677+00:00",
+   "last_seen": "2026-12-28T02:28:32.561106+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -856,7 +719,7 @@
    "base": 80,
    "pub": "2026-12-27T04:41:25+00:00",
    "first_seen": "2026-12-27T06:41:39.799788+00:00",
-   "last_seen": "2026-12-27T22:41:38.281677+00:00",
+   "last_seen": "2026-12-28T02:28:32.561106+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -873,7 +736,7 @@
    "base": 80,
    "pub": "2026-12-27T06:17:39+00:00",
    "first_seen": "2026-12-27T06:41:39.799788+00:00",
-   "last_seen": "2026-12-27T22:41:38.281677+00:00",
+   "last_seen": "2026-12-28T02:28:32.561106+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -890,7 +753,7 @@
    "base": 80,
    "pub": "2026-12-27T11:02:18+00:00",
    "first_seen": "2026-12-27T14:04:13.080561+00:00",
-   "last_seen": "2026-12-27T22:41:38.281677+00:00",
+   "last_seen": "2026-12-28T02:28:32.561106+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -907,7 +770,7 @@
    "base": 115,
    "pub": "2026-12-27T11:32:43+00:00",
    "first_seen": "2026-12-27T14:04:13.080561+00:00",
-   "last_seen": "2026-12-27T22:41:38.281677+00:00",
+   "last_seen": "2026-12-28T02:28:32.561106+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -942,7 +805,7 @@
    "base": 80,
    "pub": "2026-12-27T14:00:03+00:00",
    "first_seen": "2026-12-27T14:04:13.080561+00:00",
-   "last_seen": "2026-12-27T22:41:38.281677+00:00",
+   "last_seen": "2026-12-28T02:28:32.561106+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -1027,7 +890,7 @@
    "base": 80,
    "pub": "2026-12-27T12:35:33+00:00",
    "first_seen": "2026-12-27T14:04:13.080561+00:00",
-   "last_seen": "2026-12-27T22:41:38.281677+00:00",
+   "last_seen": "2026-12-28T02:28:32.561106+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1044,7 +907,7 @@
    "base": 80,
    "pub": "2026-12-27T08:37:30+00:00",
    "first_seen": "2026-12-27T14:04:13.080561+00:00",
-   "last_seen": "2026-12-27T22:41:38.281677+00:00",
+   "last_seen": "2026-12-28T02:28:32.561106+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1061,7 +924,7 @@
    "base": 95,
    "pub": "2026-12-27T15:37:15+00:00",
    "first_seen": "2026-12-27T18:52:31.740111+00:00",
-   "last_seen": "2026-12-27T22:41:38.281677+00:00",
+   "last_seen": "2026-12-28T02:28:32.561106+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1080,7 +943,7 @@
    "base": 95,
    "pub": "2026-12-27T16:22:19+00:00",
    "first_seen": "2026-12-27T18:52:31.740111+00:00",
-   "last_seen": "2026-12-27T22:41:38.281677+00:00",
+   "last_seen": "2026-12-28T02:28:32.561106+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1166,7 +1029,7 @@
    "base": 80,
    "pub": "2026-12-27T16:00:00+00:00",
    "first_seen": "2026-12-27T18:52:31.740111+00:00",
-   "last_seen": "2026-12-27T22:41:38.281677+00:00",
+   "last_seen": "2026-12-28T02:28:32.561106+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1183,7 +1046,7 @@
    "base": 110,
    "pub": "2026-12-27T14:09:00+00:00",
    "first_seen": "2026-12-27T18:52:31.740111+00:00",
-   "last_seen": "2026-12-27T22:41:38.281677+00:00",
+   "last_seen": "2026-12-28T02:28:32.561106+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1200,7 +1063,7 @@
    "base": 80,
    "pub": "2026-12-27T17:00:31+00:00",
    "first_seen": "2026-12-27T18:52:31.740111+00:00",
-   "last_seen": "2026-12-27T22:41:38.281677+00:00",
+   "last_seen": "2026-12-28T02:28:32.561106+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1217,7 +1080,7 @@
    "base": 80,
    "pub": "2026-12-27T16:21:08+00:00",
    "first_seen": "2026-12-27T18:52:31.740111+00:00",
-   "last_seen": "2026-12-27T22:41:38.281677+00:00",
+   "last_seen": "2026-12-28T02:28:32.561106+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1234,7 +1097,7 @@
    "base": 80,
    "pub": "2026-12-27T14:10:58+00:00",
    "first_seen": "2026-12-27T18:52:31.740111+00:00",
-   "last_seen": "2026-12-27T22:41:38.281677+00:00",
+   "last_seen": "2026-12-28T02:28:32.561106+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1251,7 +1114,7 @@
    "base": 65,
    "pub": "2026-12-27T21:07:27+00:00",
    "first_seen": "2026-12-27T22:41:38.281677+00:00",
-   "last_seen": "2026-12-27T22:41:38.281677+00:00",
+   "last_seen": "2026-12-28T02:28:32.561106+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1285,7 +1148,7 @@
    "base": 135,
    "pub": "2026-12-27T21:43:04+00:00",
    "first_seen": "2026-12-27T22:41:38.281677+00:00",
-   "last_seen": "2026-12-27T22:41:38.281677+00:00",
+   "last_seen": "2026-12-28T02:28:32.561106+00:00",
    "team": null,
    "trust": 3,
    "gate": 120,
@@ -1302,7 +1165,7 @@
    "base": 80,
    "pub": "2026-12-27T20:15:12+00:00",
    "first_seen": "2026-12-27T22:41:38.281677+00:00",
-   "last_seen": "2026-12-27T22:41:38.281677+00:00",
+   "last_seen": "2026-12-28T02:28:32.561106+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -1319,7 +1182,75 @@
    "base": 80,
    "pub": "2026-12-27T18:44:54+00:00",
    "first_seen": "2026-12-27T22:41:38.281677+00:00",
-   "last_seen": "2026-12-27T22:41:38.281677+00:00",
+   "last_seen": "2026-12-28T02:28:32.561106+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798424912_4": {
+   "title": "State of emergency declared as nor'easter threatens 60M+ with rain, snow as bomb cyclone potential looms",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT3BpNTJRMVRSV29Kd0xOWUppaktxeldXa0dWbHZ6dVNsWXJxYXdSY1FKY2Q4VnpyLW1tUTdnM1lXLTZQWDdZR1EtTjgzc2JYS3JKcDBJMnptN0w2Y05ua2NXX1BubUYtVkZhcXlWaWc2VFAtZXFEMW16RFlOMUlFbTc4RnJ4M3QwSzg4aGtBUUpsRmZsUXfSAZsBQVVfeXFMTmQ0UHFqUG1KSWVvYVpFOFpMWWQwY0hqV19iM1dPanlfVllld2FGRVlzU0NyQkpTYzVveHhXV0FLSXFCdGpiMjdxQnhEb2ZJMFZfX3ZXZXd3ZlJENTJldkRXQjhiYXBaUzcyOTZUbjV0U1NIdTg5a29GSUlTcHRZaXNfVlVvcU9oeUlDNHFRS1Y5YzlYazhpV2NfZ0k?oc=5",
+   "sources": [
+    "Google News Top Stories"
+   ],
+   "cat": "breaking",
+   "base": 135,
+   "pub": "2026-12-27T21:25:00+00:00",
+   "first_seen": "2026-12-28T02:28:32.561106+00:00",
+   "last_seen": "2026-12-28T02:28:32.561106+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 120,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798424912_6": {
+   "title": "Three explosions in Beirut\u2019s southern suburbs",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2026-12-28T02:16:37+00:00",
+   "first_seen": "2026-12-28T02:28:32.561106+00:00",
+   "last_seen": "2026-12-28T02:28:32.561106+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798424912_7": {
+   "title": "Iran war live: Explosions hit Beirut\u2019s Hay Madi amid Hezbollah protests",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2026-12-28T00:00:00+00:00",
+   "first_seen": "2026-12-28T02:28:32.561106+00:00",
+   "last_seen": "2026-12-28T02:28:32.561106+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798424912_29": {
+   "title": "Tesla FSD v15.2 Passed Almost Everything\u2026 Then Came the Train Tracks - YouTube",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1fMzg2MXdtcEVCSUVHcGl5T2lsQ1BDTk9kWjl1OW1qaDVCWnhXRXhCQmpfY0ZrYVZCQUU0?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-12-27T14:33:24+00:00",
+   "first_seen": "2026-12-28T02:28:32.561106+00:00",
+   "last_seen": "2026-12-28T02:28:32.561106+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1337,8 +1268,8 @@
    "modified": ""
   },
   "https://www.pbs.org/newshour/feeds/rss/headlines": {
-   "etag": "W/\"a254d32a1f69e030f49706e52c42985a\"",
-   "modified": "Sun, 27 Dec 2026 22:35:27 GMT"
+   "etag": "W/\"272b872b59518105b385b9bde68a08a6\"",
+   "modified": "Mon, 28 Dec 2026 02:25:28 GMT"
   },
   "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1350,15 +1281,15 @@
   },
   "https://www.cbsnews.com/latest/rss/main": {
    "etag": "",
-   "modified": "Sun, 27 Dec 2026 22:40:27 GMT"
+   "modified": "Mon, 28 Dec 2026 02:28:21 GMT"
   },
   "https://abcnews.go.com/abcnews/topstories": {
    "etag": "",
    "modified": ""
   },
   "https://www.aljazeera.com/xml/rss/all.xml": {
-   "etag": "W/\"01d559fbaa0a18f1f47edf7cc1e4ea88\"",
-   "modified": "Sun, 27 Dec 2026 22:24:24 GMT"
+   "etag": "W/\"ec5d15a3f773078d66f2b6b8086be81f\"",
+   "modified": "Mon, 28 Dec 2026 02:24:42 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1366,7 +1297,7 @@
   },
   "https://6abc.com/feed/": {
    "etag": "",
-   "modified": "Sun, 27 Dec 2026 22:42:22 GMT"
+   "modified": "Mon, 28 Dec 2026 02:28:43 GMT"
   },
   "https://whyy.org/feed/": {
    "etag": "\"6fe31605558fc6aa7d27980099cbb0bd\"",
@@ -1374,10 +1305,10 @@
   },
   "https://www.phillyvoice.com/feed/": {
    "etag": "",
-   "modified": "Sun, 27 Dec 2026 21:24:07 GMT"
+   "modified": "Mon, 28 Dec 2026 00:31:32 GMT"
   },
   "https://www.bleedinggreennation.com/rss/index.xml": {
-   "etag": "W/\"a29efdac31da66a165003e47542bfa65\"",
+   "etag": "W/\"2cc606e2056d8687b5a6265c9f1df084\"",
    "modified": ""
   },
   "https://www.broadstreethockey.com/rss/index.xml": {
@@ -1389,7 +1320,7 @@
    "modified": ""
   },
   "https://www.libertyballers.com/rss/index.xml": {
-   "etag": "W/\"5b4fc034b062b8d06a92bdfc332c924b\"",
+   "etag": "W/\"f0649cd0f0788cc3240c2a31dc0be960\"",
    "modified": ""
   },
   "https://www.crossingbroad.com/feed/": {
@@ -1406,11 +1337,11 @@
   },
   "https://www.notateslaapp.com/rss": {
    "etag": "",
-   "modified": "Sun, 27 Dec 2026 16:01:03 GMT"
+   "modified": "Sun, 27 Dec 2026 16:01:06 GMT"
   },
   "https://electrek.co/feed/": {
-   "etag": "W/\"a32ca4fd1d2fde32e6b9ad923537a111\"",
-   "modified": "Sun, 27 Dec 2026 21:53:39 GMT"
+   "etag": "W/\"3540f4648f802e9a5982fcb9e99e9bb0\"",
+   "modified": "Sun, 27 Dec 2026 23:30:16 GMT"
   },
   "https://insideevs.com/feed/": {
    "etag": "",
