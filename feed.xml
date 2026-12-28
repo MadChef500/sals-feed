@@ -4,7 +4,7 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 02:28:32 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 10:15:59 +0000</lastBuildDate>
     <ttl>20</ttl>
     <item>
       <title>🌍 State of emergency to take effect in New Jersey ahead of Monday nor'easter</title>
@@ -12,7 +12,7 @@
       <guid isPermaLink="true">https://6abc.com/post/state-emergency-take-effect-new-jersey-ahead-monday-noreaster/20200307/</guid>
       <pubDate>Sun, 27 Dec 2026 21:43:04 +0000</pubDate>
       <category>breaking</category>
-      <description>6abc Action News - Dec 27, 04:43 PM ET</description>
+      <description>6abc Action News, Google News Top Stories - Dec 27, 04:43 PM ET</description>
     </item>
     <item>
       <title>⚡ Tesla FSD V15.2 Cuts Reality View Lag and Improves Graphics</title>
@@ -23,36 +23,12 @@
       <description>Google News Tesla, Not a Tesla App - Dec 27, 11:00 AM ET</description>
     </item>
     <item>
-      <title>🌍 At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon</title>
-      <link>https://www.pbs.org/newshour/world/at-least-21-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon</link>
-      <guid isPermaLink="true">https://www.pbs.org/newshour/world/at-least-21-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon</guid>
-      <pubDate>Sun, 27 Dec 2026 16:22:19 +0000</pubDate>
-      <category>breaking</category>
-      <description>CBS News, Google News Top Stories, PBS NewsHour - Dec 27, 11:22 AM ET</description>
-    </item>
-    <item>
       <title>🏙️ American Dream Mall shooting: Gunfire near JD Sports in East Rutherford, New Jersey leads to evacuation, police say shooter not in custody</title>
       <link>https://6abc.com/story/american-dream-mall-shooting-gunfire-jd-sports-east-rutherford-new-jersey-leads-evacuation-police-say-shooter-not-custody/20199318/</link>
       <guid isPermaLink="true">https://6abc.com/story/american-dream-mall-shooting-gunfire-jd-sports-east-rutherford-new-jersey-leads-evacuation-police-say-shooter-not-custody/20199318/</guid>
       <pubDate>Sun, 27 Dec 2026 11:32:43 +0000</pubDate>
       <category>local</category>
       <description>6abc Action News - Dec 27, 06:32 AM ET</description>
-    </item>
-    <item>
-      <title>⚾ Phillies news: Lou Trivino, playoffs, Shohei Ohtani</title>
-      <link>https://www.thegoodphight.com/philadelphia-phillies-news/90432/phillies-news-lou-trivino-playoffs-shohei-ohtani</link>
-      <guid isPermaLink="true">https://www.thegoodphight.com/philadelphia-phillies-news/90432/phillies-news-lou-trivino-playoffs-shohei-ohtani</guid>
-      <pubDate>Sun, 27 Dec 2026 12:00:00 +0000</pubDate>
-      <category>sports</category>
-      <description>Google News Philly Sports, The Good Phight - Dec 27, 07:00 AM ET</description>
-    </item>
-    <item>
-      <title>⚡ Tesla Tap to Go first look shows drivers picking a Supercharger stall</title>
-      <link>https://www.teslarati.com/tesla-tap-to-go-supercharger-first-look/</link>
-      <guid isPermaLink="true">https://www.teslarati.com/tesla-tap-to-go-supercharger-first-look/</guid>
-      <pubDate>Sat, 26 Dec 2026 22:50:01 +0000</pubDate>
-      <category>tesla</category>
-      <description>Google News Tesla, Teslarati - Dec 26, 05:50 PM ET</description>
     </item>
   </channel>
 </rss>
