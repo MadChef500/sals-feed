@@ -4,7 +4,7 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 03:17:49 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 11:09:33 +0000</lastBuildDate>
     <ttl>20</ttl>
     <item>
       <title>⚡ Tesla Engineer: Better FSD Parking Orientation &amp; Other Improvements Are Coming</title>
@@ -23,20 +23,12 @@
       <description>Google News Tesla, Not a Tesla App - Dec 28, 05:16 PM ET</description>
     </item>
     <item>
-      <title>🏙️ 2027 Mummers Parade: Philadelphia announces road closures, parking restrictions</title>
-      <link>https://news.google.com/rss/articles/CBMimAFBVV95cUxOaDA5QUE2bTh5dy1mMXZQSnFPdHMxU2lpVlY1ZVNUQ2ZiTG5BeGNZSmhJNGlmamdqRUJaTUJOQW93a2V6QkdFaFNzU3ZlMXJ1eXRpQ1NoTVVyYm9RRGx0NTJrS2tpYk92VGFuZGJIdjB3eUJoN2hCdkkwbjRkZWhLc3lGSldiQnFfS0d5QVpJRWR1WnZEVWkwbA?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMimAFBVV95cUxOaDA5QUE2bTh5dy1mMXZQSnFPdHMxU2lpVlY1ZVNUQ2ZiTG5BeGNZSmhJNGlmamdqRUJaTUJOQW93a2V6QkdFaFNzU3ZlMXJ1eXRpQ1NoTVVyYm9RRGx0NTJrS2tpYk92VGFuZGJIdjB3eUJoN2hCdkkwbjRkZWhLc3lGSldiQnFfS0d5QVpJRWR1WnZEVWkwbA?oc=5</guid>
-      <pubDate>Mon, 28 Dec 2026 12:40:45 +0000</pubDate>
+      <title>🏙️ Nor'easter leaves widespread damage, flooding and power outages across Delaware Valley</title>
+      <link>https://6abc.com/post/noreaster-leaves-damage-flooding-power-outages-philadelphia-pa-nj-del/20203382/</link>
+      <guid isPermaLink="true">https://6abc.com/post/noreaster-leaves-damage-flooding-power-outages-philadelphia-pa-nj-del/20203382/</guid>
+      <pubDate>Tue, 29 Dec 2026 04:44:17 +0000</pubDate>
       <category>local</category>
-      <description>6abc Action News, Google News Philadelphia, PhillyVoice - Dec 28, 07:40 AM ET</description>
-    </item>
-    <item>
-      <title>⚾ Which player in the entire organization isn’t on trade block, but maybe should be?</title>
-      <link>https://www.thegoodphight.com/phillies-discussion/90454/which-player-in-the-entire-organization-isnt-on-trade-block-but-maybe-should-be</link>
-      <guid isPermaLink="true">https://www.thegoodphight.com/phillies-discussion/90454/which-player-in-the-entire-organization-isnt-on-trade-block-but-maybe-should-be</guid>
-      <pubDate>Mon, 28 Dec 2026 14:00:00 +0000</pubDate>
-      <category>sports</category>
-      <description>The Good Phight - Dec 28, 09:00 AM ET</description>
+      <description>6abc Action News - Dec 28, 11:44 PM ET</description>
     </item>
   </channel>
 </rss>
