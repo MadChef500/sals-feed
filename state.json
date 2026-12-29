@@ -34,23 +34,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1798318978_35": {
-   "title": "Claude Reportedly Removed Protein Data From Biology AI Model",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUDFuaHFveUl3Y1FTby00d0ZrTkhLbUt5YmktZW5lX0Rrc3BYTjNvRXdHR2QyeWlrRnZQdGxycHJFSTR1bGhXRGRlUkJlSGZzVG5hWDFFWDdCQlRKaWtGRF93RmlvYXlvUnRUbmdERk9sYmNrWGNjcnllTUk2UFlzelBEX1hIZWNaTndHLU11ZXJKMlJyMTRPMnVyZmc4cXFQZ19VNy1ac1lmWjBDVllRX1RqWkM1VWhQRHhralJfaWh1Ui0ycGUyWVd2ZmJjNG4tX2M4?oc=5",
-   "sources": [
-    "Google News AI"
-   ],
-   "cat": "ai",
-   "base": 80,
-   "pub": "2026-12-26T10:00:00+00:00",
-   "first_seen": "2026-12-26T21:02:58.225768+00:00",
-   "last_seen": "2026-12-27T22:41:38.281677+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1798332555_8": {
    "title": "Tesla Tap to Go first look shows drivers picking a Supercharger stall",
    "link": "https://www.teslarati.com/tesla-tap-to-go-supercharger-first-look/",
@@ -103,40 +86,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1798380253_5": {
-   "title": "Students from 17 Philly schools slated for closure raise concerns",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBqaFgwLU04bGFkb1R0SXlVNVRqZFZDNnl3aHZLZEpiTU1MdzBkdGxyQmNmeWZFalVsWHltZjd3MXd6ZzNUWVNTZWJpdmdLWVlJZk9WT1B6aWIzWnV2MjdFQUlyWElUem9uS0o5V3BwMzdVVFR1eHdQWms3NnY?oc=5",
-   "sources": [
-    "Google News Philadelphia"
-   ],
-   "cat": "local",
-   "base": 80,
-   "pub": "2026-12-27T11:02:18+00:00",
-   "first_seen": "2026-12-27T14:04:13.080561+00:00",
-   "last_seen": "2026-12-28T02:28:32.561106+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1798380253_7": {
-   "title": "American Dream Mall shooting: Gunfire near JD Sports in East Rutherford, New Jersey leads to evacuation, police say shooter not in custody",
-   "link": "https://6abc.com/story/american-dream-mall-shooting-gunfire-jd-sports-east-rutherford-new-jersey-leads-evacuation-police-say-shooter-not-custody/20199318/",
-   "sources": [
-    "6abc Action News"
-   ],
-   "cat": "local",
-   "base": 115,
-   "pub": "2026-12-27T11:32:43+00:00",
-   "first_seen": "2026-12-27T14:04:13.080561+00:00",
-   "last_seen": "2026-12-28T02:28:32.561106+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1798380253_10": {
    "title": "Phillies news: Lou Trivino, playoffs, Shohei Ohtani",
    "link": "https://www.thegoodphight.com/philadelphia-phillies-news/90432/phillies-news-lou-trivino-playoffs-shohei-ohtani",
@@ -184,40 +133,6 @@
    "first_seen": "2026-12-27T14:04:13.080561+00:00",
    "last_seen": "2026-12-27T22:41:38.281677+00:00",
    "team": "phillies",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1798380253_15": {
-   "title": "76ers\u2019 Jaylen Brown still wishing Jayson Tatum well after offseason trade",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSmYzeGV5T3J3cGFqVGtjSFVQVHFMRVFzMWVHdkFzbnlsWVVfRFpaS2c2TmdQcWtxWV9jWE1CNzJfRzg4MG0wQ25HNVpzSGt0d25ldWJjcG1Pc2gyczJTOVA4RllucndVeGlwdXB0ZlYwU2JKaGliUHdETHozYlI0aGpJWllqUEFjRVJhNjJ4MzI1ek1ocV9xOWNFcXYtR3BkaXZuUkkyeVYtcV8zVUh3OTM3RURnMmJwdzFV?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-27T11:00:28+00:00",
-   "first_seen": "2026-12-27T14:04:13.080561+00:00",
-   "last_seen": "2026-12-27T18:52:31.740111+00:00",
-   "team": "sixers",
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1798380253_16": {
-   "title": "76ers Christmas victory shows signs of defensive improvement following recent skid",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaUJpQlRyM1BXeXVYRzl6d3FNZWdESVJ6Tm1qaUdWS201NmljcVJickhFUE9rNENETTd1WlU5dzlfb3FaTkVwV3R2Y0E1NTJ0SGVZUU5aLVp1STdRdWVqQUpfRk92RDdhb3hqOENMZk1tTUh3bjFjb3lBXzdhaU5IODZXSThVWDJyY1hxeGpqY1Y2OEU5eEU0NFB0ZUpPSnRJMkhhUVdNdGVDMjdSVTR5clQzVVFrX0lVMVFKMnZoamh3endZ?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-27T11:02:23+00:00",
-   "first_seen": "2026-12-27T14:04:13.080561+00:00",
-   "last_seen": "2026-12-27T14:04:13.080561+00:00",
-   "team": "sixers",
    "trust": 2,
    "gate": 0,
    "cas": 0,
@@ -302,7 +217,7 @@
    "base": 80,
    "pub": "2026-12-27T16:00:00+00:00",
    "first_seen": "2026-12-27T18:52:31.740111+00:00",
-   "last_seen": "2026-12-29T11:09:33.219148+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -320,7 +235,7 @@
    "base": 110,
    "pub": "2026-12-27T14:09:00+00:00",
    "first_seen": "2026-12-27T18:52:31.740111+00:00",
-   "last_seen": "2026-12-29T18:50:05.805223+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -378,59 +293,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1798411298_1": {
-   "title": "At least 6 killed as boat capsizes off Ecuador's coast amid floods linked to El Ni\u00f1o",
-   "link": "https://www.pbs.org/newshour/world/at-least-6-killed-as-boat-capsizes-off-ecuadors-coast-amid-floods-linked-to-el-nino",
-   "sources": [
-    "PBS NewsHour"
-   ],
-   "cat": "breaking",
-   "base": 65,
-   "pub": "2026-12-27T21:07:27+00:00",
-   "first_seen": "2026-12-27T22:41:38.281677+00:00",
-   "last_seen": "2026-12-28T20:49:55.385647+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 0,
-   "cas": 6,
-   "changelog": false
-  },
-  "s1798411298_5": {
-   "title": "Trump Warns Chinese Invasion of Taiwan \u2018Inevitable\u2019 After Congress Passes Chip Bill",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOREJRNHRtRFUtZlJPOUI0YUxTTzFaU1RuRkgxQTMzVUhQRlI3MjJZXzAxY2xQVDNtOUFWalZWOWdVR2NrQm5zbmhWeW5fNjZGLThHYWpUd29CVWFMUFNsS21hSUVhNmQ3cW1SNUE4S01ValcyZzhNWUdqZWxTamZYUnJtWGFQMUtRblFCOXJWcXJuV1ZZNlZ4cFdXVEwwV2NsTTRqSGVyOEZYTU1ZWk1VZ2x4UloyOVJ4MFU4dVpqVQ?oc=5",
-   "sources": [
-    "Google News Top Stories"
-   ],
-   "cat": "breaking",
-   "base": 120,
-   "pub": "2026-12-27T21:53:00+00:00",
-   "first_seen": "2026-12-27T22:41:38.281677+00:00",
-   "last_seen": "2026-12-27T22:41:38.281677+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 120,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1798411298_10": {
-   "title": "State of emergency to take effect in New Jersey ahead of Monday nor'easter",
-   "link": "https://6abc.com/post/state-emergency-take-effect-new-jersey-ahead-monday-noreaster/20200307/",
-   "sources": [
-    "6abc Action News",
-    "Google News Philadelphia",
-    "Google News Top Stories"
-   ],
-   "cat": "breaking",
-   "base": 135,
-   "pub": "2026-12-27T21:43:04+00:00",
-   "first_seen": "2026-12-27T22:41:38.281677+00:00",
-   "last_seen": "2026-12-29T11:09:33.219148+00:00",
-   "team": null,
-   "trust": 3,
-   "gate": 120,
-   "cas": 0,
-   "changelog": false
-  },
   "s1798411298_14": {
    "title": "Eagles' Jeffrey Lurie Has Fired Coaches After Seasons Like This",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeVFla2Fybk9aX3FIZHp3dU9OZGlOVTI5Q1ByTmxaRG1HQ1dpdnJhUFlmTGtjbEpuLUlPMmQyblFHQ0lhQmh0SzNZbHNlbW9XaC1FWkNhWXNJTVdnZ05YVjNpX1o0c1lRR0UwTkZmRURrOV83bkEzS3Y2Q2JDZjdqMXRZWUxnekNPTGR1bG1zdHR5RHRqcGNLUTJXV0pESEJxbWVCQWlpUWVCR3o2UDZZNkxHMllBbzZtYXB1djFkUlZfclBFTFdUamxiOGdLRWM?oc=5",
@@ -452,33 +314,17 @@
    "title": "BYD Flips the Switch on Free 'Tesla FSD-Style' City Driving for 3 Million Cars, Down to the $9,835 Seagull",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yM0NUU1gyNlFjdVp6OTFjR2NTM2JSX0E5LU81dl9fb1kwTmtDZWY3LW5ta3F5dlhjcF9IajRZRWJIWGhUNll6VFhucmRTc3RHMWhaazNMOEx5dHF2M2E1R2NzcmttR3lJVF9WeUdR?oc=5",
    "sources": [
+    "Electrek",
     "Google News Tesla"
    ],
    "cat": "tesla",
    "base": 80,
    "pub": "2026-12-27T18:44:54+00:00",
    "first_seen": "2026-12-27T22:41:38.281677+00:00",
-   "last_seen": "2026-12-28T02:28:32.561106+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1798424912_4": {
-   "title": "State of emergency declared as nor'easter threatens 60M+ with rain, snow as bomb cyclone potential looms",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT3BpNTJRMVRSV29Kd0xOWUppaktxeldXa0dWbHZ6dVNsWXJxYXdSY1FKY2Q4VnpyLW1tUTdnM1lXLTZQWDdZR1EtTjgzc2JYS3JKcDBJMnptN0w2Y05ua2NXX1BubUYtVkZhcXlWaWc2VFAtZXFEMW16RFlOMUlFbTc4RnJ4M3QwSzg4aGtBUUpsRmZsUXfSAZsBQVVfeXFMTmQ0UHFqUG1KSWVvYVpFOFpMWWQwY0hqV19iM1dPanlfVllld2FGRVlzU0NyQkpTYzVveHhXV0FLSXFCdGpiMjdxQnhEb2ZJMFZfX3ZXZXd3ZlJENTJldkRXQjhiYXBaUzcyOTZUbjV0U1NIdTg5a29GSUlTcHRZaXNfVlVvcU9oeUlDNHFRS1Y5YzlYazhpV2NfZ0k?oc=5",
-   "sources": [
-    "Google News Top Stories"
-   ],
-   "cat": "breaking",
-   "base": 135,
-   "pub": "2026-12-27T21:25:00+00:00",
-   "first_seen": "2026-12-28T02:28:32.561106+00:00",
-   "last_seen": "2026-12-28T02:28:32.561106+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 120,
    "cas": 0,
    "changelog": false
   },
@@ -578,7 +424,7 @@
    "base": 80,
    "pub": "2026-12-28T03:44:00+00:00",
    "first_seen": "2026-12-28T10:15:59.578501+00:00",
-   "last_seen": "2026-12-29T18:50:05.805223+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -715,7 +561,7 @@
    "base": 80,
    "pub": "2026-12-28T16:05:36+00:00",
    "first_seen": "2026-12-28T20:49:55.385647+00:00",
-   "last_seen": "2026-12-29T18:50:05.805223+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -734,7 +580,7 @@
    "base": 80,
    "pub": "2026-12-28T12:40:45+00:00",
    "first_seen": "2026-12-28T20:49:55.385647+00:00",
-   "last_seen": "2026-12-29T18:50:05.805223+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -769,7 +615,7 @@
    "base": 80,
    "pub": "2026-12-28T18:05:43+00:00",
    "first_seen": "2026-12-28T20:49:55.385647+00:00",
-   "last_seen": "2026-12-29T18:50:05.805223+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -855,7 +701,7 @@
    "base": 80,
    "pub": "2026-12-28T18:32:38+00:00",
    "first_seen": "2026-12-28T20:49:55.385647+00:00",
-   "last_seen": "2026-12-29T18:50:05.805223+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -873,7 +719,7 @@
    "base": 80,
    "pub": "2026-12-28T19:57:00+00:00",
    "first_seen": "2026-12-28T20:49:55.385647+00:00",
-   "last_seen": "2026-12-29T11:09:33.219148+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -890,7 +736,7 @@
    "base": 80,
    "pub": "2026-12-28T15:33:10+00:00",
    "first_seen": "2026-12-28T20:49:55.385647+00:00",
-   "last_seen": "2026-12-29T18:50:05.805223+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -975,7 +821,7 @@
    "base": 80,
    "pub": "2026-12-28T16:27:53+00:00",
    "first_seen": "2026-12-28T20:49:55.385647+00:00",
-   "last_seen": "2026-12-29T18:50:05.805223+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1009,7 +855,7 @@
    "base": 80,
    "pub": "2026-12-28T18:45:08+00:00",
    "first_seen": "2026-12-28T20:49:55.385647+00:00",
-   "last_seen": "2026-12-29T18:50:05.805223+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1129,7 +975,7 @@
    "base": 80,
    "pub": "2026-12-28T22:50:00+00:00",
    "first_seen": "2026-12-29T03:17:49.919767+00:00",
-   "last_seen": "2026-12-29T18:50:05.805223+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1147,7 +993,7 @@
    "base": 80,
    "pub": "2026-12-28T22:16:00+00:00",
    "first_seen": "2026-12-29T03:17:49.919767+00:00",
-   "last_seen": "2026-12-29T18:50:05.805223+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1199,7 +1045,7 @@
    "base": 60,
    "pub": "2026-12-29T10:49:41+00:00",
    "first_seen": "2026-12-29T11:09:33.219148+00:00",
-   "last_seen": "2026-12-29T18:50:05.805223+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
    "team": null,
    "trust": 2,
    "gate": 60,
@@ -1318,7 +1164,7 @@
    "base": 110,
    "pub": "2026-12-29T10:35:15+00:00",
    "first_seen": "2026-12-29T11:09:33.219148+00:00",
-   "last_seen": "2026-12-29T18:50:05.805223+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1335,7 +1181,7 @@
    "base": 80,
    "pub": "2026-12-29T05:59:27+00:00",
    "first_seen": "2026-12-29T11:09:33.219148+00:00",
-   "last_seen": "2026-12-29T18:50:05.805223+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1386,7 +1232,7 @@
    "base": 120,
    "pub": "2026-12-29T17:06:00+00:00",
    "first_seen": "2026-12-29T18:50:05.805223+00:00",
-   "last_seen": "2026-12-29T18:50:05.805223+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
    "team": null,
    "trust": 2,
    "gate": 120,
@@ -1394,20 +1240,22 @@
    "changelog": false
   },
   "s1798570205_1": {
-   "title": "5 dead, more than 570,000 without power in Northeast",
-   "link": "https://abcnews.com/US/500000-power-northeast-california-braces-life-threatening-flooding/story?id=139230997",
+   "title": "5 dead, more than 570,000 without power in Northeast as California braces for flooding, heavy snow",
+   "link": "https://6abc.com/story/5-dead-more-570000-power-northeast-california-braces-flooding-heavy-snow/20205113/",
    "sources": [
-    "ABC News"
+    "6abc Action News",
+    "ABC News",
+    "Google News Breaking"
    ],
-   "cat": "breaking",
-   "base": 65,
+   "cat": "local",
+   "base": 80,
    "pub": "2026-12-29T18:21:03+00:00",
    "first_seen": "2026-12-29T18:50:05.805223+00:00",
-   "last_seen": "2026-12-29T18:50:05.805223+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
-   "cas": 5,
+   "cas": 6,
    "changelog": false
   },
   "s1798570205_2": {
@@ -1454,7 +1302,7 @@
    "base": 80,
    "pub": "2026-12-29T12:00:00+00:00",
    "first_seen": "2026-12-29T18:50:05.805223+00:00",
-   "last_seen": "2026-12-29T18:50:05.805223+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
    "team": "sixers",
    "trust": 3,
    "gate": 0,
@@ -1471,7 +1319,7 @@
    "base": 80,
    "pub": "2026-12-29T18:00:01+00:00",
    "first_seen": "2026-12-29T18:50:05.805223+00:00",
-   "last_seen": "2026-12-29T18:50:05.805223+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
    "team": "sixers",
    "trust": 2,
    "gate": 0,
@@ -1539,7 +1387,7 @@
    "base": 80,
    "pub": "2026-12-29T18:07:25+00:00",
    "first_seen": "2026-12-29T18:50:05.805223+00:00",
-   "last_seen": "2026-12-29T18:50:05.805223+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1556,7 +1404,7 @@
    "base": 80,
    "pub": "2026-12-29T16:50:39+00:00",
    "first_seen": "2026-12-29T18:50:05.805223+00:00",
-   "last_seen": "2026-12-29T18:50:05.805223+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1573,7 +1421,7 @@
    "base": 80,
    "pub": "2026-12-29T12:18:07+00:00",
    "first_seen": "2026-12-29T18:50:05.805223+00:00",
-   "last_seen": "2026-12-29T18:50:05.805223+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1590,7 +1438,7 @@
    "base": 80,
    "pub": "2026-12-29T12:47:00+00:00",
    "first_seen": "2026-12-29T18:50:05.805223+00:00",
-   "last_seen": "2026-12-29T18:50:05.805223+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1630,6 +1478,228 @@
    "gate": 0,
    "cas": 0,
    "changelog": false
+  },
+  "s1798588688_0": {
+   "title": "North Korean leader condemns U.S. over Cuba strike and vows to expand nuclear arsenal",
+   "link": "https://www.pbs.org/newshour/world/north-korean-leader-condemns-u-s-over-cuba-strike-and-vows-to-expand-nuclear-arsenal",
+   "sources": [
+    "PBS NewsHour"
+   ],
+   "cat": "breaking",
+   "base": 120,
+   "pub": "2026-12-29T23:50:08+00:00",
+   "first_seen": "2026-12-29T23:58:08.245259+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
+   "team": null,
+   "trust": 3,
+   "gate": 120,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798588688_1": {
+   "title": "Hawaii's Kilauea volcano eruption sees record-breaking lava fountaining episode - ABC News",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeC16SlJJdUZlVHpJNnBMOU1TdlZaWWhycG5uZ1ROYzhOR0Y0cVNGQnJrMzI2eDRkWTFBOFZSNDZCQUoteFZUeVlZVDB0bFdqOG1jVUZacEt4cjJaTlF2eDhxMXQ0b0tnNTNIUXF1SlB5dGhudUdINzNCR3VjdEZhbFMxQ25QMUNGMXVERkxWZC0yYktGbVhwTkp5UTlTWW9MclHSAacBQVVfeXFMTzVfWVlVNWdUcEFFNmhNaGtveE5sc0JUekoydnZNYS1wZ2YwQWpKVUozRUZiaFM4aTVrclNsYU9zSFlCUWxkeHNRTDRkYXlURklLRFppZmpiT3JHbkZ0Y0EzbERWSWVsOEJqZ09kQUZDNUZobFludVdUZGgxWWFpdEZHa21BVGc2UWVwVVdxdFFfbUY3ZnZuUzNrbDJBblhWZjloaFBmcW8?oc=5",
+   "sources": [
+    "Google News Breaking"
+   ],
+   "cat": "breaking",
+   "base": 75,
+   "pub": "2026-12-29T21:46:05+00:00",
+   "first_seen": "2026-12-29T23:58:08.245259+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798588688_4": {
+   "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
+   "link": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "cat": "breaking",
+   "base": 80,
+   "pub": "2026-12-29T21:06:31+00:00",
+   "first_seen": "2026-12-29T23:58:08.245259+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 700,
+   "changelog": false
+  },
+  "s1798588688_6": {
+   "title": "Delaware County man strangled, attempted to sexually assault woman during Cherry Hill home invasion, police say",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY0tTTUVkbHptUWJCVjd0NWQ2aUlWUFlPbmE3VUpDamM5Z0FwVF9neTJheTJUNm1BbkE5Y25NZGVWYXFISzVRT05lYkhPVGRlZzBWMGpNazJmX1pCdkZGUXMwZEpHMWllSHdRZUE3aEpSblJncTlPdzlVWGRpZmdoYXNkWTU3MzFTdWlV?oc=5",
+   "sources": [
+    "Google News Philadelphia"
+   ],
+   "cat": "breaking",
+   "base": 120,
+   "pub": "2026-12-29T21:35:00+00:00",
+   "first_seen": "2026-12-29T23:58:08.245259+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 120,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798588688_8": {
+   "title": "Eagles sign LB Junior Colson to the active roster, place LB Jeremiah Trotter Jr. on Injured Reserve",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOMFZ1a2h3aHI2WkNSaU9Iem1IY0I2WExfTGFLV0NvVnItT2REb1g2d0hKeDdlNXUwTW45TW42TzdZQ1Vnc0NYLUVaUEs1Tnh2amVXLUR0N1Q4VkI4MzV2RWdRVVpQUHZiSTdRRHdsdm5feXVGV25wZTBqUjFXVERNdjQ3UEdTTXU4cC1IY01QT1c3RUVlR25mLWhWSHNKYU9wbWRjcE1Gc2hTMUNnNjFYbUoxTDZlc2hLYjg2NzJIT2hKaU5acjdtZVFiWC1kRWhUNFhNLTFXVXR1MEpzWXJPY3FQUzY0d2cyeEMyVkFQaUxuOTVGLWhVOHJaOA?oc=5",
+   "sources": [
+    "Google News Philadelphia",
+    "Google News Philly Sports"
+   ],
+   "cat": "sports",
+   "base": 110,
+   "pub": "2026-12-29T22:20:47+00:00",
+   "first_seen": "2026-12-29T23:58:08.245259+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
+   "team": "eagles",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798588688_12": {
+   "title": "Draymond Green to Sixers? Joel Embiid stays? More on the Anthony Davis trade",
+   "link": "https://www.phillyvoice.com/draymond-green-sixers-joel-embiid-staying-put-breaking-down-anthony-davis-trade/?utm_source=pv-rss&utm_medium=rss&utm_campaign=pv-site",
+   "sources": [
+    "PhillyVoice"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-12-29T20:08:13+00:00",
+   "first_seen": "2026-12-29T23:58:08.245259+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
+   "team": "sixers",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798588688_18": {
+   "title": "Eagles Are Giving Clear Signs About Playing Cole Payton",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUHhiZm41RGRibkRNbnhXTWxzTndoNzVfcEpaaDdobDdZampCamRDMkRxS29HYTNvV09DcnRNNXJJWXUtZEVpdjF0Y3JmWEFubVpITHJqUmRtS3c0ZG1FSWRUamthWk9jY0UzOHZEU2NnZ1gyOGdqVEpPLThGcVFFSEdqUDI2MUh0WXFPRUtQZ1FVTFpHRUJlTnJaMUlLZXh0ZHZnSmNR?oc=5",
+   "sources": [
+    "Google News Philly Sports"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-12-29T22:26:06+00:00",
+   "first_seen": "2026-12-29T23:58:08.245259+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
+   "team": "eagles",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798588688_21": {
+   "title": "76ers Face Major Salary Cap Obstacle in Potential Draymond Green Trade",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMXdILTF1bTBYUzg2TnRRMWgzMjZBdkdnc0RwbGoyX1I5VVQ0UzgycTFMOERNT1FiOUIzWDNBR2tiVVBwTExYd0hpOWswQUhheWdlMWlBSjhLNUVhaEdFTU93SndpODI5akZTMUswajJXcEdrN3lHaXZ6OTZXMWJNUjk1NW8zXzdqOEtkUTJxU3JUSUwxbURJYm5RenVxb3FDczZV?oc=5",
+   "sources": [
+    "Google News Philly Sports"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-12-29T19:58:19+00:00",
+   "first_seen": "2026-12-29T23:58:08.245259+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
+   "team": "sixers",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798588688_22": {
+   "title": "Kings Look to End Losing Streak Against Surging 76ers",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSmhHczlEOWs5VU1RYkRzTmo3NUNzNENleE1jYVFRWkZJaTEtdkFJeWxRODRBUGo3UzBabThMZzY4QVdrMXFWYkRGaFpobzJNSDJXaUEyUXZ5YTVNVXhLZ3J3NnJaWURWaGRYOGZsUDNpbzZyaUVyZ21NcG5lWk1KV1BxRlVra210?oc=5",
+   "sources": [
+    "Google News Philly Sports"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-12-29T20:45:37+00:00",
+   "first_seen": "2026-12-29T23:58:08.245259+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
+   "team": "sixers",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798588688_24": {
+   "title": "Beaux Collins signs with Eagles practice squad",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQlctRFM1b1ptWFRsb2Y0U2VxLVlDV3g2SERiWFp4UkotczZKMUVrUUszbHlMS3Y2eVJ2WXl3SzZPWkFLcEJ3ZXAxeC1lMExhOWJieXZiTFc3ejVHbDlKX1FmUXNKNk9ZMmszTXlJWlBjU190S0xRRXFvanQtWkNvYWQ4Q2c3akFsam5nekJNTE5CbkpBd2VhcWdn0gGfAUFVX3lxTE9EemVPbUlvRXBWRDAtQ3Rac09OV1dQZDFrTi04UzlJN2dnR0dWaTJqZzdvdng1NHdGM29vbS1sRjVIMk1MLXVJSVVoS0JVTnNpUmo3TUVoWTkyRUV2ZnJJV3Q3NzFZVGFwdlBTbGs2dWNGRk9OMzFfV042TTRjR3VfUm9GT1lSdm5vcFRkbDFvclM5aGZSZV9oYy1zUGFzMA?oc=5",
+   "sources": [
+    "Google News Philly Sports"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2026-12-29T23:20:13+00:00",
+   "first_seen": "2026-12-29T23:58:08.245259+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
+   "team": "eagles",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798588688_33": {
+   "title": "Musk: As FSD Went, \u201cSo It Will Go With\u201d Humanoid Robots. Is Tesla\u2019s Optimus Next?",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS3Y5ZzRwODhfRzZCRlgwcG1XY2dRNy1uUm8zd2ktTDdDSUlRNTZkQkFKdU5UZVdFTWxpZVpBeVFFWGt2ZmJWdmVMUVI4RzFKeUdUS0w1YkctNHNIeHExSzJrZlFBWGwydlZwZmk2M1lnLTlWdXdIX3BRSkgxX0FTMXRPY3FVZ0t0SWJfT2xqQ1dBMHFwMHptVQ?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-12-28T17:30:39+00:00",
+   "first_seen": "2026-12-29T23:58:08.245259+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798588688_36": {
+   "title": "2026.45.100.1 Official Tesla Release Notes - Software Updates",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTy1ZVGdLNFZOWHBRZldjMVM0a20yZU9SVTNrUjZPQ2E2SFdSX0RiWlEySC1UTFBkTnR1bTlWTnVnTU9tQzZ2T3RaWXRlMmo0V0RGM21NcXJZa0pHV2tScGIzSlRuaV9OcV9lOUN6N0pYa0hNWEVBc1BRdjdtZWtWUG05ZnV0OVdx?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 110,
+   "pub": "2026-12-29T17:42:40+00:00",
+   "first_seen": "2026-12-29T23:58:08.245259+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798588688_44": {
+   "title": "Tesla Robotaxi Owners: Musk Says AI4 Cars Are Capable, but Tesla Lists No Payout or Insurance Terms",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOd0RZb2g1anZKUFh6ZE5JVHRYNVktd0xCRXZKOHl2azh3RnByTG9VekZRbUJJWU9GX2wtY1RoQ1V1SnZVREpNSXlfdjBQZV9qNVZ3MzRvT0hqbDFSVlpaLTVRWVpmRFZsbXkxRUs5MUxfVGo2WW9CSHJyNTFpY3ZCTmpjNlZqR2xWMG9ZY09sdmw0WDkyYkd5a2FUYjQ3YW9ibVhWWDdQYVJHMGtMYWxUSi1hekQxclpBT0ViY1ZScE5UZzQ0VzdTNnhQZi16Rlgx?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-12-29T20:16:10+00:00",
+   "first_seen": "2026-12-29T23:58:08.245259+00:00",
+   "last_seen": "2026-12-29T23:58:08.245259+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
   }
  },
  "feeds": {
@@ -1642,8 +1712,8 @@
    "modified": ""
   },
   "https://www.pbs.org/newshour/feeds/rss/headlines": {
-   "etag": "W/\"73935e19eef970298f88c49b7b888d74\"",
-   "modified": "Tue, 29 Dec 2026 18:45:50 GMT"
+   "etag": "W/\"582bcef3f334bcd878330641898bdd10\"",
+   "modified": "Tue, 29 Dec 2026 23:50:50 GMT"
   },
   "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1655,15 +1725,15 @@
   },
   "https://www.cbsnews.com/latest/rss/main": {
    "etag": "",
-   "modified": "Tue, 29 Dec 2026 18:46:11 GMT"
+   "modified": "Tue, 29 Dec 2026 23:57:32 GMT"
   },
   "https://abcnews.go.com/abcnews/topstories": {
    "etag": "",
    "modified": ""
   },
   "https://www.aljazeera.com/xml/rss/all.xml": {
-   "etag": "W/\"03a23c1d21bdac71b12e0be3b13ab50a\"",
-   "modified": "Tue, 29 Dec 2026 18:20:31 GMT"
+   "etag": "W/\"02d72bd81ea364b058d905a01daab1ac\"",
+   "modified": "Tue, 29 Dec 2026 23:43:04 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1671,18 +1741,18 @@
   },
   "https://6abc.com/feed/": {
    "etag": "",
-   "modified": "Tue, 29 Dec 2026 18:50:15 GMT"
+   "modified": "Tue, 29 Dec 2026 23:59:06 GMT"
   },
   "https://whyy.org/feed/": {
-   "etag": "\"7502fa3385dc95e23faf15e07939d29c\"",
-   "modified": "Tue, 29 Dec 2026 17:07:16 GMT"
+   "etag": "\"a2f5eeb5229d06ead13116d65f4834a5\"",
+   "modified": "Tue, 29 Dec 2026 22:10:47 GMT"
   },
   "https://www.phillyvoice.com/feed/": {
    "etag": "",
-   "modified": "Tue, 29 Dec 2026 18:15:54 GMT"
+   "modified": "Tue, 29 Dec 2026 22:37:06 GMT"
   },
   "https://www.bleedinggreennation.com/rss/index.xml": {
-   "etag": "W/\"3eac359022e32a1969456d69be660c10\"",
+   "etag": "W/\"7b7fd8e5d362943c8980b89aba9f53e8\"",
    "modified": ""
   },
   "https://www.broadstreethockey.com/rss/index.xml": {
@@ -1694,12 +1764,12 @@
    "modified": ""
   },
   "https://www.libertyballers.com/rss/index.xml": {
-   "etag": "W/\"4d331d404a7813b0b1ebef967a092715\"",
+   "etag": "W/\"bd70ac533549d380f57f354780bf3836\"",
    "modified": ""
   },
   "https://www.crossingbroad.com/feed/": {
-   "etag": "\"9a684f4751528c814a7b355a40e58b1b\"",
-   "modified": "Tue, 29 Dec 2026 17:40:25 GMT"
+   "etag": "\"d9d7638fdc9fe851219f16a51018a456\"",
+   "modified": "Tue, 29 Dec 2026 21:53:29 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia%20Eagles%20OR%20Flyers%20OR%20Phillies%20OR%2076ers&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1711,11 +1781,11 @@
   },
   "https://www.notateslaapp.com/rss": {
    "etag": "",
-   "modified": "Mon, 28 Dec 2026 22:51:20 GMT"
+   "modified": "Tue, 29 Dec 2026 22:36:15 GMT"
   },
   "https://electrek.co/feed/": {
-   "etag": "W/\"83a3d322d1daffdd9eb7654849587025\"",
-   "modified": "Tue, 29 Dec 2026 17:25:12 GMT"
+   "etag": "W/\"637136dd2fccd6373ea6ff9ce5fc076b\"",
+   "modified": "Tue, 29 Dec 2026 23:11:26 GMT"
   },
   "https://insideevs.com/feed/": {
    "etag": "",
@@ -1726,8 +1796,8 @@
    "modified": ""
   },
   "https://techcrunch.com/category/artificial-intelligence/feed/": {
-   "etag": "W/\"72677f084edf1525e36ab74be864022c\"",
-   "modified": "Tue, 29 Dec 2026 18:27:46 GMT"
+   "etag": "W/\"6dfeb6612367153fab0a5a5a747d8a56\"",
+   "modified": "Tue, 29 Dec 2026 23:24:04 GMT"
   },
   "https://news.google.com/rss/search?q=artificial%20intelligence%20OR%20ChatGPT%20OR%20Claude&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
