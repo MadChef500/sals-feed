@@ -4,8 +4,16 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 23:58:08 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 04:40:40 +0000</lastBuildDate>
     <ttl>20</ttl>
+    <item>
+      <title>🌍 At least 41 killed in truck crash in central Nigeria</title>
+      <link>https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss</link>
+      <guid isPermaLink="true">https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss</guid>
+      <pubDate>Wed, 30 Dec 2026 04:05:12 +0000</pubDate>
+      <category>breaking</category>
+      <description>Al Jazeera - Dec 29, 11:05 PM ET</description>
+    </item>
     <item>
       <title>🌍 North Korean leader condemns U.S. over Cuba strike and vows to expand nuclear arsenal</title>
       <link>https://www.pbs.org/newshour/world/north-korean-leader-condemns-u-s-over-cuba-strike-and-vows-to-expand-nuclear-arsenal</link>
@@ -23,14 +31,6 @@
       <description>6abc Action News, ABC News, Google News Breaking - Dec 29, 01:21 PM ET</description>
     </item>
     <item>
-      <title>🌍 Over 5,700 people died trying to reach Spain this year, aid group says</title>
-      <link>https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss</link>
-      <guid isPermaLink="true">https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss</guid>
-      <pubDate>Tue, 29 Dec 2026 21:06:31 +0000</pubDate>
-      <category>breaking</category>
-      <description>Al Jazeera - Dec 29, 04:06 PM ET</description>
-    </item>
-    <item>
       <title>⚡ Tesla FSD V15.2 Uses Cabin Camera to Detect Seat Occupancy</title>
       <link>https://www.notateslaapp.com/news/5269/tesla-fsd-v152-uses-cabin-camera-to-detect-seat-occupancy</link>
       <guid isPermaLink="true">https://www.notateslaapp.com/news/5269/tesla-fsd-v152-uses-cabin-camera-to-detect-seat-occupancy</guid>
@@ -39,20 +39,20 @@
       <description>Google News Tesla, Not a Tesla App - Dec 28, 05:16 PM ET</description>
     </item>
     <item>
-      <title>🏀 Sixers well positioned to extend winning streak against league-worst Kings</title>
-      <link>https://www.libertyballers.com/76ers-game-previews/104568/league-worst-sacramento-kings-prime-opportunity-philadelphia-76ers-sixers-extend-nba-winning-streak</link>
-      <guid isPermaLink="true">https://www.libertyballers.com/76ers-game-previews/104568/league-worst-sacramento-kings-prime-opportunity-philadelphia-76ers-sixers-extend-nba-winning-streak</guid>
-      <pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
-      <category>sports</category>
-      <description>Liberty Ballers - Dec 29, 07:00 AM ET</description>
-    </item>
-    <item>
       <title>⚡ Tesla FSD Launches in Sweden, Coming Soon to the Middle East</title>
       <link>https://www.notateslaapp.com/news/5267/tesla-fsd-launches-in-sweden-coming-soon-to-the-middle-east</link>
       <guid isPermaLink="true">https://www.notateslaapp.com/news/5267/tesla-fsd-launches-in-sweden-coming-soon-to-the-middle-east</guid>
       <pubDate>Mon, 28 Dec 2026 19:57:00 +0000</pubDate>
       <category>tesla</category>
       <description>Google News Tesla, Not a Tesla App - Dec 28, 02:57 PM ET</description>
+    </item>
+    <item>
+      <title>🏀 Sixers well positioned to extend winning streak against league-worst Kings</title>
+      <link>https://www.libertyballers.com/76ers-game-previews/104568/league-worst-sacramento-kings-prime-opportunity-philadelphia-76ers-sixers-extend-nba-winning-streak</link>
+      <guid isPermaLink="true">https://www.libertyballers.com/76ers-game-previews/104568/league-worst-sacramento-kings-prime-opportunity-philadelphia-76ers-sixers-extend-nba-winning-streak</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+      <category>sports</category>
+      <description>Liberty Ballers - Dec 29, 07:00 AM ET</description>
     </item>
   </channel>
 </rss>
