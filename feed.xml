@@ -4,7 +4,7 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:42:13 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 07:30:04 +0000</lastBuildDate>
     <ttl>20</ttl>
     <item>
       <title>⚡ Tesla FSD is getting a home charger destination option</title>
@@ -21,14 +21,6 @@
       <pubDate>Wed, 30 Dec 2026 19:16:49 +0000</pubDate>
       <category>sports</category>
       <description>Bleeding Green Nation - Dec 30, 02:16 PM ET</description>
-    </item>
-    <item>
-      <title>🏀 Sixers have shot to extend win streak to four against Suns</title>
-      <link>https://www.libertyballers.com/76ers-game-previews/104597/sixers-suns-jaylen-brown-lebron-james-joel-embiid-tyrese-maxey-devin-booker</link>
-      <guid isPermaLink="true">https://www.libertyballers.com/76ers-game-previews/104597/sixers-suns-jaylen-brown-lebron-james-joel-embiid-tyrese-maxey-devin-booker</guid>
-      <pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
-      <category>sports</category>
-      <description>Liberty Ballers - Dec 30, 07:00 AM ET</description>
     </item>
   </channel>
 </rss>
