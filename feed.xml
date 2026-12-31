@@ -4,16 +4,8 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 19:51:24 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:42:13 +0000</lastBuildDate>
     <ttl>20</ttl>
-    <item>
-      <title>🦅 College Football Playoffs: Top NFL Draft prospects to watch in the quarterfinals</title>
-      <link>https://www.bleedinggreennation.com/philadelphia-eagles-draft/195681/college-football-playoffs-top-nfl-draft-prospects-to-watch-in-the-quarterfinals</link>
-      <guid isPermaLink="true">https://www.bleedinggreennation.com/philadelphia-eagles-draft/195681/college-football-playoffs-top-nfl-draft-prospects-to-watch-in-the-quarterfinals</guid>
-      <pubDate>Wed, 30 Dec 2026 19:16:49 +0000</pubDate>
-      <category>sports</category>
-      <description>Bleeding Green Nation - Dec 30, 02:16 PM ET</description>
-    </item>
     <item>
       <title>⚡ Tesla FSD is getting a home charger destination option</title>
       <link>https://www.teslarati.com/tesla-fsd-home-charger-option/</link>
@@ -21,6 +13,14 @@
       <pubDate>Wed, 30 Dec 2026 09:13:52 +0000</pubDate>
       <category>tesla</category>
       <description>Google News Tesla, Teslarati - Dec 30, 04:13 AM ET</description>
+    </item>
+    <item>
+      <title>🦅 College Football Playoffs: Top NFL Draft prospects to watch in the quarterfinals</title>
+      <link>https://www.bleedinggreennation.com/philadelphia-eagles-draft/195681/college-football-playoffs-top-nfl-draft-prospects-to-watch-in-the-quarterfinals</link>
+      <guid isPermaLink="true">https://www.bleedinggreennation.com/philadelphia-eagles-draft/195681/college-football-playoffs-top-nfl-draft-prospects-to-watch-in-the-quarterfinals</guid>
+      <pubDate>Wed, 30 Dec 2026 19:16:49 +0000</pubDate>
+      <category>sports</category>
+      <description>Bleeding Green Nation - Dec 30, 02:16 PM ET</description>
     </item>
     <item>
       <title>🏀 Sixers have shot to extend win streak to four against Suns</title>
