@@ -4,31 +4,31 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 15:39:57 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:30:44 +0000</lastBuildDate>
     <ttl>20</ttl>
     <item>
-      <title>🌍 At least 31 dead and dozens missing after avalanche buries Kashmir village</title>
-      <link>https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&amp;at_campaign=rss</guid>
-      <pubDate>Thu, 31 Dec 2026 13:29:33 +0000</pubDate>
-      <category>breaking</category>
-      <description>BBC News - Dec 31, 08:29 AM ET</description>
+      <title>🦅 Eagles place another defender on injured reserve</title>
+      <link>https://www.bleedinggreennation.com/philadelphia-eagles-injuries/195822/eagles-place-another-defender-on-injured-reserve</link>
+      <guid isPermaLink="true">https://www.bleedinggreennation.com/philadelphia-eagles-injuries/195822/eagles-place-another-defender-on-injured-reserve</guid>
+      <pubDate>Thu, 31 Dec 2026 21:06:43 +0000</pubDate>
+      <category>sports</category>
+      <description>Bleeding Green Nation, Google News Philly Sports - Dec 31, 04:06 PM ET</description>
     </item>
     <item>
-      <title>🌍 India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir</title>
-      <link>https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir</link>
-      <guid isPermaLink="true">https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir</guid>
-      <pubDate>Thu, 31 Dec 2026 11:13:35 +0000</pubDate>
+      <title>🌍 Pakistan says 23 soldiers, 45 fighters killed in two provinces</title>
+      <link>https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss</link>
+      <guid isPermaLink="true">https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss</guid>
+      <pubDate>Thu, 31 Dec 2026 20:46:16 +0000</pubDate>
       <category>breaking</category>
-      <description>Google News Breaking, NPR News - Dec 31, 06:13 AM ET</description>
+      <description>Al Jazeera - Dec 31, 03:46 PM ET</description>
     </item>
     <item>
-      <title>⚡ Tesla FSD is getting a home charger destination option</title>
-      <link>https://www.teslarati.com/tesla-fsd-home-charger-option/</link>
-      <guid isPermaLink="true">https://www.teslarati.com/tesla-fsd-home-charger-option/</guid>
-      <pubDate>Wed, 30 Dec 2026 09:13:52 +0000</pubDate>
+      <title>⚡ Tesla Tap to Go solved my biggest Full Self-Driving complaint</title>
+      <link>https://www.teslarati.com/tesla-tap-to-go-solved-my-biggest-full-self-driving-complaint-video/</link>
+      <guid isPermaLink="true">https://www.teslarati.com/tesla-tap-to-go-solved-my-biggest-full-self-driving-complaint-video/</guid>
+      <pubDate>Thu, 31 Dec 2026 20:21:17 +0000</pubDate>
       <category>tesla</category>
-      <description>Google News Tesla, Teslarati - Dec 30, 04:13 AM ET</description>
+      <description>Teslarati - Dec 31, 03:21 PM ET</description>
     </item>
   </channel>
 </rss>
