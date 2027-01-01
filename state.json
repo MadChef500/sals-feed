@@ -1,90 +1,5 @@
 {
  "stories": {
-  "s1798542573_39": {
-   "title": "Tesla FSD Hits Saudi Arabia at SAR 419, About $112",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQ0d2Tm1Nc19nVU51Ty1FYzdMWWlRbndoSjhGcl9PU04tMVZDVjhOQU5teEJWV3pRRDh3cjh0eGlGaWQyaklndENEVzJ3RGpvYXNBdHA3QXZQSnVtaWxmVmRNNk95R0tlT19TN1pCWkdoYklwcXlOQUh1S1RHVzdIYlVnYXpTSktJSEczaGFSM2pGUQ?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-12-29T10:44:14+00:00",
-   "first_seen": "2026-12-29T11:09:33.219148+00:00",
-   "last_seen": "2026-12-31T21:30:44.613297+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1798542573_40": {
-   "title": "Tesla could face major recall as US widens door handle probe to 3.7M vehicles",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeW9Yd24tb054b2pJQzY5T3BRVXMtQ0VJcnhwVVpfNE1SWGtCQWxtS1RoZ3EwemppTlFLU25vckNtWXd2eXRmUW5fdnJwalR5QmFtbTBkTWFxdUVQUXM1YXdNWUtXVUFkY0RRNlRBN29LelY1WnFUdkdlSGN5VXV2ZW9KQkF4enRWdlA2U1dmNEZfZWxEejI0ZWQ1SWpZWlo5U0ZfenpmeV90ODN6QV9GcTlOSXZ4QQ?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-12-29T11:06:30+00:00",
-   "first_seen": "2026-12-29T11:09:33.219148+00:00",
-   "last_seen": "2026-12-29T18:50:05.805223+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1798542573_50": {
-   "title": "From Claude to ChatGPT: What AI apps collect beyond your conversations",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSjVreWxsb3FwNHJwcHhfd2FyWUZieWF6SEVfLUl2VTc3RmNkdHhVSVBVNGhselktUUZNS3hYam9qcGE5bkJMSlN2aHhBSnJPemlvSTYzYk9LcUNGUERscGRqVzgxbjd0ZVBSeG9ub0NDQ21mUy1XMWVSaDBQWThYU2NFSTZIeVFXYUtNSkV0WkhybnhxWTV4TmVqRDBYRXhoenpfUHdTakZJZGtySF81bDA3TWVmVWc2TDE5UkVwbFNVVXFVY2ZDODZWN3IzbmN1LWhQbk9sQnZfT3VCZE1hNXdFWHNMRndYVk1fcTc1bw?oc=5",
-   "sources": [
-    "Google News AI"
-   ],
-   "cat": "ai",
-   "base": 110,
-   "pub": "2026-12-29T10:35:15+00:00",
-   "first_seen": "2026-12-29T11:09:33.219148+00:00",
-   "last_seen": "2026-12-30T04:40:40.838365+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1798542573_52": {
-   "title": "Anthropic Reacts After Engineer's \"Claude Should Be Allowed To Kill\" Shocker",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPX3l6bVBVRTZ4RlZlUkpFejRFaWE4a2VvMmhpTjBNY05ZUWxMT0hmY3AyYmFHbG92am8tNGZjNXdvbGgyWDd3UWxZZVkwZEFtRG4yZDNMVUp4dnZuUjZEYVM1eHp3MUpfTVhqekhrc3U2a1JUSXNHTFBxR3h4S3E2Qk0ydzM2c09ad1ZwTTZuRTJXUThCTDdiOXFKT3YzcWtwNDEtOEpVUEU3eEZ0bzg0dkh2TUFjMFJoQmhRWGo1aU5zQ29MLXfSAc4BQVVfeXFMUG44TnBuWXVIM1Q5NnpfbGx3MHoyY01lX0g0eU82NGkwRS1Kd1ZkZ3lOMk1LR3NITlRpNjZ1Z2xSeGd0c1d2OUozdE8xSEVNOWRZc2FueFVYVXRmQnNyb3ZpamhOLWVEQVZjQ3FpRjhwOEp1SS1DYmphT2QtWHZ1V0I4VnVxNGItNEJyU3RNVmJVZUFKVkZ4MEhXcHRjcmFWWnAxUGoxWlM4VFdSUE5LWWhtX2xoRmhUSVc3cVhOX09iQ2s5em1aNzBlcVZoVFE?oc=5",
-   "sources": [
-    "Google News AI"
-   ],
-   "cat": "ai",
-   "base": 80,
-   "pub": "2026-12-29T05:59:27+00:00",
-   "first_seen": "2026-12-29T11:09:33.219148+00:00",
-   "last_seen": "2026-12-29T23:58:08.245259+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1798542573_53": {
-   "title": "'We're Sorry': Claude Engineer Apologises For Checking Users' Devices",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMDlkTEl6SmJOMnRKY2lsQTZOc3JnUVVpUjQ1M2ROMEFIV2xpdUszRU1DQXhaa2ZTd3oxWjNXRzF5R01feUlMVTFHOG1CWDFxVTcwcDRqNEdiMU9RaUlyUGQ1VXZnbTJLdTZka0tTZGxVMWxEa054Rl8tTzl3SzRacWhyOTgzbnZqenlHLUNMNDJXdGptblpnZzlNTU9Rb1dHcDRCWlNFLVZKbDZhZWtadXE5bzRCektpVEHSAcIBQVVfeXFMTkVJZWt1dmd6NzRnQ1pvQXdSRi04OE9UOElHcG9PdXJIbUJxVFJGUTBFQUgxVDlUZ3ZOX1FiQ05XcHhLek9UZk5UM3VqVURqUFVOQUY2R1NqYzNwNW5iSlcwVnBSNlA5eWpKRjJ4TG1kY1J2emJteVhFOW9iV2tmdUZ2bDVvVmJkb1hvLWswdVlKSWhWdjlEeWxhTW9qSGtYX2tCdUZ5YlVUVnAybzA2NG5MT0NQdU1XZVp5X1N1OE11cmc?oc=5",
-   "sources": [
-    "Google News AI"
-   ],
-   "cat": "ai",
-   "base": 80,
-   "pub": "2026-12-29T06:52:20+00:00",
-   "first_seen": "2026-12-29T11:09:33.219148+00:00",
-   "last_seen": "2026-12-29T18:50:05.805223+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
   "s1798570205_28": {
    "title": "Tesla 2026.45.100.1 Brings FSD v14.3.13 to Europe",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBORWdMOUFyd00tUnRwNk5WQTlXR1VZTEhaUnFlXzRILUhSZTBXdzVoS29KOWM4c3hEbTk1aXpEVVJfU05TdjBId1hQYW9DSWgtbno0aHB0UjQ3T0hJc2RJWDQyb056TC1YWmx5UE53?oc=5",
@@ -113,7 +28,7 @@
    "base": 80,
    "pub": "2026-12-29T16:50:39+00:00",
    "first_seen": "2026-12-29T18:50:05.805223+00:00",
-   "last_seen": "2027-01-01T17:47:56.334768+00:00",
+   "last_seen": "2027-01-01T22:56:58.108899+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -148,41 +63,7 @@
    "base": 80,
    "pub": "2026-12-29T12:47:00+00:00",
    "first_seen": "2026-12-29T18:50:05.805223+00:00",
-   "last_seen": "2027-01-01T17:47:56.334768+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1798570205_36": {
-   "title": "Tesla faces possible US recall as door probe reaches five models",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLXI3MTJwUEVIRklMNTlyZkRWU3JHTktKaTh3bUVBVmIxNjcwMGlOdnhOTTdGOHRFRmMtQnk0bXFIWlJxVG5xb1FMRDlyc3RCZDRpOXA2cUJ4ZkVmX295dTdlZWFabldMLUtwSjBjWEdZekM4R0lVVWVqRUdmWk1IM3ZXMkl0ZTZtQk4yeDFEakIxTXdtaDRpZGZZcHBJSEtqU1JmR19fSlVuQURNTWpEOWxoa1gzZUtTVzAtRGh5SDMxbmhaeXRUOHZrVUh0RTlt?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-12-29T13:27:00+00:00",
-   "first_seen": "2026-12-29T18:50:05.805223+00:00",
-   "last_seen": "2026-12-29T18:50:05.805223+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1798570205_41": {
-   "title": "Google says hacker stole code of two Gemini AI models in data breach",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTi1Dc2dPMTdtT2t3eEpMTF91MjUxajI4ZUR5ODJUc3lTN2dCQjBOSGtJUlRnT3RieGZoUHhjTFhKd1BkXzV4NzRGRTlHN0V1d2dsYUF0cmN0d1BuYXNCTU1LOXJIU2g1LUZhaXpNSGRRRUFMRlVGc1NiNlpJRHVDUS00dWNLTXFUYTlqRkhUQVctUmo4b3BUUTNJRXVZUjdUbnE5UFRKTGEyTkpUalFCZU84VnlCX2xWZk5ReHNmb0xXM2I0T3dRdld0cm8zREp6aHc?oc=5",
-   "sources": [
-    "Google News AI"
-   ],
-   "cat": "ai",
-   "base": 110,
-   "pub": "2026-12-29T16:55:00+00:00",
-   "first_seen": "2026-12-29T18:50:05.805223+00:00",
-   "last_seen": "2026-12-29T18:50:05.805223+00:00",
+   "last_seen": "2027-01-01T22:56:58.108899+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -200,7 +81,7 @@
    "base": 110,
    "pub": "2026-12-29T17:42:40+00:00",
    "first_seen": "2026-12-29T23:58:08.245259+00:00",
-   "last_seen": "2027-01-01T17:47:56.334768+00:00",
+   "last_seen": "2027-01-01T22:56:58.108899+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -252,25 +133,8 @@
    "base": 80,
    "pub": "2026-12-30T04:10:45+00:00",
    "first_seen": "2026-12-30T04:40:40.838365+00:00",
-   "last_seen": "2027-01-01T17:47:56.334768+00:00",
+   "last_seen": "2027-01-01T22:56:58.108899+00:00",
    "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1798633332_14": {
-   "title": "Last year\u2019s surprise Flyers playoff run surprised a lot of fans, now it\u2019s looks bleak in Philly once again",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUHNqck1PM3NKSlEweWJPWVRyc1dEaWZtRVotMEdnaVlVMktieU8wSktjaE5iODE0VExScW1VLXM5NFdJald6WTEwV1QwdnJZVEtqOTV1dWk5WlZzRkM5TFdFbFdhVU1JUzBKOFVSWVk1SlloT2p4cjF2Q2JJWWRsQVdFU0NqS3J5UEx6Q29EWVZyY3U3N3NubDF2cm5qWUJxOGJQdTR0UjRZSlpVRzlXQUMwUUZZM0h6eGpVUU5nSi1zVU5tcmc1bEN0Z2w1VTA?oc=5",
-   "sources": [
-    "Google News Philly Sports"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-30T10:12:38+00:00",
-   "first_seen": "2026-12-30T12:22:12.777828+00:00",
-   "last_seen": "2026-12-30T12:22:12.777828+00:00",
-   "team": "flyers",
    "trust": 2,
    "gate": 0,
    "cas": 0,
@@ -287,7 +151,7 @@
    "base": 80,
    "pub": "2026-12-30T09:13:52+00:00",
    "first_seen": "2026-12-30T12:22:12.777828+00:00",
-   "last_seen": "2027-01-01T02:03:34.225712+00:00",
+   "last_seen": "2027-01-01T22:56:58.108899+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -532,23 +396,6 @@
    "cas": 0,
    "changelog": false
   },
-  "s1798677733_2": {
-   "title": "Family reunites with heroes who pulled them from rubble of Brooklyn building collapse",
-   "link": "https://abcnews.com/US/brooklyn-building-collapse-alvarez-family-including-children-reunite/story?id=139260082",
-   "sources": [
-    "ABC News"
-   ],
-   "cat": "breaking",
-   "base": 60,
-   "pub": "2026-12-30T20:46:13+00:00",
-   "first_seen": "2026-12-31T00:42:13.400811+00:00",
-   "last_seen": "2026-12-31T15:39:57.820990+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 60,
-   "cas": 0,
-   "changelog": false
-  },
   "s1798677733_11": {
    "title": "The Philadelphia Eagles Package That Could Tempt Miami to Trade",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWWZBODAyV1ZWRUZic1BXOFE3NWdXTkhPT3RWdmprSFBCMDlPR1BaTno1WGJhcnpmOXE1VlhBMldabGlmQWZvYS1odWQ3akQyRzZZSk9RM3VoTHoxRks2c2doak5ldnI3enM2SWd5T25yMW1JaDdCTDA1LUdJOUxTUWphNVJxdjhFWHdpWFZDdks1cXFkRllKNXlR?oc=5",
@@ -576,7 +423,7 @@
    "base": 80,
    "pub": "2026-12-30T23:32:23+00:00",
    "first_seen": "2026-12-31T00:42:13.400811+00:00",
-   "last_seen": "2026-12-31T21:30:44.613297+00:00",
+   "last_seen": "2027-01-01T22:56:58.108899+00:00",
    "team": "flyers",
    "trust": 2,
    "gate": 0,
@@ -1055,7 +902,7 @@
    "base": 75,
    "pub": "2026-12-31T19:33:00+00:00",
    "first_seen": "2026-12-31T21:30:44.613297+00:00",
-   "last_seen": "2027-01-01T17:47:56.334768+00:00",
+   "last_seen": "2027-01-01T22:56:58.108899+00:00",
    "team": null,
    "trust": 2,
    "gate": 60,
@@ -1089,7 +936,7 @@
    "base": 115,
    "pub": "2026-12-31T19:49:39+00:00",
    "first_seen": "2026-12-31T21:30:44.613297+00:00",
-   "last_seen": "2027-01-01T17:47:56.334768+00:00",
+   "last_seen": "2027-01-01T22:56:58.108899+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1142,7 +989,7 @@
    "base": 80,
    "pub": "2026-12-31T20:21:17+00:00",
    "first_seen": "2026-12-31T21:30:44.613297+00:00",
-   "last_seen": "2027-01-01T17:47:56.334768+00:00",
+   "last_seen": "2027-01-01T22:56:58.108899+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1176,7 +1023,7 @@
    "base": 80,
    "pub": "2026-12-31T17:32:23+00:00",
    "first_seen": "2026-12-31T21:30:44.613297+00:00",
-   "last_seen": "2027-01-01T17:47:56.334768+00:00",
+   "last_seen": "2027-01-01T22:56:58.108899+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1210,7 +1057,7 @@
    "base": 35,
    "pub": "2026-12-31T21:42:16+00:00",
    "first_seen": "2027-01-01T02:03:34.225712+00:00",
-   "last_seen": "2027-01-01T17:47:56.334768+00:00",
+   "last_seen": "2027-01-01T22:56:58.108899+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1280,7 +1127,7 @@
    "base": 60,
    "pub": "2027-01-01T05:48:00+00:00",
    "first_seen": "2027-01-01T09:47:01.792860+00:00",
-   "last_seen": "2027-01-01T17:47:56.334768+00:00",
+   "last_seen": "2027-01-01T22:56:58.108899+00:00",
    "team": null,
    "trust": 2,
    "gate": 60,
@@ -1348,7 +1195,7 @@
    "base": 80,
    "pub": "2027-01-01T08:59:00+00:00",
    "first_seen": "2027-01-01T09:47:01.792860+00:00",
-   "last_seen": "2027-01-01T17:47:56.334768+00:00",
+   "last_seen": "2027-01-01T22:56:58.108899+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1383,7 +1230,7 @@
    "base": 80,
    "pub": "2027-01-01T00:13:00+00:00",
    "first_seen": "2027-01-01T09:47:01.792860+00:00",
-   "last_seen": "2027-01-01T17:47:56.334768+00:00",
+   "last_seen": "2027-01-01T22:56:58.108899+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1417,7 +1264,7 @@
    "base": 80,
    "pub": "2027-01-01T05:58:31+00:00",
    "first_seen": "2027-01-01T09:47:01.792860+00:00",
-   "last_seen": "2027-01-01T17:47:56.334768+00:00",
+   "last_seen": "2027-01-01T22:56:58.108899+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1451,7 +1298,7 @@
    "base": 75,
    "pub": "2027-01-01T17:41:35+00:00",
    "first_seen": "2027-01-01T17:47:56.334768+00:00",
-   "last_seen": "2027-01-01T17:47:56.334768+00:00",
+   "last_seen": "2027-01-01T22:56:58.108899+00:00",
    "team": null,
    "trust": 2,
    "gate": 60,
@@ -1468,7 +1315,7 @@
    "base": 95,
    "pub": "2027-01-01T15:42:13+00:00",
    "first_seen": "2027-01-01T17:47:56.334768+00:00",
-   "last_seen": "2027-01-01T17:47:56.334768+00:00",
+   "last_seen": "2027-01-01T22:56:58.108899+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1486,7 +1333,7 @@
    "base": 35,
    "pub": "2027-01-01T15:33:32+00:00",
    "first_seen": "2027-01-01T17:47:56.334768+00:00",
-   "last_seen": "2027-01-01T17:47:56.334768+00:00",
+   "last_seen": "2027-01-01T22:56:58.108899+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1503,7 +1350,7 @@
    "base": 35,
    "pub": "2027-01-01T12:05:12+00:00",
    "first_seen": "2027-01-01T17:47:56.334768+00:00",
-   "last_seen": "2027-01-01T17:47:56.334768+00:00",
+   "last_seen": "2027-01-01T22:56:58.108899+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1520,7 +1367,7 @@
    "base": 35,
    "pub": "2027-01-01T17:32:29+00:00",
    "first_seen": "2027-01-01T17:47:56.334768+00:00",
-   "last_seen": "2027-01-01T17:47:56.334768+00:00",
+   "last_seen": "2027-01-01T22:56:58.108899+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1537,7 +1384,7 @@
    "base": 35,
    "pub": "2027-01-01T17:13:12+00:00",
    "first_seen": "2027-01-01T17:47:56.334768+00:00",
-   "last_seen": "2027-01-01T17:47:56.334768+00:00",
+   "last_seen": "2027-01-01T22:56:58.108899+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1554,7 +1401,7 @@
    "base": 110,
    "pub": "2026-12-31T19:40:47+00:00",
    "first_seen": "2027-01-01T17:47:56.334768+00:00",
-   "last_seen": "2027-01-01T17:47:56.334768+00:00",
+   "last_seen": "2027-01-01T22:56:58.108899+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -1571,7 +1418,7 @@
    "base": 80,
    "pub": "2026-12-30T19:44:00+00:00",
    "first_seen": "2027-01-01T17:47:56.334768+00:00",
-   "last_seen": "2027-01-01T17:47:56.334768+00:00",
+   "last_seen": "2027-01-01T22:56:58.108899+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1605,7 +1452,7 @@
    "base": 80,
    "pub": "2027-01-01T10:32:00+00:00",
    "first_seen": "2027-01-01T17:47:56.334768+00:00",
-   "last_seen": "2027-01-01T17:47:56.334768+00:00",
+   "last_seen": "2027-01-01T22:56:58.108899+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1622,7 +1469,161 @@
    "base": 80,
    "pub": "2027-01-01T15:06:13+00:00",
    "first_seen": "2027-01-01T17:47:56.334768+00:00",
-   "last_seen": "2027-01-01T17:47:56.334768+00:00",
+   "last_seen": "2027-01-01T22:56:58.108899+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798844218_0": {
+   "title": "Truck explosion in New York City injures eight people",
+   "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    "BBC News",
+    "Google News Top Stories"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2027-01-01T20:38:39+00:00",
+   "first_seen": "2027-01-01T22:56:58.108899+00:00",
+   "last_seen": "2027-01-01T22:56:58.108899+00:00",
+   "team": null,
+   "trust": 3,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798844218_1": {
+   "title": "Propane tank on truck's makeshift stove blamed for NYC explosion that injured 8",
+   "link": "https://www.pbs.org/newshour/nation/small-truck-explosion-on-new-york-street-injures-8-fdny-says",
+   "sources": [
+    "PBS NewsHour"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2027-01-01T18:44:04+00:00",
+   "first_seen": "2027-01-01T22:56:58.108899+00:00",
+   "last_seen": "2027-01-01T22:56:58.108899+00:00",
+   "team": null,
+   "trust": 3,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798844218_7": {
+   "title": "8 injured in NYC truck explosion; mayor says blast appears accidental",
+   "link": "https://www.cbsnews.com/news/truck-explosion-new-york-city-east-village/",
+   "sources": [
+    "CBS News"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2027-01-01T21:29:09+00:00",
+   "first_seen": "2027-01-01T22:56:58.108899+00:00",
+   "last_seen": "2027-01-01T22:56:58.108899+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798844218_8": {
+   "title": "French police investigate new year explosion that injured dozens",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2027-01-01T21:27:54+00:00",
+   "first_seen": "2027-01-01T22:56:58.108899+00:00",
+   "last_seen": "2027-01-01T22:56:58.108899+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798844218_18": {
+   "title": "NYC box truck explosion today: East Village explosion outside 210 East 10th Street injures 8 as nearby buildings are checked for stability",
+   "link": "https://6abc.com/story/nyc-box-truck-explosion-today-east-village-10th-street-injures-7-nearby-buildings-are-checked-stability/20218857/",
+   "sources": [
+    "6abc Action News"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2027-01-01T20:01:07+00:00",
+   "first_seen": "2027-01-01T22:56:58.108899+00:00",
+   "last_seen": "2027-01-01T22:56:58.108899+00:00",
+   "team": null,
+   "trust": 3,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798844218_22": {
+   "title": "Jalen Hurts Reportedly Spending 'More Time' At Eagles' Facility in New Update on Blood Clot Recovery",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUlYzQmZtNVRadktkblo0aEJJWUNlUFJERDVJTjU5YUFrSjZ6X2lwaFlxMnJ3U0R4VnRvb1l2WTdlYmNkM1NiZUVuNTFVRjhYOUktd09QM25CWkFGZlE0blEyRUEtNGNYMnZaakxtRHlfbUZHRUFvMWdqR2VSOGt4REtiQTEyRkItc2NXV05id0hNZzY4QUQ3Vnd5OGFkRW5valB3NS1ockpKOWhOV3VqbnRQYlFCSkpBd2ZKYkhjUlp3c3QxSnVWX1dSakdSUQ?oc=5",
+   "sources": [
+    "Google News Philly Sports"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2027-01-01T19:15:54+00:00",
+   "first_seen": "2027-01-01T22:56:58.108899+00:00",
+   "last_seen": "2027-01-01T22:56:58.108899+00:00",
+   "team": "eagles",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798844218_23": {
+   "title": "Real Reason Behind Celtics\u2019 Decision to Trade Jaylen Brown to Sixers Comes to Light",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVFptcFd0bWlyUmFHU1pUQjBWYzJ6emVSWDBRWjVWUndQc0ZQRXF1OFNYYlVjd0gzbk10LXRuNUVlUGhrdzd2aEVaWUVabHdycFRXbVdXNmxrVk01Mk0tYjRNaVRsTF8xc3N6SzhvRnB2emJNT3VmSmVTZDJmZUZaZUJha0VTNjM3b1dJbUhSX2NPdw?oc=5",
+   "sources": [
+    "Google News Philly Sports"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2027-01-01T19:17:50+00:00",
+   "first_seen": "2027-01-01T22:56:58.108899+00:00",
+   "last_seen": "2027-01-01T22:56:58.108899+00:00",
+   "team": "sixers",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798844218_36": {
+   "title": "Tesla Supercharger Network Grew 14% in Q4 2026, According to TeslaNewswire",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSVVzbnR5VHJaanNISTNwa0RJRE1oLTR1LWJaZGk4R1Bfei13cjRkRFFNWnZNTUlsYTB4MGR0TEotLTZuVEx5b051XzRNdDFnbkVLNDVIalM5Wm1rb2VYTjN5R2dmdVpIWTVmcEtWeG5mRkoxUUpxaHRXbnN6YmR4bkFrY2hiamIwYVpGbm1URDFqeXF6M2tUMTFtM2JxU2MyMXpXNnpCbjhfZWs?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2027-01-01T21:08:39+00:00",
+   "first_seen": "2027-01-01T22:56:58.108899+00:00",
+   "last_seen": "2027-01-01T22:56:58.108899+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798844218_38": {
+   "title": "Tesla's Robotaxis Were Supposed To Be The Future. But On New Year's Eve, They Couldn't Even Move.",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdGt2QXh5Z2dIbV8yOFFrRGFWN1BjbWRIc0U1Vjh3MXNiZzZ1MWlobHB2S0ZOd1RzNGl4dXZJcldRekxtQjZ2bnZqUnp1b0xySG1lbDg5QldlUW04MDNxSDVzMlk3eUg2REp6T2l3MXBpdlk3TFZKNDlwY1VLZC1OV1psVmpNLXMxeDNweGxvUEV5a2RpNWREQ2xjQXM1MFF0TXQtVy1vOWxRUQ?oc=5",
+   "sources": [
+    "Google News Tesla"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2027-01-01T20:41:40+00:00",
+   "first_seen": "2027-01-01T22:56:58.108899+00:00",
+   "last_seen": "2027-01-01T22:56:58.108899+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1640,8 +1641,8 @@
    "modified": ""
   },
   "https://www.pbs.org/newshour/feeds/rss/headlines": {
-   "etag": "W/\"fbc40e3beabf05c3d16b5a4d38444f12\"",
-   "modified": "Fri, 01 Jan 2027 17:36:00 GMT"
+   "etag": "W/\"83f7e22aa954fbf0959e52269540c5a8\"",
+   "modified": "Fri, 01 Jan 2027 22:51:00 GMT"
   },
   "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1653,15 +1654,15 @@
   },
   "https://www.cbsnews.com/latest/rss/main": {
    "etag": "",
-   "modified": "Fri, 01 Jan 2027 17:47:31 GMT"
+   "modified": "Fri, 01 Jan 2027 22:54:26 GMT"
   },
   "https://abcnews.go.com/abcnews/topstories": {
    "etag": "",
    "modified": ""
   },
   "https://www.aljazeera.com/xml/rss/all.xml": {
-   "etag": "W/\"51dc19883433e3fb1ec7de4b746f80fd\"",
-   "modified": "Fri, 01 Jan 2027 17:42:14 GMT"
+   "etag": "W/\"3bfa035f8f9134274c076fc12cca1a54\"",
+   "modified": "Fri, 01 Jan 2027 22:44:49 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1669,18 +1670,18 @@
   },
   "https://6abc.com/feed/": {
    "etag": "",
-   "modified": "Fri, 01 Jan 2027 17:48:32 GMT"
+   "modified": "Fri, 01 Jan 2027 22:57:10 GMT"
   },
   "https://whyy.org/feed/": {
-   "etag": "\"92607c6422c7155e5d83944a3b0fcfec\"",
-   "modified": "Fri, 01 Jan 2027 16:54:10 GMT"
+   "etag": "\"ca0da4bf983758cdaebe56c0f7dce4d0\"",
+   "modified": "Fri, 01 Jan 2027 22:56:46 GMT"
   },
   "https://www.phillyvoice.com/feed/": {
    "etag": "",
-   "modified": "Fri, 01 Jan 2027 16:53:43 GMT"
+   "modified": "Fri, 01 Jan 2027 22:21:55 GMT"
   },
   "https://www.bleedinggreennation.com/rss/index.xml": {
-   "etag": "W/\"85c6840adf647e804b830af43194250f\"",
+   "etag": "W/\"5224bf187a111ff46cdd198b0077a0e3\"",
    "modified": ""
   },
   "https://www.broadstreethockey.com/rss/index.xml": {
@@ -1688,7 +1689,7 @@
    "modified": ""
   },
   "https://www.thegoodphight.com/rss/index.xml": {
-   "etag": "W/\"55ab65539d4d31dd37051791fcb51a28\"",
+   "etag": "W/\"8cd1ec48e601dcd41b348f94f534fdc3\"",
    "modified": ""
   },
   "https://www.libertyballers.com/rss/index.xml": {
@@ -1696,20 +1697,20 @@
    "modified": ""
   },
   "https://www.crossingbroad.com/feed/": {
-   "etag": "\"4855ed712d0342898b21fe9614468ff5\"",
-   "modified": "Fri, 01 Jan 2027 17:00:00 GMT"
+   "etag": "\"c22a6c72a8ab4ce2d7782dc105e4b94b\"",
+   "modified": "Fri, 01 Jan 2027 21:31:31 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia%20Eagles%20OR%20Flyers%20OR%20Phillies%20OR%2076ers&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
    "modified": ""
   },
   "https://www.teslarati.com/feed/": {
-   "etag": "\"12bf23b0db953d3dcb51f4caeff68102\"",
-   "modified": "Thu, 31 Dec 2026 21:33:59 GMT"
+   "etag": "\"73462b047052058ff145b0c32594e225\"",
+   "modified": "Fri, 01 Jan 2027 20:05:05 GMT"
   },
   "https://www.notateslaapp.com/rss": {
    "etag": "",
-   "modified": "Fri, 01 Jan 2027 00:15:06 GMT"
+   "modified": "Fri, 01 Jan 2027 21:57:31 GMT"
   },
   "https://electrek.co/feed/": {
    "etag": "W/\"00617df9b96b2c383af6e9e9ba772ab0\"",
@@ -1724,8 +1725,8 @@
    "modified": ""
   },
   "https://techcrunch.com/category/artificial-intelligence/feed/": {
-   "etag": "W/\"c18112513760fb6e951837d93c5af528\"",
-   "modified": "Fri, 01 Jan 2027 17:00:07 GMT"
+   "etag": "W/\"411a0030027c01805cf835d339a521ef\"",
+   "modified": "Fri, 01 Jan 2027 18:00:14 GMT"
   },
   "https://news.google.com/rss/search?q=artificial%20intelligence%20OR%20ChatGPT%20OR%20Claude&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
