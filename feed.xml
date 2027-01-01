@@ -4,7 +4,7 @@
     <title>Sal's Feed</title>
     <description>Only the stories worth your time: major breaking news, Philadelphia headlines, Philly sports, Tesla owner news, and AI developments.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 21:30:44 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 02:03:34 +0000</lastBuildDate>
     <ttl>20</ttl>
     <item>
       <title>🦅 Eagles place another defender on injured reserve</title>
@@ -15,20 +15,20 @@
       <description>Bleeding Green Nation, Google News Philly Sports - Dec 31, 04:06 PM ET</description>
     </item>
     <item>
+      <title>⚡ Tesla Tap to Go solved my biggest Full Self-Driving complaint</title>
+      <link>https://www.teslarati.com/tesla-tap-to-go-solved-my-biggest-full-self-driving-complaint-video/</link>
+      <guid isPermaLink="true">https://www.teslarati.com/tesla-tap-to-go-solved-my-biggest-full-self-driving-complaint-video/</guid>
+      <pubDate>Thu, 31 Dec 2026 20:21:17 +0000</pubDate>
+      <category>tesla</category>
+      <description>Google News Tesla, Teslarati - Dec 31, 03:21 PM ET</description>
+    </item>
+    <item>
       <title>🌍 Pakistan says 23 soldiers, 45 fighters killed in two provinces</title>
       <link>https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss</link>
       <guid isPermaLink="true">https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss</guid>
       <pubDate>Thu, 31 Dec 2026 20:46:16 +0000</pubDate>
       <category>breaking</category>
       <description>Al Jazeera - Dec 31, 03:46 PM ET</description>
-    </item>
-    <item>
-      <title>⚡ Tesla Tap to Go solved my biggest Full Self-Driving complaint</title>
-      <link>https://www.teslarati.com/tesla-tap-to-go-solved-my-biggest-full-self-driving-complaint-video/</link>
-      <guid isPermaLink="true">https://www.teslarati.com/tesla-tap-to-go-solved-my-biggest-full-self-driving-complaint-video/</guid>
-      <pubDate>Thu, 31 Dec 2026 20:21:17 +0000</pubDate>
-      <category>tesla</category>
-      <description>Teslarati - Dec 31, 03:21 PM ET</description>
     </item>
   </channel>
 </rss>
