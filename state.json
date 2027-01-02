@@ -28,47 +28,12 @@
    "base": 80,
    "pub": "2026-12-29T16:50:39+00:00",
    "first_seen": "2026-12-29T18:50:05.805223+00:00",
-   "last_seen": "2027-01-01T22:56:58.108899+00:00",
+   "last_seen": "2027-01-02T03:00:23.196445+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
    "cas": 0,
    "changelog": true
-  },
-  "s1798570205_30": {
-   "title": "Tesla\u2019s Robotaxis Meet A $1.5 Trillion Price Tag",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUHUwWk5ObXliLTRiMXRFZ1k4YzZfaXFrLWtoQ3lVWWpOWWItRXU3eFZ6LVVIQjl0R0wyS1pqb1JCS3VWX1NZenhGcGpQcFc5Tkk5d19JMjQwNHlHZ2NTdm54bDVUY0ZqTnQxcHJoRHVBZ0JsODlFRXNhUEtvbTBKQ0xzLUNvd1BHakNfVC16QTA3ZV9Ua1NVNE5R?oc=5",
-   "sources": [
-    "Google News Tesla"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-12-29T12:18:07+00:00",
-   "first_seen": "2026-12-29T18:50:05.805223+00:00",
-   "last_seen": "2026-12-30T04:40:40.838365+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1798570205_34": {
-   "title": "Tesla FSD Not Allowed on Austrian Roads Despite EU Approval Due in January",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbU41RFRodURpODJvNlhCeDRnY2ZNMWUwWmJHVEUxQTRtSl93UHlkYlozelZWOU9LaEhxc09KVW9BNnZlR3Fpbjg5ai0yRjlJMkVmWDNJYms3elVXUlV0N2IwM3N4UkVRcnk0akMteDhrTWo4cEZVZzM3UFZ3aFJfU2szWDllbTVHY2FkVjRKNzNuWVdXVjBGTWxLMTV2LVBNTHh2a1U4Y01zTzFUMzE0?oc=5",
-   "sources": [
-    "Google News Tesla",
-    "Not a Tesla App"
-   ],
-   "cat": "tesla",
-   "base": 80,
-   "pub": "2026-12-29T12:47:00+00:00",
-   "first_seen": "2026-12-29T18:50:05.805223+00:00",
-   "last_seen": "2027-01-01T22:56:58.108899+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
   },
   "s1798588688_36": {
    "title": "2026.45.100.1 Official Tesla Release Notes - Software Updates",
@@ -81,7 +46,7 @@
    "base": 110,
    "pub": "2026-12-29T17:42:40+00:00",
    "first_seen": "2026-12-29T23:58:08.245259+00:00",
-   "last_seen": "2027-01-01T22:56:58.108899+00:00",
+   "last_seen": "2027-01-02T03:00:23.196445+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -133,7 +98,7 @@
    "base": 80,
    "pub": "2026-12-30T04:10:45+00:00",
    "first_seen": "2026-12-30T04:40:40.838365+00:00",
-   "last_seen": "2027-01-01T22:56:58.108899+00:00",
+   "last_seen": "2027-01-02T03:00:23.196445+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -187,23 +152,6 @@
    "first_seen": "2026-12-30T19:51:24.205415+00:00",
    "last_seen": "2026-12-31T07:30:04.309256+00:00",
    "team": "eagles",
-   "trust": 3,
-   "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1798660284_6": {
-   "title": "Sixers have shot to extend win streak to four against Suns",
-   "link": "https://www.libertyballers.com/76ers-game-previews/104597/sixers-suns-jaylen-brown-lebron-james-joel-embiid-tyrese-maxey-devin-booker",
-   "sources": [
-    "Liberty Ballers"
-   ],
-   "cat": "sports",
-   "base": 80,
-   "pub": "2026-12-30T12:00:00+00:00",
-   "first_seen": "2026-12-30T19:51:24.205415+00:00",
-   "last_seen": "2026-12-31T07:30:04.309256+00:00",
-   "team": "sixers",
    "trust": 3,
    "gate": 0,
    "cas": 0,
@@ -546,40 +494,6 @@
    "team": null,
    "trust": 2,
    "gate": 0,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1798702204_0": {
-   "title": "Xi Has Reason to Wait on Taiwan After Trump Invasion Warning",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQlY4ZHg1WTZTbXJGaFVVa29hWWhPSW9LLXV2SWt1eXpIeEdRU3Rma01MVUNDRFBIeGd2LVFsY2VYSExvS1JSYXZ2ajFoazc2U2VqUUVYTDdOcm93Nld0cVdfbkZfY0ltR0FUcFVSRWlZQ3dESXZXUXFlVnY2YXJJd0lzenFpZGsxOUFWamtGaW9pNjZuWFVNRWZtSXVNOTBPU2pCMC1sY1dER29QeWZCeGxUcW0?oc=5",
-   "sources": [
-    "Google News Top Stories"
-   ],
-   "cat": "breaking",
-   "base": 120,
-   "pub": "2026-12-30T23:20:40+00:00",
-   "first_seen": "2026-12-31T07:30:04.309256+00:00",
-   "last_seen": "2026-12-31T07:30:04.309256+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 120,
-   "cas": 0,
-   "changelog": false
-  },
-  "s1798702204_3": {
-   "title": "Brazil Supreme Court justice rejects Bolsonaro\u2019s sentence reduction request",
-   "link": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "cat": "breaking",
-   "base": 60,
-   "pub": "2026-12-31T02:27:02+00:00",
-   "first_seen": "2026-12-31T07:30:04.309256+00:00",
-   "last_seen": "2026-12-31T07:30:04.309256+00:00",
-   "team": null,
-   "trust": 2,
-   "gate": 60,
    "cas": 0,
    "changelog": false
   },
@@ -936,7 +850,7 @@
    "base": 115,
    "pub": "2026-12-31T19:49:39+00:00",
    "first_seen": "2026-12-31T21:30:44.613297+00:00",
-   "last_seen": "2027-01-01T22:56:58.108899+00:00",
+   "last_seen": "2027-01-02T03:00:23.196445+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -989,7 +903,7 @@
    "base": 80,
    "pub": "2026-12-31T20:21:17+00:00",
    "first_seen": "2026-12-31T21:30:44.613297+00:00",
-   "last_seen": "2027-01-01T22:56:58.108899+00:00",
+   "last_seen": "2027-01-02T03:00:23.196445+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1023,7 +937,7 @@
    "base": 80,
    "pub": "2026-12-31T17:32:23+00:00",
    "first_seen": "2026-12-31T21:30:44.613297+00:00",
-   "last_seen": "2027-01-01T22:56:58.108899+00:00",
+   "last_seen": "2027-01-02T03:00:23.196445+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1057,7 +971,7 @@
    "base": 35,
    "pub": "2026-12-31T21:42:16+00:00",
    "first_seen": "2027-01-01T02:03:34.225712+00:00",
-   "last_seen": "2027-01-01T22:56:58.108899+00:00",
+   "last_seen": "2027-01-02T03:00:23.196445+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1127,7 +1041,7 @@
    "base": 60,
    "pub": "2027-01-01T05:48:00+00:00",
    "first_seen": "2027-01-01T09:47:01.792860+00:00",
-   "last_seen": "2027-01-01T22:56:58.108899+00:00",
+   "last_seen": "2027-01-02T03:00:23.196445+00:00",
    "team": null,
    "trust": 2,
    "gate": 60,
@@ -1195,7 +1109,7 @@
    "base": 80,
    "pub": "2027-01-01T08:59:00+00:00",
    "first_seen": "2027-01-01T09:47:01.792860+00:00",
-   "last_seen": "2027-01-01T22:56:58.108899+00:00",
+   "last_seen": "2027-01-02T03:00:23.196445+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1230,7 +1144,7 @@
    "base": 80,
    "pub": "2027-01-01T00:13:00+00:00",
    "first_seen": "2027-01-01T09:47:01.792860+00:00",
-   "last_seen": "2027-01-01T22:56:58.108899+00:00",
+   "last_seen": "2027-01-02T03:00:23.196445+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1264,7 +1178,7 @@
    "base": 80,
    "pub": "2027-01-01T05:58:31+00:00",
    "first_seen": "2027-01-01T09:47:01.792860+00:00",
-   "last_seen": "2027-01-01T22:56:58.108899+00:00",
+   "last_seen": "2027-01-02T03:00:23.196445+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1298,7 +1212,7 @@
    "base": 75,
    "pub": "2027-01-01T17:41:35+00:00",
    "first_seen": "2027-01-01T17:47:56.334768+00:00",
-   "last_seen": "2027-01-01T22:56:58.108899+00:00",
+   "last_seen": "2027-01-02T03:00:23.196445+00:00",
    "team": null,
    "trust": 2,
    "gate": 60,
@@ -1333,7 +1247,7 @@
    "base": 35,
    "pub": "2027-01-01T15:33:32+00:00",
    "first_seen": "2027-01-01T17:47:56.334768+00:00",
-   "last_seen": "2027-01-01T22:56:58.108899+00:00",
+   "last_seen": "2027-01-02T03:00:23.196445+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1350,7 +1264,7 @@
    "base": 35,
    "pub": "2027-01-01T12:05:12+00:00",
    "first_seen": "2027-01-01T17:47:56.334768+00:00",
-   "last_seen": "2027-01-01T22:56:58.108899+00:00",
+   "last_seen": "2027-01-02T03:00:23.196445+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1367,7 +1281,7 @@
    "base": 35,
    "pub": "2027-01-01T17:32:29+00:00",
    "first_seen": "2027-01-01T17:47:56.334768+00:00",
-   "last_seen": "2027-01-01T22:56:58.108899+00:00",
+   "last_seen": "2027-01-02T03:00:23.196445+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1401,7 +1315,7 @@
    "base": 110,
    "pub": "2026-12-31T19:40:47+00:00",
    "first_seen": "2027-01-01T17:47:56.334768+00:00",
-   "last_seen": "2027-01-01T22:56:58.108899+00:00",
+   "last_seen": "2027-01-02T03:00:23.196445+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -1418,7 +1332,7 @@
    "base": 80,
    "pub": "2026-12-30T19:44:00+00:00",
    "first_seen": "2027-01-01T17:47:56.334768+00:00",
-   "last_seen": "2027-01-01T22:56:58.108899+00:00",
+   "last_seen": "2027-01-02T03:00:23.196445+00:00",
    "team": null,
    "trust": 3,
    "gate": 0,
@@ -1452,7 +1366,7 @@
    "base": 80,
    "pub": "2027-01-01T10:32:00+00:00",
    "first_seen": "2027-01-01T17:47:56.334768+00:00",
-   "last_seen": "2027-01-01T22:56:58.108899+00:00",
+   "last_seen": "2027-01-02T03:00:23.196445+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1487,7 +1401,7 @@
    "base": 60,
    "pub": "2027-01-01T20:38:39+00:00",
    "first_seen": "2027-01-01T22:56:58.108899+00:00",
-   "last_seen": "2027-01-01T22:56:58.108899+00:00",
+   "last_seen": "2027-01-02T03:00:23.196445+00:00",
    "team": null,
    "trust": 3,
    "gate": 60,
@@ -1504,7 +1418,7 @@
    "base": 60,
    "pub": "2027-01-01T18:44:04+00:00",
    "first_seen": "2027-01-01T22:56:58.108899+00:00",
-   "last_seen": "2027-01-01T22:56:58.108899+00:00",
+   "last_seen": "2027-01-02T03:00:23.196445+00:00",
    "team": null,
    "trust": 3,
    "gate": 60,
@@ -1521,7 +1435,7 @@
    "base": 60,
    "pub": "2027-01-01T21:29:09+00:00",
    "first_seen": "2027-01-01T22:56:58.108899+00:00",
-   "last_seen": "2027-01-01T22:56:58.108899+00:00",
+   "last_seen": "2027-01-02T03:00:23.196445+00:00",
    "team": null,
    "trust": 2,
    "gate": 60,
@@ -1538,7 +1452,7 @@
    "base": 60,
    "pub": "2027-01-01T21:27:54+00:00",
    "first_seen": "2027-01-01T22:56:58.108899+00:00",
-   "last_seen": "2027-01-01T22:56:58.108899+00:00",
+   "last_seen": "2027-01-02T03:00:23.196445+00:00",
    "team": null,
    "trust": 2,
    "gate": 60,
@@ -1555,7 +1469,7 @@
    "base": 60,
    "pub": "2027-01-01T20:01:07+00:00",
    "first_seen": "2027-01-01T22:56:58.108899+00:00",
-   "last_seen": "2027-01-01T22:56:58.108899+00:00",
+   "last_seen": "2027-01-02T03:00:23.196445+00:00",
    "team": null,
    "trust": 3,
    "gate": 60,
@@ -1572,7 +1486,7 @@
    "base": 80,
    "pub": "2027-01-01T19:15:54+00:00",
    "first_seen": "2027-01-01T22:56:58.108899+00:00",
-   "last_seen": "2027-01-01T22:56:58.108899+00:00",
+   "last_seen": "2027-01-02T03:00:23.196445+00:00",
    "team": "eagles",
    "trust": 2,
    "gate": 0,
@@ -1606,7 +1520,7 @@
    "base": 80,
    "pub": "2027-01-01T21:08:39+00:00",
    "first_seen": "2027-01-01T22:56:58.108899+00:00",
-   "last_seen": "2027-01-01T22:56:58.108899+00:00",
+   "last_seen": "2027-01-02T03:00:23.196445+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1623,7 +1537,92 @@
    "base": 80,
    "pub": "2027-01-01T20:41:40+00:00",
    "first_seen": "2027-01-01T22:56:58.108899+00:00",
-   "last_seen": "2027-01-01T22:56:58.108899+00:00",
+   "last_seen": "2027-01-02T03:00:23.196445+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798858823_7": {
+   "title": "U.S. and Israel launch new strikes on Iran as explosions heard across country",
+   "link": "https://www.cbsnews.com/video/us-and-israel-launch-new-strikes-on-iran-as-explosions-heard-across-country/",
+   "sources": [
+    "CBS News"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2027-01-02T01:02:35+00:00",
+   "first_seen": "2027-01-02T03:00:23.196445+00:00",
+   "last_seen": "2027-01-02T03:00:23.196445+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798858823_8": {
+   "title": "Explosions reported in Tel Aviv and Jerusalem",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "cat": "breaking",
+   "base": 60,
+   "pub": "2027-01-02T00:24:43+00:00",
+   "first_seen": "2027-01-02T03:00:23.196445+00:00",
+   "last_seen": "2027-01-02T03:00:23.196445+00:00",
+   "team": null,
+   "trust": 2,
+   "gate": 60,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798858823_11": {
+   "title": "Noah Cates, Tyson Foerster score as Philadelphia Flyers beat San Jose Sharks to snap 3-game losing streak",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ3NmZ1JzN3oxVEdneG1nbW5BVFlfVWQtdVN3emZXeDVmcS1fdVR4UVdqZ2VaZ2VRQ1JmOC1zZkhHTmFWeDFMdzVidGwtXzBmVmQwb2NGZ1pBSlpzXzBIMFpPWDl4WWhNc3NrODAybDZtd0VsWU1NVTc3YWlEeVdPaEF2c3pTTC1ibTJYTVZMU0s2ZWg0TGc?oc=5",
+   "sources": [
+    "Google News Philadelphia"
+   ],
+   "cat": "sports",
+   "base": 80,
+   "pub": "2027-01-02T01:01:14+00:00",
+   "first_seen": "2027-01-02T03:00:23.196445+00:00",
+   "last_seen": "2027-01-02T03:00:23.196445+00:00",
+   "team": "flyers",
+   "trust": 2,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798858823_24": {
+   "title": "Tesla FSD Hits Speed Bump in Austria Despite EU Approval",
+   "link": "https://www.notateslaapp.com/news/5279/tesla-fsd-hits-speed-bump-in-austria-despite-eu-approval",
+   "sources": [
+    "Not a Tesla App"
+   ],
+   "cat": "tesla",
+   "base": 80,
+   "pub": "2026-12-30T22:33:00+00:00",
+   "first_seen": "2027-01-02T03:00:23.196445+00:00",
+   "last_seen": "2027-01-02T03:00:23.196445+00:00",
+   "team": null,
+   "trust": 3,
+   "gate": 0,
+   "cas": 0,
+   "changelog": false
+  },
+  "s1798858823_34": {
+   "title": "Anthropic Apologizes for Sending Claude Chat Information to Sift",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbVA3NzBOSkJRa05Zb1RQQ01NUlpYNjR5aURrbDBibGVhT3VDbm9uT1pKR3BzWi1TR2V1VFlEVWU3R213S1ZFNDJRcW9yRlV4V29id0J6U1BlTHpaNV85NEtYanN1dkRsUno4dHVLTXk3b1lwZkJpOUExZjlyVFdNaHh6aWxEbnJ0NHZfZzRLU2pFZ3JSa0d0dExkdDdMQ3lRc3JsWjFPNFA5Z1VGWUNvU1l0SkNDQk5wcURn?oc=5",
+   "sources": [
+    "Google News AI"
+   ],
+   "cat": "ai",
+   "base": 80,
+   "pub": "2027-01-01T21:46:14+00:00",
+   "first_seen": "2027-01-02T03:00:23.196445+00:00",
+   "last_seen": "2027-01-02T03:00:23.196445+00:00",
    "team": null,
    "trust": 2,
    "gate": 0,
@@ -1641,8 +1640,8 @@
    "modified": ""
   },
   "https://www.pbs.org/newshour/feeds/rss/headlines": {
-   "etag": "W/\"83f7e22aa954fbf0959e52269540c5a8\"",
-   "modified": "Fri, 01 Jan 2027 22:51:00 GMT"
+   "etag": "W/\"5cc23d019b93c4bdad7c8dc83628ba62\"",
+   "modified": "Sat, 02 Jan 2027 02:55:59 GMT"
   },
   "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1654,15 +1653,15 @@
   },
   "https://www.cbsnews.com/latest/rss/main": {
    "etag": "",
-   "modified": "Fri, 01 Jan 2027 22:54:26 GMT"
+   "modified": "Sat, 02 Jan 2027 02:57:59 GMT"
   },
   "https://abcnews.go.com/abcnews/topstories": {
    "etag": "",
    "modified": ""
   },
   "https://www.aljazeera.com/xml/rss/all.xml": {
-   "etag": "W/\"3bfa035f8f9134274c076fc12cca1a54\"",
-   "modified": "Fri, 01 Jan 2027 22:44:49 GMT"
+   "etag": "W/\"bf98382116def9b39684361c42c20d08\"",
+   "modified": "Sat, 02 Jan 2027 02:26:16 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1670,18 +1669,18 @@
   },
   "https://6abc.com/feed/": {
    "etag": "",
-   "modified": "Fri, 01 Jan 2027 22:57:10 GMT"
+   "modified": "Sat, 02 Jan 2027 03:00:34 GMT"
   },
   "https://whyy.org/feed/": {
-   "etag": "\"ca0da4bf983758cdaebe56c0f7dce4d0\"",
-   "modified": "Fri, 01 Jan 2027 22:56:46 GMT"
+   "etag": "\"6812a4e41cc6d01ecc81b790eea7c843\"",
+   "modified": "Sat, 02 Jan 2027 00:10:50 GMT"
   },
   "https://www.phillyvoice.com/feed/": {
    "etag": "",
-   "modified": "Fri, 01 Jan 2027 22:21:55 GMT"
+   "modified": "Sat, 02 Jan 2027 01:55:26 GMT"
   },
   "https://www.bleedinggreennation.com/rss/index.xml": {
-   "etag": "W/\"5224bf187a111ff46cdd198b0077a0e3\"",
+   "etag": "W/\"03901c664d1ae407b512610092adfacc\"",
    "modified": ""
   },
   "https://www.broadstreethockey.com/rss/index.xml": {
@@ -1693,12 +1692,12 @@
    "modified": ""
   },
   "https://www.libertyballers.com/rss/index.xml": {
-   "etag": "W/\"9e28f09e7deb6c724524c151eb6e5700\"",
+   "etag": "W/\"941454e2b56d90905b84cdc86cbdb222\"",
    "modified": ""
   },
   "https://www.crossingbroad.com/feed/": {
-   "etag": "\"c22a6c72a8ab4ce2d7782dc105e4b94b\"",
-   "modified": "Fri, 01 Jan 2027 21:31:31 GMT"
+   "etag": "\"06d838df96b9a10f92cb75236fd638f5\"",
+   "modified": "Fri, 01 Jan 2027 23:30:00 GMT"
   },
   "https://news.google.com/rss/search?q=Philadelphia%20Eagles%20OR%20Flyers%20OR%20Phillies%20OR%2076ers&hl=en-US&gl=US&ceid=US:en": {
    "etag": "",
@@ -1710,11 +1709,11 @@
   },
   "https://www.notateslaapp.com/rss": {
    "etag": "",
-   "modified": "Fri, 01 Jan 2027 21:57:31 GMT"
+   "modified": "Fri, 01 Jan 2027 23:53:03 GMT"
   },
   "https://electrek.co/feed/": {
-   "etag": "W/\"00617df9b96b2c383af6e9e9ba772ab0\"",
-   "modified": "Fri, 01 Jan 2027 16:00:04 GMT"
+   "etag": "W/\"ea6301dafd53b849193a41d23e23a86a\"",
+   "modified": "Sat, 02 Jan 2027 02:29:24 GMT"
   },
   "https://insideevs.com/feed/": {
    "etag": "",
